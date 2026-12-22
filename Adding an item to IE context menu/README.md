@@ -69,4 +69,4 @@ Written by [beradrian](https://nsis.sourceforge.io/User:beradrian)
 
 ---
 
-Source: [Adding an item to IE context menu](https://nsis.sourceforge.io/Adding_an_item_to_IE_context_menu) on the NSIS Wiki
+Source: [Adding an item to IE context menu](https://nsis.sourceforge.io/Adding_an_item_to_IE_context_menu) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_an_item_to_IE_context_menu))

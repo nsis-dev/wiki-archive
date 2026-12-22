@@ -295,4 +295,4 @@ The error flag is set in case of an error.
 
 ---
 
-Source: [Game explorer](https://nsis.sourceforge.io/Game_explorer) on the NSIS Wiki
+Source: [Game explorer](https://nsis.sourceforge.io/Game_explorer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Game_explorer))

@@ -64,4 +64,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [Common Installation with Components Choice](https://nsis.sourceforge.io/Common_Installation_with_Components_Choice) on the NSIS Wiki
+Source: [Common Installation with Components Choice](https://nsis.sourceforge.io/Common_Installation_with_Components_Choice) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Common_Installation_with_Components_Choice))

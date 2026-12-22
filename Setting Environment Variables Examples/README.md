@@ -85,4 +85,4 @@ it freely.
 
 ---
 
-Source: [Setting Environment Variables Examples](https://nsis.sourceforge.io/Setting_Environment_Variables_Examples) on the NSIS Wiki
+Source: [Setting Environment Variables Examples](https://nsis.sourceforge.io/Setting_Environment_Variables_Examples) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables_Examples))

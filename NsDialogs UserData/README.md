@@ -32,4 +32,4 @@ ${NSD_GetUserData} <hwnd> <outvar>
 
 ---
 
-Source: [NsDialogs UserData](https://nsis.sourceforge.io/NsDialogs_UserData) on the NSIS Wiki
+Source: [NsDialogs UserData](https://nsis.sourceforge.io/NsDialogs_UserData) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_UserData))

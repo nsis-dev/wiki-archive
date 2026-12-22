@@ -140,4 +140,4 @@ Bottom=45
 
 ---
 
-Source: [Complex validating of InstallOptions user input](https://nsis.sourceforge.io/Complex_validating_of_InstallOptions_user_input) on the NSIS Wiki
+Source: [Complex validating of InstallOptions user input](https://nsis.sourceforge.io/Complex_validating_of_InstallOptions_user_input) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Complex_validating_of_InstallOptions_user_input))

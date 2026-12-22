@@ -144,4 +144,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [Adding DropList with available drives instead of directory page](https://nsis.sourceforge.io/Adding_DropList_with_available_drives_instead_of_directory_page) on the NSIS Wiki
+Source: [Adding DropList with available drives instead of directory page](https://nsis.sourceforge.io/Adding_DropList_with_available_drives_instead_of_directory_page) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_DropList_with_available_drives_instead_of_directory_page))

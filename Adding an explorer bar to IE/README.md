@@ -78,4 +78,4 @@ Written by [beradrian](https://nsis.sourceforge.io/User:beradrian).
 
 ---
 
-Source: [Adding an explorer bar to IE](https://nsis.sourceforge.io/Adding_an_explorer_bar_to_IE) on the NSIS Wiki
+Source: [Adding an explorer bar to IE](https://nsis.sourceforge.io/Adding_an_explorer_bar_to_IE) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_an_explorer_bar_to_IE))

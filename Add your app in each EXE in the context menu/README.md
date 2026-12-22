@@ -21,4 +21,4 @@ SectionEnd
 
 ---
 
-Source: [Add your app in each EXE in the context menu](https://nsis.sourceforge.io/Add_your_app_in_each_EXE_in_the_context_menu) on the NSIS Wiki
+Source: [Add your app in each EXE in the context menu](https://nsis.sourceforge.io/Add_your_app_in_each_EXE_in_the_context_menu) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_your_app_in_each_EXE_in_the_context_menu))

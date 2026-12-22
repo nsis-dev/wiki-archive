@@ -36,4 +36,4 @@ SectionEnd
 
 ---
 
-Source: [Date and time in installer or application name](https://nsis.sourceforge.io/Date_and_time_in_installer_or_application_name) on the NSIS Wiki
+Source: [Date and time in installer or application name](https://nsis.sourceforge.io/Date_and_time_in_installer_or_application_name) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Date_and_time_in_installer_or_application_name))

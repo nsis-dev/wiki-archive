@@ -122,4 +122,4 @@ SectionEnd
 
 ---
 
-Source: [Many Icons Many shortcuts](https://nsis.sourceforge.io/Many_Icons_Many_shortcuts) on the NSIS Wiki
+Source: [Many Icons Many shortcuts](https://nsis.sourceforge.io/Many_Icons_Many_shortcuts) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Many_Icons_Many_shortcuts))

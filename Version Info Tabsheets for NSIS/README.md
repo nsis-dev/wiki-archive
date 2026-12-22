@@ -52,4 +52,4 @@ Darren Winter / Sgt-D
 
 ---
 
-Source: [Version Info Tabsheets for NSIS](https://nsis.sourceforge.io/Version_Info_Tabsheets_for_NSIS) on the NSIS Wiki
+Source: [Version Info Tabsheets for NSIS](https://nsis.sourceforge.io/Version_Info_Tabsheets_for_NSIS) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Version_Info_Tabsheets_for_NSIS))

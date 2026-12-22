@@ -171,4 +171,4 @@ SectionEnd
 
 ---
 
-Source: [Embedding other installers](https://nsis.sourceforge.io/Embedding_other_installers) on the NSIS Wiki
+Source: [Embedding other installers](https://nsis.sourceforge.io/Embedding_other_installers) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Embedding_other_installers))

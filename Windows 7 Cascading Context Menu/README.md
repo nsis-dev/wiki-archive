@@ -154,4 +154,4 @@ FunctionEnd
 
 ---
 
-Source: [Windows 7 Cascading Context Menu](https://nsis.sourceforge.io/Windows_7_Cascading_Context_Menu) on the NSIS Wiki
+Source: [Windows 7 Cascading Context Menu](https://nsis.sourceforge.io/Windows_7_Cascading_Context_Menu) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Windows_7_Cascading_Context_Menu))

@@ -79,4 +79,4 @@ Lion
 
 ---
 
-Source: [Version Info manipulations on compile-time](https://nsis.sourceforge.io/Version_Info_manipulations_on_compile-time) on the NSIS Wiki
+Source: [Version Info manipulations on compile-time](https://nsis.sourceforge.io/Version_Info_manipulations_on_compile-time) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Version_Info_manipulations_on_compile-time))

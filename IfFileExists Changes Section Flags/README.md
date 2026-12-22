@@ -57,4 +57,4 @@ FunctionEnd
 
 ---
 
-Source: [IfFileExists Changes Section Flags](https://nsis.sourceforge.io/IfFileExists_Changes_Section_Flags) on the NSIS Wiki
+Source: [IfFileExists Changes Section Flags](https://nsis.sourceforge.io/IfFileExists_Changes_Section_Flags) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/IfFileExists_Changes_Section_Flags))

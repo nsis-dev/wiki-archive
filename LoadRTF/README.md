@@ -76,4 +76,4 @@ FunctionEnd
 
 ---
 
-Source: [LoadRTF](https://nsis.sourceforge.io/LoadRTF) on the NSIS Wiki
+Source: [LoadRTF](https://nsis.sourceforge.io/LoadRTF) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/LoadRTF))

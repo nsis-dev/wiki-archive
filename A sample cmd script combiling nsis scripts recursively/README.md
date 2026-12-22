@@ -65,4 +65,4 @@ ECHO  HINT: Place a desktop icon , right click assign N as shortcut , call wiht 
 
 ---
 
-Source: [A sample cmd script combiling nsis scripts recursively](https://nsis.sourceforge.io/A_sample_cmd_script_combiling_nsis_scripts_recursively) on the NSIS Wiki
+Source: [A sample cmd script combiling nsis scripts recursively](https://nsis.sourceforge.io/A_sample_cmd_script_combiling_nsis_scripts_recursively) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/A_sample_cmd_script_combiling_nsis_scripts_recursively))

@@ -104,4 +104,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [Custom Dialog Free Space Summary of all Drives](https://nsis.sourceforge.io/Custom_Dialog_Free_Space_Summary_of_all_Drives) on the NSIS Wiki
+Source: [Custom Dialog Free Space Summary of all Drives](https://nsis.sourceforge.io/Custom_Dialog_Free_Space_Summary_of_all_Drives) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Custom_Dialog_Free_Space_Summary_of_all_Drives))

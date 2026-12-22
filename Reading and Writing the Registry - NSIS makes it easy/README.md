@@ -281,4 +281,4 @@ it freely.
 
 ---
 
-Source: [Reading and Writing the Registry - NSIS makes it easy](https://nsis.sourceforge.io/Reading_and_Writing_the_Registry_-_NSIS_makes_it_easy) on the NSIS Wiki
+Source: [Reading and Writing the Registry - NSIS makes it easy](https://nsis.sourceforge.io/Reading_and_Writing_the_Registry_-_NSIS_makes_it_easy) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Reading_and_Writing_the_Registry_-_NSIS_makes_it_easy))

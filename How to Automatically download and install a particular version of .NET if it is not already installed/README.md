@@ -391,4 +391,4 @@ This solution was arrived at from a mashup of these 3 articles:
 
 ---
 
-Source: [How to Automatically download and install a particular version of .NET if it is not already installed](https://nsis.sourceforge.io/How_to_Automatically_download_and_install_a_particular_version_of_.NET_if_it_is_not_already_installed) on the NSIS Wiki
+Source: [How to Automatically download and install a particular version of .NET if it is not already installed](https://nsis.sourceforge.io/How_to_Automatically_download_and_install_a_particular_version_of_.NET_if_it_is_not_already_installed) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_Automatically_download_and_install_a_particular_version_of_.NET_if_it_is_not_already_installed))

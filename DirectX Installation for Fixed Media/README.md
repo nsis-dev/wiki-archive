@@ -314,4 +314,4 @@ There's a way to have the DirectSetup run callbacks which update the current sta
 
 ---
 
-Source: [DirectX Installation for Fixed Media](https://nsis.sourceforge.io/DirectX_Installation_for_Fixed_Media) on the NSIS Wiki
+Source: [DirectX Installation for Fixed Media](https://nsis.sourceforge.io/DirectX_Installation_for_Fixed_Media) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/DirectX_Installation_for_Fixed_Media))

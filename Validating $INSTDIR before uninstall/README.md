@@ -83,4 +83,4 @@ Stu
 
 ---
 
-Source: [Validating $INSTDIR before uninstall](https://nsis.sourceforge.io/Validating_%24INSTDIR_before_uninstall) on the NSIS Wiki
+Source: [Validating $INSTDIR before uninstall](https://nsis.sourceforge.io/Validating_%24INSTDIR_before_uninstall) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Validating_%24INSTDIR_before_uninstall))

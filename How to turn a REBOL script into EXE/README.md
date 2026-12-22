@@ -49,4 +49,4 @@ SectionEnd
 
 ---
 
-Source: [How to turn a REBOL script into EXE](https://nsis.sourceforge.io/How_to_turn_a_REBOL_script_into_EXE) on the NSIS Wiki
+Source: [How to turn a REBOL script into EXE](https://nsis.sourceforge.io/How_to_turn_a_REBOL_script_into_EXE) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_turn_a_REBOL_script_into_EXE))

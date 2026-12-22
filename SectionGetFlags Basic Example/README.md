@@ -64,4 +64,4 @@ FunctionEnd
 
 ---
 
-Source: [SectionGetFlags Basic Example](https://nsis.sourceforge.io/SectionGetFlags_Basic_Example) on the NSIS Wiki
+Source: [SectionGetFlags Basic Example](https://nsis.sourceforge.io/SectionGetFlags_Basic_Example) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/SectionGetFlags_Basic_Example))

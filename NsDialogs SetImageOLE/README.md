@@ -48,4 +48,4 @@ SectionEnd
 
 ---
 
-Source: [NsDialogs SetImageOLE](https://nsis.sourceforge.io/NsDialogs_SetImageOLE) on the NSIS Wiki
+Source: [NsDialogs SetImageOLE](https://nsis.sourceforge.io/NsDialogs_SetImageOLE) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_SetImageOLE))

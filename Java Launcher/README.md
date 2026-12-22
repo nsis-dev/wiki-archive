@@ -94,4 +94,4 @@ once you get this working, do check out [A slightly better Java Launcher](../A%2
 
 ---
 
-Source: [Java Launcher](https://nsis.sourceforge.io/Java_Launcher) on the NSIS Wiki
+Source: [Java Launcher](https://nsis.sourceforge.io/Java_Launcher) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Launcher))

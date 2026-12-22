@@ -1099,4 +1099,4 @@ Usage:
 
 ---
 
-Source: [NsDialogs FAQ](https://nsis.sourceforge.io/NsDialogs_FAQ) on the NSIS Wiki
+Source: [NsDialogs FAQ](https://nsis.sourceforge.io/NsDialogs_FAQ) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_FAQ))

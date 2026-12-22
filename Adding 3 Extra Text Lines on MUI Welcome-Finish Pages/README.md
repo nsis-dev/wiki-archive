@@ -66,4 +66,4 @@ it freely.
 
 ---
 
-Source: [Adding 3 Extra Text Lines on MUI Welcome-Finish Pages](https://nsis.sourceforge.io/Adding_3_Extra_Text_Lines_on_MUI_Welcome-Finish_Pages) on the NSIS Wiki
+Source: [Adding 3 Extra Text Lines on MUI Welcome-Finish Pages](https://nsis.sourceforge.io/Adding_3_Extra_Text_Lines_on_MUI_Welcome-Finish_Pages) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_3_Extra_Text_Lines_on_MUI_Welcome-Finish_Pages))

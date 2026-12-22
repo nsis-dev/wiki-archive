@@ -68,4 +68,4 @@ This script was used in [xpy](http://sourceforge.net/projects/xpy/)
 
 ---
 
-Source: [CombinedUnInstaller](https://nsis.sourceforge.io/CombinedUnInstaller) on the NSIS Wiki
+Source: [CombinedUnInstaller](https://nsis.sourceforge.io/CombinedUnInstaller) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/CombinedUnInstaller))

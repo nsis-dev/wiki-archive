@@ -691,4 +691,4 @@ Bottom=106
 
 ---
 
-Source: [Useful InstallOptions and MUI macros](https://nsis.sourceforge.io/Useful_InstallOptions_and_MUI_macros) on the NSIS Wiki
+Source: [Useful InstallOptions and MUI macros](https://nsis.sourceforge.io/Useful_InstallOptions_and_MUI_macros) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Useful_InstallOptions_and_MUI_macros))

@@ -101,4 +101,4 @@ FunctionEnd
 
 ---
 
-Source: [Reboot and Continue](https://nsis.sourceforge.io/Reboot_and_Continue) on the NSIS Wiki
+Source: [Reboot and Continue](https://nsis.sourceforge.io/Reboot_and_Continue) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Reboot_and_Continue))

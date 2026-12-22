@@ -207,4 +207,4 @@ F: 0.6 GiB free, FAT
 
 ---
 
-Source: [System Information](https://nsis.sourceforge.io/System_Information) on the NSIS Wiki
+Source: [System Information](https://nsis.sourceforge.io/System_Information) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/System_Information))

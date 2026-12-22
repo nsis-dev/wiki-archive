@@ -172,4 +172,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [InstallOptions The Usage of NOTIFY Flag](https://nsis.sourceforge.io/InstallOptions_The_Usage_of_NOTIFY_Flag) on the NSIS Wiki
+Source: [InstallOptions The Usage of NOTIFY Flag](https://nsis.sourceforge.io/InstallOptions_The_Usage_of_NOTIFY_Flag) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/InstallOptions_The_Usage_of_NOTIFY_Flag))

@@ -103,4 +103,4 @@ SectionEnd
 
 ---
 
-Source: [Color Indicator for nsDialogs](https://nsis.sourceforge.io/Color_Indicator_for_nsDialogs) on the NSIS Wiki
+Source: [Color Indicator for nsDialogs](https://nsis.sourceforge.io/Color_Indicator_for_nsDialogs) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Color_Indicator_for_nsDialogs))

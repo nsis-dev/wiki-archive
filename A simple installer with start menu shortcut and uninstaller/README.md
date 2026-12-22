@@ -152,4 +152,4 @@ SectionEnd
 
 ---
 
-Source: [A simple installer with start menu shortcut and uninstaller](https://nsis.sourceforge.io/A_simple_installer_with_start_menu_shortcut_and_uninstaller) on the NSIS Wiki
+Source: [A simple installer with start menu shortcut and uninstaller](https://nsis.sourceforge.io/A_simple_installer_with_start_menu_shortcut_and_uninstaller) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/A_simple_installer_with_start_menu_shortcut_and_uninstaller))

@@ -23,4 +23,4 @@ Of course you may need to adjust the path you installed _Resource Hacker_ to.
 
 ---
 
-Source: [Installer without icon resource](https://nsis.sourceforge.io/Installer_without_icon_resource) on the NSIS Wiki
+Source: [Installer without icon resource](https://nsis.sourceforge.io/Installer_without_icon_resource) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Installer_without_icon_resource))

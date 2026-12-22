@@ -187,4 +187,4 @@ State=
 
 ---
 
-Source: [MySQL local script installer](https://nsis.sourceforge.io/MySQL_local_script_installer) on the NSIS Wiki
+Source: [MySQL local script installer](https://nsis.sourceforge.io/MySQL_local_script_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/MySQL_local_script_installer))

@@ -32,4 +32,4 @@ FunctionEnd
 
 ---
 
-Source: [Show custom page when a section has been selected](https://nsis.sourceforge.io/Show_custom_page_when_a_section_has_been_selected) on the NSIS Wiki
+Source: [Show custom page when a section has been selected](https://nsis.sourceforge.io/Show_custom_page_when_a_section_has_been_selected) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Show_custom_page_when_a_section_has_been_selected))

@@ -70,4 +70,4 @@ it freely.
 
 ---
 
-Source: [Changing Title and Subtitle Fonts on MUI Pages](https://nsis.sourceforge.io/Changing_Title_and_Subtitle_Fonts_on_MUI_Pages) on the NSIS Wiki
+Source: [Changing Title and Subtitle Fonts on MUI Pages](https://nsis.sourceforge.io/Changing_Title_and_Subtitle_Fonts_on_MUI_Pages) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Changing_Title_and_Subtitle_Fonts_on_MUI_Pages))

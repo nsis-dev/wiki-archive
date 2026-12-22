@@ -78,4 +78,4 @@ Modified by [deguix](https://nsis.sourceforge.io/User:deguix).
 
 ---
 
-Source: [Adding an icon for your program or web page to the IE toolbar](https://nsis.sourceforge.io/Adding_an_icon_for_your_program_or_web_page_to_the_IE_toolbar) on the NSIS Wiki
+Source: [Adding an icon for your program or web page to the IE toolbar](https://nsis.sourceforge.io/Adding_an_icon_for_your_program_or_web_page_to_the_IE_toolbar) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_an_icon_for_your_program_or_web_page_to_the_IE_toolbar))

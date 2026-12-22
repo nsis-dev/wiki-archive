@@ -61,4 +61,4 @@ And all products are built.
 
 ---
 
-Source: [Humgun Template](https://nsis.sourceforge.io/Humgun_Template) on the NSIS Wiki
+Source: [Humgun Template](https://nsis.sourceforge.io/Humgun_Template) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Humgun_Template))

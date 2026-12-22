@@ -122,4 +122,4 @@ Written by Anders (For fun and profit?)
 
 ---
 
-Source: [Component descriptions with rtf formatting](https://nsis.sourceforge.io/Component_descriptions_with_rtf_formatting) on the NSIS Wiki
+Source: [Component descriptions with rtf formatting](https://nsis.sourceforge.io/Component_descriptions_with_rtf_formatting) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Component_descriptions_with_rtf_formatting))

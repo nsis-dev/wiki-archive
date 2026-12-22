@@ -668,4 +668,4 @@ LangString LocS_AdempiereImport2 ${LANG_MALAY} "Untuk Masalah, sila periksa fail
 
 ---
 
-Source: [ADempiere with Java6, PostgreSQL8.3](https://nsis.sourceforge.io/ADempiere_with_Java6,_PostgreSQL8.3) on the NSIS Wiki
+Source: [ADempiere with Java6, PostgreSQL8.3](https://nsis.sourceforge.io/ADempiere_with_Java6,_PostgreSQL8.3) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ADempiere_with_Java6,_PostgreSQL8.3))

@@ -80,4 +80,4 @@ API Functions used:
 
 ---
 
-Source: [Reading Message Table resources from DLL files](https://nsis.sourceforge.io/Reading_Message_Table_resources_from_DLL_files) on the NSIS Wiki
+Source: [Reading Message Table resources from DLL files](https://nsis.sourceforge.io/Reading_Message_Table_resources_from_DLL_files) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Reading_Message_Table_resources_from_DLL_files))

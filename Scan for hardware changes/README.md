@@ -89,4 +89,4 @@ This author has safely tested operation on a laptop with a built-in modem, type 
 
 ---
 
-Source: [Scan for hardware changes](https://nsis.sourceforge.io/Scan_for_hardware_changes) on the NSIS Wiki
+Source: [Scan for hardware changes](https://nsis.sourceforge.io/Scan_for_hardware_changes) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Scan_for_hardware_changes))

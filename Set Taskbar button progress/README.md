@@ -193,4 +193,4 @@ If all you need is to show `InstFiles` progress, please do use the [TaskbarProgr
 
 ---
 
-Source: [Set Taskbar button progress](https://nsis.sourceforge.io/Set_Taskbar_button_progress) on the NSIS Wiki
+Source: [Set Taskbar button progress](https://nsis.sourceforge.io/Set_Taskbar_button_progress) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Set_Taskbar_button_progress))

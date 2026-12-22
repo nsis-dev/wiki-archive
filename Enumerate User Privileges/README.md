@@ -72,4 +72,4 @@ API Functions used:
 
 ---
 
-Source: [Enumerate User Privileges](https://nsis.sourceforge.io/Enumerate_User_Privileges) on the NSIS Wiki
+Source: [Enumerate User Privileges](https://nsis.sourceforge.io/Enumerate_User_Privileges) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enumerate_User_Privileges))

@@ -41,4 +41,4 @@ SectionEnd
 
 ---
 
-Source: [Your Computer Name](https://nsis.sourceforge.io/Your_Computer_Name) on the NSIS Wiki
+Source: [Your Computer Name](https://nsis.sourceforge.io/Your_Computer_Name) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Your_Computer_Name))

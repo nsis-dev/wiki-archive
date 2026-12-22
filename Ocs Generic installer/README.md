@@ -194,4 +194,4 @@ This is not all my code. Some parts come from the NSIS Wiki.
 
 ---
 
-Source: [Ocs Generic installer](https://nsis.sourceforge.io/Ocs_Generic_installer) on the NSIS Wiki
+Source: [Ocs Generic installer](https://nsis.sourceforge.io/Ocs_Generic_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Ocs_Generic_installer))

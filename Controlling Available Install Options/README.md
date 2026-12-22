@@ -123,4 +123,4 @@ FunctionEnd
 
 ---
 
-Source: [Controlling Available Install Options](https://nsis.sourceforge.io/Controlling_Available_Install_Options) on the NSIS Wiki
+Source: [Controlling Available Install Options](https://nsis.sourceforge.io/Controlling_Available_Install_Options) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Controlling_Available_Install_Options))

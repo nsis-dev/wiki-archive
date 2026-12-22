@@ -379,4 +379,4 @@ Bottom=20
 
 ---
 
-Source: [New installer with JRE check (includes fixes from 'Simple installer with JRE check' and missing jre.ini)](https://nsis.sourceforge.io/New_installer_with_JRE_check_%28includes_fixes_from_%27Simple_installer_with_JRE_check%27_and_missing_jre.ini%29) on the NSIS Wiki
+Source: [New installer with JRE check (includes fixes from 'Simple installer with JRE check' and missing jre.ini)](https://nsis.sourceforge.io/New_installer_with_JRE_check_%28includes_fixes_from_%27Simple_installer_with_JRE_check%27_and_missing_jre.ini%29) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/New_installer_with_JRE_check_%28includes_fixes_from_%27Simple_installer_with_JRE_check%27_and_missing_jre.ini%29))

@@ -49,4 +49,4 @@ Display Settings                   RunDll32.exe shell32.dll,Control_RunDLL desk.
 
 ---
 
-Source: [Opening Control Panel / Display Properties](https://nsis.sourceforge.io/Opening_Control_Panel_/_Display_Properties) on the NSIS Wiki
+Source: [Opening Control Panel / Display Properties](https://nsis.sourceforge.io/Opening_Control_Panel_/_Display_Properties) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Opening_Control_Panel_/_Display_Properties))

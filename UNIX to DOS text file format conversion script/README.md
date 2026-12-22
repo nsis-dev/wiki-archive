@@ -81,4 +81,4 @@ SectionEnd
 
 ---
 
-Source: [UNIX to DOS text file format conversion script](https://nsis.sourceforge.io/UNIX_to_DOS_text_file_format_conversion_script) on the NSIS Wiki
+Source: [UNIX to DOS text file format conversion script](https://nsis.sourceforge.io/UNIX_to_DOS_text_file_format_conversion_script) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/UNIX_to_DOS_text_file_format_conversion_script))

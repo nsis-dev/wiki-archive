@@ -57,4 +57,4 @@ FunctionEnd
 
 ---
 
-Source: [Simple Java Runtime Download Script](https://nsis.sourceforge.io/Simple_Java_Runtime_Download_Script) on the NSIS Wiki
+Source: [Simple Java Runtime Download Script](https://nsis.sourceforge.io/Simple_Java_Runtime_Download_Script) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Simple_Java_Runtime_Download_Script))

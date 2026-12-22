@@ -237,4 +237,4 @@ FunctionEnd
 
 ---
 
-Source: [How to control Section selections, while using SubSections & InstTypes](https://nsis.sourceforge.io/How_to_control_Section_selections,_while_using_SubSections_%26_InstTypes) on the NSIS Wiki
+Source: [How to control Section selections, while using SubSections & InstTypes](https://nsis.sourceforge.io/How_to_control_Section_selections,_while_using_SubSections_%26_InstTypes) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_control_Section_selections,_while_using_SubSections_%26_InstTypes))

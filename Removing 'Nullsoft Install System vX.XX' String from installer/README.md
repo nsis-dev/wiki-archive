@@ -16,4 +16,4 @@ BrandingText "My Company"
 
 ---
 
-Source: [Removing 'Nullsoft Install System vX.XX' String from installer](https://nsis.sourceforge.io/Removing_%27Nullsoft_Install_System_vX.XX%27_String_from_installer) on the NSIS Wiki
+Source: [Removing 'Nullsoft Install System vX.XX' String from installer](https://nsis.sourceforge.io/Removing_%27Nullsoft_Install_System_vX.XX%27_String_from_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Removing_%27Nullsoft_Install_System_vX.XX%27_String_from_installer))

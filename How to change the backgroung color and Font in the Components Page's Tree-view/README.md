@@ -89,4 +89,4 @@ SubSectionEnd
 
 ---
 
-Source: [How to change the backgroung color and Font in the Components Page's Tree-view](https://nsis.sourceforge.io/How_to_change_the_backgroung_color_and_Font_in_the_Components_Page%27s_Tree-view) on the NSIS Wiki
+Source: [How to change the backgroung color and Font in the Components Page's Tree-view](https://nsis.sourceforge.io/How_to_change_the_backgroung_color_and_Font_in_the_Components_Page%27s_Tree-view) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_change_the_backgroung_color_and_Font_in_the_Components_Page%27s_Tree-view))

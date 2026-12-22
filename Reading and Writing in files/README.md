@@ -48,4 +48,4 @@ Notice that every example used a different mode to open the file "w" "a" and "r"
 
 ---
 
-Source: [Reading and Writing in files](https://nsis.sourceforge.io/Reading_and_Writing_in_files) on the NSIS Wiki
+Source: [Reading and Writing in files](https://nsis.sourceforge.io/Reading_and_Writing_in_files) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Reading_and_Writing_in_files))

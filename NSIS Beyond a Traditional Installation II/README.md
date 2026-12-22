@@ -415,4 +415,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [NSIS Beyond a Traditional Installation II](https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation_II) on the NSIS Wiki
+Source: [NSIS Beyond a Traditional Installation II](https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation_II) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation_II))

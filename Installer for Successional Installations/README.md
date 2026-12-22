@@ -218,4 +218,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [Installer for Successional Installations](https://nsis.sourceforge.io/Installer_for_Successional_Installations) on the NSIS Wiki
+Source: [Installer for Successional Installations](https://nsis.sourceforge.io/Installer_for_Successional_Installations) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Installer_for_Successional_Installations))

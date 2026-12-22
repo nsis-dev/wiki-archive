@@ -71,4 +71,4 @@ Completed
 
 ---
 
-Source: [Strip Leading Zeros](https://nsis.sourceforge.io/Strip_Leading_Zeros) on the NSIS Wiki
+Source: [Strip Leading Zeros](https://nsis.sourceforge.io/Strip_Leading_Zeros) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Strip_Leading_Zeros))

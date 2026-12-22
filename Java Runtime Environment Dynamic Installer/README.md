@@ -78,4 +78,4 @@ Call DownloadAndInstallJREIfNecessary
 
 ---
 
-Source: [Java Runtime Environment Dynamic Installer](https://nsis.sourceforge.io/Java_Runtime_Environment_Dynamic_Installer) on the NSIS Wiki
+Source: [Java Runtime Environment Dynamic Installer](https://nsis.sourceforge.io/Java_Runtime_Environment_Dynamic_Installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Runtime_Environment_Dynamic_Installer))

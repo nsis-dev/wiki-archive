@@ -184,4 +184,4 @@ FunctionEnd
 
 ---
 
-Source: [Java Launcher with automatic JRE installation](https://nsis.sourceforge.io/Java_Launcher_with_automatic_JRE_installation) on the NSIS Wiki
+Source: [Java Launcher with automatic JRE installation](https://nsis.sourceforge.io/Java_Launcher_with_automatic_JRE_installation) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Launcher_with_automatic_JRE_installation))

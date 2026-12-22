@@ -69,4 +69,4 @@ FunctionEnd
 
 ---
 
-Source: [Add link to welcome page (MUI)](https://nsis.sourceforge.io/Add_link_to_welcome_page_%28MUI%29) on the NSIS Wiki
+Source: [Add link to welcome page (MUI)](https://nsis.sourceforge.io/Add_link_to_welcome_page_%28MUI%29) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_link_to_welcome_page_%28MUI%29))

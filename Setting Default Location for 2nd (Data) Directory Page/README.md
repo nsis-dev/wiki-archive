@@ -243,4 +243,4 @@ Hope this is of any help to someone!
 
 ---
 
-Source: [Setting Default Location for 2nd (Data) Directory Page](https://nsis.sourceforge.io/Setting_Default_Location_for_2nd_%28Data%29_Directory_Page) on the NSIS Wiki
+Source: [Setting Default Location for 2nd (Data) Directory Page](https://nsis.sourceforge.io/Setting_Default_Location_for_2nd_%28Data%29_Directory_Page) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Default_Location_for_2nd_%28Data%29_Directory_Page))

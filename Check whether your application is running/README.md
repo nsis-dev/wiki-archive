@@ -200,4 +200,4 @@ notRunning:
 
 ---
 
-Source: [Check whether your application is running](https://nsis.sourceforge.io/Check_whether_your_application_is_running) on the NSIS Wiki
+Source: [Check whether your application is running](https://nsis.sourceforge.io/Check_whether_your_application_is_running) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_whether_your_application_is_running))

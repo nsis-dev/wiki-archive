@@ -182,4 +182,4 @@ it freely.
 
 ---
 
-Source: [Demonstrating Page's Custom Functions Pre Show Leave](https://nsis.sourceforge.io/Demonstrating_Page%27s_Custom_Functions_Pre_Show_Leave) on the NSIS Wiki
+Source: [Demonstrating Page's Custom Functions Pre Show Leave](https://nsis.sourceforge.io/Demonstrating_Page%27s_Custom_Functions_Pre_Show_Leave) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Demonstrating_Page%27s_Custom_Functions_Pre_Show_Leave))

@@ -77,4 +77,4 @@ Enhance the export code as follows to enable builds also on a POSIX system:
 
 ---
 
-Source: [Signing an Uninstaller externally](https://nsis.sourceforge.io/Signing_an_Uninstaller_externally) on the NSIS Wiki
+Source: [Signing an Uninstaller externally](https://nsis.sourceforge.io/Signing_an_Uninstaller_externally) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Signing_an_Uninstaller_externally))

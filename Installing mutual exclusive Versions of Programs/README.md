@@ -74,4 +74,4 @@ See also:
 
 ---
 
-Source: [Installing mutual exclusive Versions of Programs](https://nsis.sourceforge.io/Installing_mutual_exclusive_Versions_of_Programs) on the NSIS Wiki
+Source: [Installing mutual exclusive Versions of Programs](https://nsis.sourceforge.io/Installing_mutual_exclusive_Versions_of_Programs) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Installing_mutual_exclusive_Versions_of_Programs))

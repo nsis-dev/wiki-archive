@@ -73,4 +73,4 @@ Additionally, the above function will only change the titlebar of the main insta
 
 ---
 
-Source: [Change caption of installer at runtime](https://nsis.sourceforge.io/Change_caption_of_installer_at_runtime) on the NSIS Wiki
+Source: [Change caption of installer at runtime](https://nsis.sourceforge.io/Change_caption_of_installer_at_runtime) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Change_caption_of_installer_at_runtime))

@@ -204,4 +204,4 @@ Many thanks to claesabrandt (the creator of [Call .NET DLL methods plug-in](http
 
 ---
 
-Source: [DetailPrint From Inside .NET DLL](https://nsis.sourceforge.io/DetailPrint_From_Inside_.NET_DLL) on the NSIS Wiki
+Source: [DetailPrint From Inside .NET DLL](https://nsis.sourceforge.io/DetailPrint_From_Inside_.NET_DLL) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/DetailPrint_From_Inside_.NET_DLL))

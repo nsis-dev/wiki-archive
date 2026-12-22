@@ -94,4 +94,4 @@ SectionEnd
 
 ---
 
-Source: [Auto-uninstall old before installing new](https://nsis.sourceforge.io/Auto-uninstall_old_before_installing_new) on the NSIS Wiki
+Source: [Auto-uninstall old before installing new](https://nsis.sourceforge.io/Auto-uninstall_old_before_installing_new) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Auto-uninstall_old_before_installing_new))

@@ -245,4 +245,4 @@ Cheers!
 
 ---
 
-Source: [Installing the Microsoft .NET Framework](https://nsis.sourceforge.io/Installing_the_Microsoft_.NET_Framework) on the NSIS Wiki
+Source: [Installing the Microsoft .NET Framework](https://nsis.sourceforge.io/Installing_the_Microsoft_.NET_Framework) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Installing_the_Microsoft_.NET_Framework))

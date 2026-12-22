@@ -161,4 +161,4 @@ FunctionEnd
 
 ---
 
-Source: [Winamp Plugin Installer Scripts](https://nsis.sourceforge.io/Winamp_Plugin_Installer_Scripts) on the NSIS Wiki
+Source: [Winamp Plugin Installer Scripts](https://nsis.sourceforge.io/Winamp_Plugin_Installer_Scripts) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Winamp_Plugin_Installer_Scripts))

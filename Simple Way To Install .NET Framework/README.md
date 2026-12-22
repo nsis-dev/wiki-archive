@@ -45,4 +45,4 @@ SectionEnd
 
 ---
 
-Source: [Simple Way To Install .NET Framework](https://nsis.sourceforge.io/Simple_Way_To_Install_.NET_Framework) on the NSIS Wiki
+Source: [Simple Way To Install .NET Framework](https://nsis.sourceforge.io/Simple_Way_To_Install_.NET_Framework) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Simple_Way_To_Install_.NET_Framework))

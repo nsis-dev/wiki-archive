@@ -158,4 +158,4 @@ ${VersionCompleteXXXN} ${VERSION_SHORT} VERSION_FOUR ${REVISION}
 
 ---
 
-Source: [VersionCompleteXXXX](https://nsis.sourceforge.io/VersionCompleteXXXX) on the NSIS Wiki
+Source: [VersionCompleteXXXX](https://nsis.sourceforge.io/VersionCompleteXXXX) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/VersionCompleteXXXX))

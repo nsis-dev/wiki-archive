@@ -81,4 +81,4 @@ FunctionEnd
 
 ---
 
-Source: [A slightly better Java Launcher](https://nsis.sourceforge.io/A_slightly_better_Java_Launcher) on the NSIS Wiki
+Source: [A slightly better Java Launcher](https://nsis.sourceforge.io/A_slightly_better_Java_Launcher) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/A_slightly_better_Java_Launcher))

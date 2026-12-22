@@ -73,4 +73,4 @@ I've also included **`DetailPrint`** lines to display the DirectX status in the 
 
 ---
 
-Source: [DirectX Installation with Web Installer](https://nsis.sourceforge.io/DirectX_Installation_with_Web_Installer) on the NSIS Wiki
+Source: [DirectX Installation with Web Installer](https://nsis.sourceforge.io/DirectX_Installation_with_Web_Installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/DirectX_Installation_with_Web_Installer))

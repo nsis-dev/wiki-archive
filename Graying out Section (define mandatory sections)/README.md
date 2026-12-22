@@ -40,4 +40,4 @@ SectionIn RO
 
 ---
 
-Source: [Graying out Section (define mandatory sections)](https://nsis.sourceforge.io/Graying_out_Section_%28define_mandatory_sections%29) on the NSIS Wiki
+Source: [Graying out Section (define mandatory sections)](https://nsis.sourceforge.io/Graying_out_Section_%28define_mandatory_sections%29) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Graying_out_Section_%28define_mandatory_sections%29))

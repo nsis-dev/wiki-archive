@@ -79,4 +79,4 @@ it freely.
 
 ---
 
-Source: [Windows components](https://nsis.sourceforge.io/Windows_components) on the NSIS Wiki
+Source: [Windows components](https://nsis.sourceforge.io/Windows_components) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Windows_components))

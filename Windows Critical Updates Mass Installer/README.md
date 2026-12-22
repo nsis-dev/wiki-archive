@@ -159,4 +159,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [Windows Critical Updates Mass Installer](https://nsis.sourceforge.io/Windows_Critical_Updates_Mass_Installer) on the NSIS Wiki
+Source: [Windows Critical Updates Mass Installer](https://nsis.sourceforge.io/Windows_Critical_Updates_Mass_Installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Windows_Critical_Updates_Mass_Installer))

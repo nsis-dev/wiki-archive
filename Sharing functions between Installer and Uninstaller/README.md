@@ -81,4 +81,4 @@ SectionEnd
 
 ---
 
-Source: [Sharing functions between Installer and Uninstaller](https://nsis.sourceforge.io/Sharing_functions_between_Installer_and_Uninstaller) on the NSIS Wiki
+Source: [Sharing functions between Installer and Uninstaller](https://nsis.sourceforge.io/Sharing_functions_between_Installer_and_Uninstaller) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Sharing_functions_between_Installer_and_Uninstaller))

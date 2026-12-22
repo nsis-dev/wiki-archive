@@ -285,4 +285,4 @@ SectionEnd
 
 ---
 
-Source: [Image in installer window background](https://nsis.sourceforge.io/Image_in_installer_window_background) on the NSIS Wiki
+Source: [Image in installer window background](https://nsis.sourceforge.io/Image_in_installer_window_background) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Image_in_installer_window_background))

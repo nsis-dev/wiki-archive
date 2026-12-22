@@ -342,4 +342,4 @@ Jacob Metro
 
 ---
 
-Source: [Using the /LANGid for User Input](https://nsis.sourceforge.io/Using_the_/LANGid_for_User_Input) on the NSIS Wiki
+Source: [Using the /LANGid for User Input](https://nsis.sourceforge.io/Using_the_/LANGid_for_User_Input) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Using_the_/LANGid_for_User_Input))

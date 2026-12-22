@@ -95,4 +95,4 @@ The above macro is using API calls to
 
 ---
 
-Source: [Adding Language strings as resources](https://nsis.sourceforge.io/Adding_Language_strings_as_resources) on the NSIS Wiki
+Source: [Adding Language strings as resources](https://nsis.sourceforge.io/Adding_Language_strings_as_resources) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_Language_strings_as_resources))

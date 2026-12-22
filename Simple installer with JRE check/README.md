@@ -305,4 +305,4 @@ SectionEnd
 
 ---
 
-Source: [Simple installer with JRE check](https://nsis.sourceforge.io/Simple_installer_with_JRE_check) on the NSIS Wiki
+Source: [Simple installer with JRE check](https://nsis.sourceforge.io/Simple_installer_with_JRE_check) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Simple_installer_with_JRE_check))

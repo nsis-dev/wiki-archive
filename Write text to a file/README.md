@@ -21,4 +21,4 @@ FileClose $9 ; Closes the filled file
 
 ---
 
-Source: [Write text to a file](https://nsis.sourceforge.io/Write_text_to_a_file) on the NSIS Wiki
+Source: [Write text to a file](https://nsis.sourceforge.io/Write_text_to_a_file) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Write_text_to_a_file))

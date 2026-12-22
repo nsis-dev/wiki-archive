@@ -1075,4 +1075,4 @@ FunctionEnd
 
 ---
 
-Source: [InstFiles Cancel - Allowing a user to cancel installation during InstFiles](https://nsis.sourceforge.io/InstFiles_Cancel_-_Allowing_a_user_to_cancel_installation_during_InstFiles) on the NSIS Wiki
+Source: [InstFiles Cancel - Allowing a user to cancel installation during InstFiles](https://nsis.sourceforge.io/InstFiles_Cancel_-_Allowing_a_user_to_cancel_installation_during_InstFiles) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/InstFiles_Cancel_-_Allowing_a_user_to_cancel_installation_during_InstFiles))

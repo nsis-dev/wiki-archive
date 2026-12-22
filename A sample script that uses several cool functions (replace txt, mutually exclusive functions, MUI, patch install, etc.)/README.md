@@ -441,4 +441,4 @@ I created the ini files with [HM NIS Edit](https://nsis.sourceforge.io/HM_NIS_Ed
 
 ---
 
-Source: [A sample script that uses several cool functions (replace txt, mutually exclusive functions, MUI, patch install, etc.)](https://nsis.sourceforge.io/A_sample_script_that_uses_several_cool_functions_%28replace_txt,_mutually_exclusive_functions,_MUI,_patch_install,_etc.%29) on the NSIS Wiki
+Source: [A sample script that uses several cool functions (replace txt, mutually exclusive functions, MUI, patch install, etc.)](https://nsis.sourceforge.io/A_sample_script_that_uses_several_cool_functions_%28replace_txt,_mutually_exclusive_functions,_MUI,_patch_install,_etc.%29) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/A_sample_script_that_uses_several_cool_functions_%28replace_txt,_mutually_exclusive_functions,_MUI,_patch_install,_etc.%29))

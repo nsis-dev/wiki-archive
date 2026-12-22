@@ -131,4 +131,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [One Installer with Different Installation Files Each Time](https://nsis.sourceforge.io/One_Installer_with_Different_Installation_Files_Each_Time) on the NSIS Wiki
+Source: [One Installer with Different Installation Files Each Time](https://nsis.sourceforge.io/One_Installer_with_Different_Installation_Files_Each_Time) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/One_Installer_with_Different_Installation_Files_Each_Time))

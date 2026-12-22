@@ -54,4 +54,4 @@ laibr@wyeth.com
 
 ---
 
-Source: [Toggle Add/Remove Programs (W2K)](https://nsis.sourceforge.io/Toggle_Add/Remove_Programs_%28W2K%29) on the NSIS Wiki
+Source: [Toggle Add/Remove Programs (W2K)](https://nsis.sourceforge.io/Toggle_Add/Remove_Programs_%28W2K%29) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Toggle_Add/Remove_Programs_%28W2K%29))

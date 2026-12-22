@@ -105,4 +105,4 @@ This prevents yet another warning message.
 
 ---
 
-Source: [Signing an Uninstaller](https://nsis.sourceforge.io/Signing_an_Uninstaller) on the NSIS Wiki
+Source: [Signing an Uninstaller](https://nsis.sourceforge.io/Signing_an_Uninstaller) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Signing_an_Uninstaller))

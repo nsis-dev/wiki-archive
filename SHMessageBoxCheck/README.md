@@ -178,4 +178,4 @@ Var _lastReturnValue
 
 ---
 
-Source: [SHMessageBoxCheck](https://nsis.sourceforge.io/SHMessageBoxCheck) on the NSIS Wiki
+Source: [SHMessageBoxCheck](https://nsis.sourceforge.io/SHMessageBoxCheck) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/SHMessageBoxCheck))

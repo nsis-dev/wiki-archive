@@ -719,4 +719,4 @@ Re-Compiled with NSIS 3 new release. (May 24, 2013)
 
 ---
 
-Source: [Get size on disk](https://nsis.sourceforge.io/Get_size_on_disk) on the NSIS Wiki
+Source: [Get size on disk](https://nsis.sourceforge.io/Get_size_on_disk) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_size_on_disk))
