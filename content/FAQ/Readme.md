@@ -44,7 +44,7 @@ A [plugin](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category
 
 > NSIS searches for plug-ins in the Plugins folder under your NSIS directory and lists all of their available functions. You can use [`!addplugindir`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Reference/!addplugindir) to tell NSIS to search in other directories too.
 
--- NSIS manual, [chapter 2 "Tutorial: The Basics"](http://nsis.sourceforge.net/Docs/Chapter2.html#tutplugin).
+-- NSIS manual, [chapter 2 "Tutorial: The Basics"](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter2.html#tutplugin).
 
 #### NSIS plugin installation
 
@@ -202,7 +202,7 @@ Well since \[Feb 2014\] InstExpl suffers from problems naming file names and dir
 #### Decompilers
 
 - [7-zip](http://www.7-zip.org) Since version 9.34 \[Jun 2014\] [till 15.06. \[Jun 2015](https://sourceforge.net/p/sevenzip/discussion/45797/thread/5d10a376/#6e1d/3fa3/6840/fe9c)\] it'll extract \*beside the files of the setup\* the compiled script code to a file named **\[NSIS\].nsi**
-- **[NullsoftDecompiler](../Pages/NullsoftDecompiler/README.md)** or NSIDis\
+- **[NullsoftDecompiler](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NullsoftDecompiler)** or NSIDis\
   NSIDis is a open source Python script that'll help you to nearly fully recover your NSIS-installation scripts. Its state is currently alpha - and so not very user friendly and stable.
 - [NSIS Reversing Suite](https://github.com/isra17/nrs) NRS is a set of Python librairies used to unpack and analysis NSIS installer's data. It also has an IDA plugin used to disassembly the NSIS Script of an installer.
 - [NsisDecompiler](https://github.com/Noice2k/NsisDecompiler)
@@ -390,7 +390,7 @@ Last but not least, donations, in any form (beer/food/money), are always thankfu
 
 ### Is there any program that would help me to script?
 
-[HM NIS Edit](../Pages/HM%20NIS%20Edit/README.md) is an editor with a script creation wizard and dialog designer.
+[HM NIS Edit](https://web.archive.org/web/2026/https://nsis.sourceforge.io/HM_NIS_Edit) is an editor with a script creation wizard and dialog designer.
 
 For more editors, have a look at the [NSIS related software category](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:Related_Software).
 
@@ -414,15 +414,15 @@ See the [download page](https://web.archive.org/web/2026/https://nsis.sourceforg
 
 ### Where can I find some example scripts?
 
-The [Simple tutorials](../Pages/Simple%20tutorials/README.md) has basic examples. More examples can be found in the <i>NSIS program folder</i> under the <i>Examples</i> folder, this wiki [Examples](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:Code_Examples) and the \[//nsis.sourceforge.io/Docs/ Documentation\].
+The [Simple tutorials](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Simple_tutorials) has basic examples. More examples can be found in the <i>NSIS program folder</i> under the <i>Examples</i> folder, this wiki [Examples](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:Code_Examples) and the \[//nsis.sourceforge.io/Docs/ Documentation\].
 
 ### Which command line parameters can be used to configure installers?
 
-These options are also documented in the NSIS documentation [here](http://nsis.sourceforge.net/Docs/Chapter3.html#3.2.1).
+These options are also documented in the NSIS documentation [here](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter3.html#3.2.1).
 
 - `/S`\
   Silent installation
-  - **Related to:** [`IfSilent`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Reference/IfSilent), [`SilentInstall`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.36), [`SilentUnInstall`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.37), [`SetSilent`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.16), [Silent Installers/Uninstallers](http://nsis.sourceforge.net/Docs/Chapter4.html#4.12)
+  - **Related to:** [`IfSilent`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Reference/IfSilent), [`SilentInstall`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.36), [`SilentUnInstall`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.37), [`SetSilent`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.16), [Silent Installers/Uninstallers](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.12)
 - `/NCRC`\
   Skip CRC check of the installer, ignored if `CRCCheck force` was set in the installer
   - **Related to:** `CRCCheck`
@@ -531,7 +531,7 @@ This is where most of the common problems encountered with the Modern User Inter
 
 ### How can I create an installer with a Modern UI?
 
-See the [Modern UI Readme](https://nsis.sourceforge.io/Docs/Modern%20UI/Readme.html) in the **Docs\Modern UI** folder.
+See the [Modern UI Readme](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Docs/Modern%20UI/Readme.html) in the **Docs\Modern UI** folder.
 
 Modern UI examples can be found in the **Examples\Modern UI** folder.
 
@@ -604,7 +604,7 @@ A System plug-in tutorial is available at [this Wiki page](../Pages/Calling%20an
 
 ### InstallOptions: Is there a GUI available to create dialogs
 
-Yes, there are a few. See the [list in this Wiki](../Pages/List%20of%20InstallOptions%20form%20designers/README.md).
+Yes, there are a few. See the [list in this Wiki](https://web.archive.org/web/2026/https://nsis.sourceforge.io/List_of_InstallOptions_form_designers).
 
 ### InstallOptions: Show a custom page when a section has been selected
 
@@ -614,9 +614,9 @@ See [this Wiki page](../Examples/Show%20custom%20page%20when%20a%20section%20has
 
 #### How to Enable/Disable a control
 
-Use the standard NSIS [EnableWindow](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.4) command.
+Use the standard NSIS [EnableWindow](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.4) command.
 
-NSDialogs lets you pop the hwnd of a control created via [\${NSD_Create\*}](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-create). EnableWindow takes a hwnd as one of its parameters. With this, you can easily enable/disable a control.
+NSDialogs lets you pop the hwnd of a control created via [\${NSD_Create\*}](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-create). EnableWindow takes a hwnd as one of its parameters. With this, you can easily enable/disable a control.
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -661,9 +661,9 @@ SectionEnd
 
 #### How to Show/Hide a control
 
-Use the standard NSIS [ShowWindow](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.17) command.
+Use the standard NSIS [ShowWindow](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.17) command.
 
-NSDialogs lets you pop the hwnd of a control created via [\${NSD_Create\*}](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-create). ShowWindow takes a hwnd as one of its parameters. With this, you can easily show/hide a control.
+NSDialogs lets you pop the hwnd of a control created via [\${NSD_Create\*}](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-create). ShowWindow takes a hwnd as one of its parameters. With this, you can easily show/hide a control.
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -708,7 +708,7 @@ SectionEnd
 
 #### How to create a label with center-aligned text
 
-Center-aligned text - where the text is always centered within the control, no matter its size, is often useful for presentation purposes. Making a label's text center-aligned is simple, using [\${NSD_AddStyle}](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) add the \${SS_CENTER} style.
+Center-aligned text - where the text is always centered within the control, no matter its size, is often useful for presentation purposes. Making a label's text center-aligned is simple, using [\${NSD_AddStyle}](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) add the \${SS_CENTER} style.
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -802,11 +802,11 @@ SectionEnd
 
 #### How to create a Text Password control
 
-See the [nsDialogs](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html) documentation - a Password control is one of the controls supported by default; \${NSD_CreatePassword}
+See the [nsDialogs](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html) documentation - a Password control is one of the controls supported by default; \${NSD_CreatePassword}
 
 #### How to set the character used by a Text Password control
 
-By default a Text Password control will use asterisks (\*\*\*\*\*) with '[XPStyle](http://nsis.sourceforge.net/Docs/Chapter4.html?title=XPStyle#4.8.1.46) off', or fat dots with 'XPStyle on' as the password characters to mask the text. You can change this character using [SendMessage](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [EM_SETPASSWORDCHAR](http://social.msdn.microsoft.com/Search/en-US/?query=win32+EM_SETPASSWORDCHAR) flag.
+By default a Text Password control will use asterisks (\*\*\*\*\*) with '[XPStyle](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=XPStyle#4.8.1.46) off', or fat dots with 'XPStyle on' as the password characters to mask the text. You can change this character using [SendMessage](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [EM_SETPASSWORDCHAR](http://social.msdn.microsoft.com/Search/en-US/?query=win32+EM_SETPASSWORDCHAR) flag.
 
 The password character is identified by its ASCII or UNICODE index; keep in mind that the font you use for your installer may not support the character you wish to use.
 
@@ -839,11 +839,11 @@ SectionEnd
 
 #### How to hide/show passwords in a Text Password control
 
-By using [SendMessage](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [EM_SETPASSWORDCHAR](http://social.msdn.microsoft.com/Search/en-US/?query=win32+EM_SETPASSWORDCHAR) flag, specifying the character as 0 (zero), you can make a password visible, and invisible again by specifying a non-zero character.
+By using [SendMessage](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [EM_SETPASSWORDCHAR](http://social.msdn.microsoft.com/Search/en-US/?query=win32+EM_SETPASSWORDCHAR) flag, specifying the character as 0 (zero), you can make a password visible, and invisible again by specifying a non-zero character.
 
 See also the [How to set the character used by a Text Password control](../Examples/NsDialogs%20FAQ/README.md#how-to-set-the-character-used-by-a-text-password-control) entry.
 
-**NOTE** The Password control has to be forcibly redrawn after changing the mask character. This is done by hiding and then showing the control using [ShowWindow](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.17).
+**NOTE** The Password control has to be forcibly redrawn after changing the mask character. This is done by hiding and then showing the control using [ShowWindow](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.17).
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -898,11 +898,11 @@ System::Call "user32::SendMessageW(i $hwnd, i ${EM_SETPASSWORDCHAR}, i 9679, i 0
 
 #### How to create a Numbers-only Text control
 
-See the [nsDialogs](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html) documentation - a Numbers-only control is one of the controls supported by default; \${NSD_CreateNumber}
+See the [nsDialogs](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html) documentation - a Numbers-only control is one of the controls supported by default; \${NSD_CreateNumber}
 
 #### How to create a Read-only Text control
 
-The read-only state of a Text control can be set using [SendMessage](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [EM_SETREADONLY](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+EM_SETREADONLY) flag.
+The read-only state of a Text control can be set using [SendMessage](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [EM_SETREADONLY](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+EM_SETREADONLY) flag.
 
 Note that a read-only Edit (Text) control is *not* the same as a disabled Text control. A disabled Text control will display its text grayed out, a read-only Text control remains black on a light grey background. In addition, a disabled multi-line Text control cannot be scrolled. A read-only multi-line Text control, on the other hand, *can* be scrolled.
 
@@ -1022,7 +1022,7 @@ FunctionEnd
 
 ##### How to create two groups of RadioButtons
 
-Use [\${NSD_AddStyle}](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the [WS_GROUP](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+WS_GROUP) style to the first radiobutton of each group. In Windows' UI handling, all radiobuttons are considered to be part of the same group if no group starter is defined.
+Use [\${NSD_AddStyle}](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the [WS_GROUP](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+WS_GROUP) style to the first radiobutton of each group. In Windows' UI handling, all radiobuttons are considered to be part of the same group if no group starter is defined.
 
 Therefore, to have two radiobutton groups of two radiobuttons each, you must specify a group starter for each, otherwise the third and fourth radiobuttons will be considered part of the first group.
 
@@ -1069,7 +1069,7 @@ SectionEnd
 
 ##### How to easily handle radiobutton selections
 
-Often you do not want to specify separate [OnClick](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-onclick) functions for each radiobutton...
+Often you do not want to specify separate [OnClick](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-onclick) functions for each radiobutton...
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -1154,7 +1154,7 @@ Section ""
 SectionEnd
 ```
 
-However, you can eliminate both by making use of the [getUserData](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-getuserdata) and [setUserData](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-setuserdata) commands of nsDialogs. Using these \*UserData commands, you can store data in a control and easily retrieve this later.
+However, you can eliminate both by making use of the [getUserData](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-getuserdata) and [setUserData](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-setuserdata) commands of nsDialogs. Using these \*UserData commands, you can store data in a control and easily retrieve this later.
 
 To simplify the use of these commands, we'll be using the header from [NsDialogs UserData](../Examples/NsDialogs%20UserData/README.md).
 
@@ -1331,7 +1331,7 @@ Note also that the UpDown control's sizes are all zero. This is because Windows 
 
 ##### How to create a custom-styled UpDown control
 
-Unfortunately, most of the UpDown control's styles can't be set -after- the UpDown control has been created, meaning you can't use [\${NSD_AddStyle}](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the style after the fact, and you'd have to either adjust the defines from the typical UpDown control, or create the control manually through [nsDialogs::CreateControl](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-createcontrol).
+Unfortunately, most of the UpDown control's styles can't be set -after- the UpDown control has been created, meaning you can't use [\${NSD_AddStyle}](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the style after the fact, and you'd have to either adjust the defines from the typical UpDown control, or create the control manually through [nsDialogs::CreateControl](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-createcontrol).
 
 For example, you may wish to have left/right arrows rather than up/down arrows - and you may wish those separate from the Number text field as otherwise the left/right arrows appear too small. To do this, the \${UDS_ALIGNRIGHT} style needs to be removed, and the \${UDS_HORZ} style added - and, unlike the previous example, the position and size of the UpDown control should be set directly as it won't be integrated with the Number text field 'buddy' anymore:
 
@@ -1355,7 +1355,7 @@ FunctionEnd
 
 ##### How to detect UpDown control interaction
 
-You can detect an UpDown control interaction using the [\${NSD_OnNotify}](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-onnotify) callback, checking whether the message is \${UDN_DELTAPOS} and then getting the information out of the data packet using the System plugin:
+You can detect an UpDown control interaction using the [\${NSD_OnNotify}](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-onnotify) callback, checking whether the message is \${UDN_DELTAPOS} and then getting the information out of the data packet using the System plugin:
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -1531,9 +1531,9 @@ You'll still have to take care to not use -more- steps than you have specified i
 
 Sometimes you might not know anything about progress - for example, you're simply executing a task that may take some time but there's no way to tell how far along that task you are. In that case you might want to use a so-called Marquee progress bar that simply loops from left to right endlessly.
 
-There is one caveat to this: You can't use a Marquee progress bar unless you use an interface that uses XP styles (see also [XPStyle](http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.46)).
+There is one caveat to this: You can't use a Marquee progress bar unless you use an interface that uses XP styles (see also [XPStyle](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.46)).
 
-Other than that, it's smooth sailing by using [\${NSD_AddStyle}](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the [PBS_MARQUEE](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+PBS_MARQUEE) style to the progress bar.
+Other than that, it's smooth sailing by using [\${NSD_AddStyle}](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the [PBS_MARQUEE](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+PBS_MARQUEE) style to the progress bar.
 
 Here's an example of doing exactly that:
 
@@ -1588,7 +1588,7 @@ A Smooth Progress Bar is one that is not cut up into small rectangles - i.e. the
 
 Unfortunately, there are two caveats in this case:
 
-1\. The standard Progress Bar is styled by XP styles which override this style. For the same reason you can't have a Marquee progress bar \_without\_ XP Styles, you can't have a Smooth progress bar \_with\_ XP Styles (see also [XPStyle](http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.46)).
+1\. The standard Progress Bar is styled by XP styles which override this style. For the same reason you can't have a Marquee progress bar \_without\_ XP Styles, you can't have a Smooth progress bar \_with\_ XP Styles (see also [XPStyle](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.46)).
 
 2\. The Smooth style ([PBS_SMOOTH](http://social.msdn.microsoft.com/Search/en-US?query=PBS_SMOOTH)) can't be added -after- the control has been created by nsDialogs. So you have to create it with that style already set.
 
@@ -1967,15 +1967,15 @@ Vytautas
 
 This Wiki contains all the information you need to know about this:
 
-[Setting Environment Variables](../Pages/Setting%20Environment%20Variables/README.md), [Setting Environment Variables to Active Installer Process](../Pages/Setting%20Environment%20Variables%20to%20Active%20Installer%20Process/README.md).
+[Setting Environment Variables](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables), [Setting Environment Variables to Active Installer Process](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables_to_Active_Installer_Process).
 
 It also contains information about changing the PATH environment variable:
 
-[Path Manipulation](../Pages/Path%20Manipulation/README.md), [Path manipulation with all users/current user selection in run-time](../Pages/Path%20manipulation%20with%20all%20users/current%20user%20selection%20in%20run-time/README.md).
+[Path Manipulation](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Path_Manipulation), [Path manipulation with all users/current user selection in run-time](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Path_manipulation_with_all_users/current_user_selection_in_run-time).
 
 ### How can I get input from the user?
 
-Use InstallOptions plug-in to create custom dialogs during the installation process. For an examples, see the 'Examples\InstallOptions' folder. For documentation, see the ['Docs\InstallOptions'](http://nsis.sourceforge.net/Docs/InstallOptions/Readme.html) folder.
+Use InstallOptions plug-in to create custom dialogs during the installation process. For an examples, see the 'Examples\InstallOptions' folder. For documentation, see the ['Docs\InstallOptions'](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/InstallOptions/Readme.html) folder.
 
 ### How can I get the installer filename?
 
@@ -1989,15 +1989,15 @@ System::Call "kernel32::GetModuleFileNameA(i 0, t .R0, i 1024) i r1"
 ; $R0 will contain the installer filename
 ```
 
-More information can be found at [Get installer filename](../Pages/Get%20installer%20filename/README.md)
+More information can be found at [Get installer filename](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_installer_filename)
 
 ### How can I install the Visual Basic 6.0 runtimes?
 
-See appendix B of the NSIS 2.01 Users Manual or [this Wiki page](../Pages/How%20to%20install%20the%20VB6%20runtimes/README.md).
+See appendix B of the NSIS 2.01 Users Manual or [this Wiki page](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_install_the_VB6_runtimes).
 
 ### How can I let my application appear in Add/Remove Programs?
 
-See appendix D of the NSIS Documentation (NSIS User Manual) or [this Wiki page](../Pages/Add%20uninstall%20information%20to%20Add/Remove%20Programs/README.md).
+See appendix D of the NSIS Documentation (NSIS User Manual) or [this Wiki page](../Pages/Add%20uninstall%20information%20to%20Add-Remove%20Programs/README.md).
 
 ### How can I make sure the user installing my software has admin rights?
 
@@ -2005,11 +2005,11 @@ Use the UserInfo plug-in. For an example see the 'Examples\UserInfo' folder.
 
 ### How can I read or write files?
 
-Use [FileOpen](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.2), [FileRead](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.3), [FileWrite](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.6), [FileSeek](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.5), and [FileClose](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.8) to manipulate files.
+Use [FileOpen](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.2), [FileRead](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.3), [FileWrite](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.6), [FileSeek](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.5), and [FileClose](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.5.8) to manipulate files.
 
 You can find a small example showing how to replace a line [here](../Examples/Reading%20and%20Writing%20in%20files/README.md).
 
-Note that if INI files are in the question, it might be easier to use [WriteINIStr](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.2.13), [ReadINIStr](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.2.10), [DeleteINIStr](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.2.2), and [DeleteINISec](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.2.1).
+Note that if INI files are in the question, it might be easier to use [WriteINIStr](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.2.13), [ReadINIStr](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.2.10), [DeleteINIStr](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.2.2), and [DeleteINISec](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.2.1).
 
 ### How can I use conditional execution (If ... EndIf equivalent)?
 
@@ -2067,7 +2067,7 @@ MessageBox MB_OK '"A quote from a wise man" said the wise man' ; this one shows 
 MessageBox MB_OK "That would be $$60" ; this the first $ will escape the second.
 ```
 
-For more information see the [Script File Format](http://nsis.sourceforge.net/Docs/Chapter4.html#4.1) section in the documentation.
+For more information see the [Script File Format](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.1) section in the documentation.
 
 #### Build a RegExp that will grab NSIS strings
 
@@ -2115,9 +2115,9 @@ Use it for NSIS syntax highlighting in ya editor's configuration or for better c
 There are currently 6 known methods to handle services using NSIS scripting:
 
 - Use Sunjammer's services plug-in: [Services.zip](../../public/images/5/51/Services.zip).
-- Use dselkirk's [NSIS Service Lib](../Pages/NSIS%20Service%20Lib/README.md).
+- Use dselkirk's [NSIS Service Lib](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Service_Lib).
 - Use sl's [nsSCM](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Service_Control_Manager_plugin_(install_services_and_drivers_on_NT/2K/XP))
-- Use doberlec's all-in-one Swiss scripting knife - [Nopey](../Pages/Nopey%20-%20system%20setting%20tool/README.md).
+- Use doberlec's all-in-one Swiss scripting knife - [Nopey](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Nopey_-_system_setting_tool).
 - Use Speed78's [NSIS Simple Service Plugin](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Simple_Service_Plugin)
 - Execute the NET command (use Exec, ExecWait or nsExec).
 - Execute your service EXE with special command line switches telling it what to do (use Exec, ExecWait or nsExec).
@@ -2157,7 +2157,7 @@ CreateShortcut "myshortcut.lnk" "notepad.exe" "$INSTDIR\Readme.txt"
 
 ### I am reading a file name from another file and Delete/FileOpen/CopyFiles don't work with the file name
 
-You probably forgot to remove the new line character from the end of the line. Use [TrimNewlines](http://nsis.sourceforge.net/Docs/AppendixE.html#E.2.14) to remove it.
+You probably forgot to remove the new line character from the end of the line. Use [TrimNewlines](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/AppendixE.html#E.2.14) to remove it.
 
 ### I want to create a syntax file for my favorite editor, how do I get a list of all NSIS commands
 
@@ -2604,7 +2604,7 @@ Section Test
 SectionEnd
 ```
 
-You can read more about this in: [Tutorial: Using labels in macro's](../Pages/Tutorial-%20Using%20labels%20in%20macro's/README.md)
+You can read more about this in: [Tutorial: Using labels in macro's](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Tutorial:_Using_labels_in_macro's)
 
 Although this is a reasonably minor Con, given the easy workaround, it should be clear that Functions do not suffer from any issues with labels at all.
 
@@ -2786,7 +2786,7 @@ FunctionEnd
 
 ### What is the best way to upgrade a (system) DLL file?
 
-Since NSIS 2.01, a new library installation system is included with NSIS. See [appendix B of the Users Manual](http://nsis.sf.net/Docs/AppendixB.html) for details.
+Since NSIS 2.01, a new library installation system is included with NSIS. See [appendix B of the Users Manual](https://web.archive.org/web/2026/http://nsis.sf.net/Docs/AppendixB.html) for details.
 
 ### When I use ExecWait uninstaller.exe it doesn't wait for the uninstaller?
 

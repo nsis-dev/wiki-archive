@@ -4,8 +4,8 @@ _Author: Red Wine_
 
 ## Description
 
-The following examples about setting environment variables are based on [Setting Environment Variables](../../Pages/Setting%20Environment%20Variables/README.md) by KiCHiK and provided for the subject [on this forum thread](http://forums.winamp.com/showthread.php?s=&postid=2084244).\
-Requires KiCHiK's [`WriteEnvStr.nsh`](../../Pages/Setting%20Environment%20Variables/README.md).
+The following examples about setting environment variables are based on [Setting Environment Variables](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables) by KiCHiK and provided for the subject [on this forum thread](http://forums.winamp.com/showthread.php?s=&postid=2084244).\
+Requires KiCHiK's [`WriteEnvStr.nsh`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables).
 
 ## The Code
 

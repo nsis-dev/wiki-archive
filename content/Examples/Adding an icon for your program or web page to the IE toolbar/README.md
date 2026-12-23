@@ -17,7 +17,7 @@ ${IEToolBarItem_Add} "GUID" "Name" "Exec" "Icon" "HotIcon" "DefVisible(Yes|No)"
 
 **GUID**
 
-Your application GUID. If you don't have one, use the function from [Create a GUID, a Globally Unique Identifier](../../Pages/Create%20a%20GUID,%20a%20Globally%20Unique%20Identifier/README.md) page.
+Your application GUID. If you don't have one, use the function from [Create a GUID, a Globally Unique Identifier](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Create_a_GUID,_a_Globally_Unique_Identifier) page.
 
 **Name**
 

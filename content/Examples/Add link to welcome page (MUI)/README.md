@@ -6,7 +6,7 @@ _Author: bholliger_
 
 This example shows how to add a link to the welcome page.
 
-More Information available in the [Modern UI Readme](http://nsis.sourceforge.net/Docs/Modern%20UI/Readme.html)
+More Information available in the [Modern UI Readme](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Modern%20UI/Readme.html)
 
 ## Example
 

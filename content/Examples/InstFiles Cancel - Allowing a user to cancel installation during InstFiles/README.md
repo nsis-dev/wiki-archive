@@ -4,7 +4,7 @@ _Author: ZeBoxx_
 
 ## `InstFiles` Cancel - why this page exits
 
-An oft-asked inquiry for NSIS is whether it is possible to cancel installation during [`InstFiles`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=Page&anchor=#4.5.4), the process where [Sections](http://nsis.sourceforge.net/Docs/Chapter2.html?title=Sections&anchor=#2.3.3) are evaluated and is typically used for the actual installation of files, modification of registry keys, launching of other (third party) installers, etc.
+An oft-asked inquiry for NSIS is whether it is possible to cancel installation during [`InstFiles`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=Page&anchor=#4.5.4), the process where [Sections](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter2.html?title=Sections&anchor=#2.3.3) are evaluated and is typically used for the actual installation of files, modification of registry keys, launching of other (third party) installers, etc.
 
 - [enable cancel button to stop in the middle of installation](http://forums.winamp.com/showthread.php?t=317977)
 - [Enable cancel button during install?](http://forums.winamp.com/showthread.php?t=275174)
@@ -13,7 +13,7 @@ An oft-asked inquiry for NSIS is whether it is possible to cancel installation d
 
 This `InstFiles` Cancel topic (IFC for short) presents one possible route to make this possible without requiring any changes to the NSIS code itself.
 
-As most users will be using [Modern UI 2](http://nsis.sourceforge.net/Docs/Modern%20UI/Readme.html) (MUI) as their user interface, this topic specifically addresses making things work while using MUI.  Other user interfaces may present their own unique problems or actually make things easier.
+As most users will be using [Modern UI 2](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Modern%20UI/Readme.html) (MUI) as their user interface, this topic specifically addresses making things work while using MUI.  Other user interfaces may present their own unique problems or actually make things easier.
 
 ## The problem superficially: the cancel button
 
@@ -46,7 +46,7 @@ SectionEnd
 
 ### Enabling the cancel button
 
-It is fairly simply to enable the cancel button by using [`GetDlgItem`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=GetDlgItem&anchor=#4.9.14.6) and [`EnableWindow`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=EnableWindow&anchor=#4.9.14.4), as the below script demonstrates:
+It is fairly simply to enable the cancel button by using [`GetDlgItem`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=GetDlgItem&anchor=#4.9.14.6) and [`EnableWindow`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=EnableWindow&anchor=#4.9.14.4), as the below script demonstrates:
 ( please note that code that goes unmodified is commented out for display purposes, simply remove the first column of semicolons/spaces to get a fully working example )
 
 ```nsis
@@ -170,7 +170,7 @@ Things get a little complex from here, so make sure you really want to do this. 
 
 #### Custom abort confirmation
 
-Let's start by creating our own confirmation question using a yes/no [`MessageBox`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=MessageBox&anchor=#4.9.4.15) when the user aborts (which calls the [`.onUserAbort`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=.onUserAbort&anchor=#4.7.2.1.9) callback, which is wrapped by MUI):
+Let's start by creating our own confirmation question using a yes/no [`MessageBox`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=MessageBox&anchor=#4.9.4.15) when the user aborts (which calls the [`.onUserAbort`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=.onUserAbort&anchor=#4.7.2.1.9) callback, which is wrapped by MUI):
 
 ```nsis
 ; !include "MUI2.nsh"
@@ -237,7 +237,7 @@ FunctionEnd
 
 #### Making sure the user aborted from `InstFiles`
 
-Now you need to figure out if the user aborted from the `InstFiles` page, and not any other page, so that you'll only run the pausing code where it is needed, without interfering with other pages.  You can do this by creating, setting and checking against a [Variable](http://nsis.sourceforge.net/Docs/Chapter4.html?title=Variables&anchor=#4.2).
+Now you need to figure out if the user aborted from the `InstFiles` page, and not any other page, so that you'll only run the pausing code where it is needed, without interfering with other pages.  You can do this by creating, setting and checking against a [Variable](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=Variables&anchor=#4.2).
 
 The below example adds a few dummy pages to test this part of the code on - they'll be removed from later examples.
 
@@ -359,7 +359,7 @@ So far so good.
 
 #### Pausing installation while waiting for confirmation
 
-Now you actually need to pause installation.  You can do this by setting another Variable when the user is presented with the question of whether they want to abort, which is then checked during installation.  If that variable indicates that the user is indeed currently trying to make this decision, then the installation process can simply be paused with a small Do / Loop out of LogicLib, with a short [`Sleep`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=Sleep&anchor=#4.9.7.8) function in it to slow evaluation down and keep CPU use from going to 100%.
+Now you actually need to pause installation.  You can do this by setting another Variable when the user is presented with the question of whether they want to abort, which is then checked during installation.  If that variable indicates that the user is indeed currently trying to make this decision, then the installation process can simply be paused with a small Do / Loop out of LogicLib, with a short [`Sleep`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=Sleep&anchor=#4.9.7.8) function in it to slow evaluation down and keep CPU use from going to 100%.
 
 Because you might want to check this repeatedly during a Section, it's best to make this a Macro or Function.  See the topic on [Macros vs Functions](../../FAQ/Readme.md#macro-vs-function) on the upsides and downsides to both.  One downside for our purposes is that instructions in macros count against the installation progress, so you might see a twitchy progress bar while the Do / Loop runs and NSIS detects it going back an instruction or two, then forward through them, then back again, etc.
 
@@ -477,11 +477,11 @@ So you have to stop the installer from actually exiting when the user aborts.  Y
 
 All you have to do, then, is copy that same code to the user making the decision that they -do- want to abort installation, and then somehow skip the remainder of the section and any following sections.  This can be done using another Variable to indicate that the user wants to abort, checking that, and then using some tricky Macro and `Goto` action if the user wanted to abort.  We can combine this code with the installer pausing code so that you don't need separate lines for this.
 
-The reason the tricky Macros and `Goto` are used is because calling the `Abort` function from within a section will signal an internal 'installation failed' routine that disables the Next button - with nowhere to go to re-enable it ([`.onInstFailed`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=.onInstFailed&anchor=#4.7.2.1.3) is called when the user presses the Cancel button -after- installation has already failed).
+The reason the tricky Macros and `Goto` are used is because calling the `Abort` function from within a section will signal an internal 'installation failed' routine that disables the Next button - with nowhere to go to re-enable it ([`.onInstFailed`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=.onInstFailed&anchor=#4.7.2.1.3) is called when the user presses the Cancel button -after- installation has already failed).
 
 _Please note that, as a result of this handling, `.onInstFailed` will -not- be called!_ Make sure you replace this function callback with a different one, and call it manually later on if you need it.
 
-A friendly message printed to the Details View indicates that a Section was aborted by referencing its name using the [`${__SECTION__}`](http://nsis.sourceforge.net/Docs/Chapter5.html?title=${__SECTION__}&anchor=#5.2.7.2) scope predefine.
+A friendly message printed to the Details View indicates that a Section was aborted by referencing its name using the [`${__SECTION__}`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter5.html?title=${__SECTION__}&anchor=#5.2.7.2) scope predefine.
 
 ```nsis
 ; !include "MUI2.nsh"
@@ -629,7 +629,7 @@ Let's address these here.
 
 ### UI clean-up
 
-The 'completed' text is easily handled by making use of NSIS's [`CompletedText`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=CompletedText&anchor=#4.8.1.10) installer attribute, we'll just need to set a Variable, used by `CompletedText`, in the last section - creating a "-Post" section specifically for this sort of thing is recommended. ( It can't be handled in the page's Leave function as this text is printed before the Leave function is triggered. )
+The 'completed' text is easily handled by making use of NSIS's [`CompletedText`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=CompletedText&anchor=#4.8.1.10) installer attribute, we'll just need to set a Variable, used by `CompletedText`, in the last section - creating a "-Post" section specifically for this sort of thing is recommended. ( It can't be handled in the page's Leave function as this text is printed before the Leave function is triggered. )
 
 Setting this also removes any need for the "Installation Aborted" `DetailPrint` we've been using.
 
@@ -1070,7 +1070,7 @@ FunctionEnd
 ## Known Issues
 
 - It's a lot of code changes for something so seemingly simple
-- This document isn't [Multiple Languages](http://nsis.sourceforge.net/Docs/Chapter4.html?title=Multiple+Languages&anchor=#4.10)-friendly at the time of this writing, re-using none of the langstrings defined for MUI, and not respecting RTL in the abort confirmation dialog.
+- This document isn't [Multiple Languages](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=Multiple+Languages&anchor=#4.10)-friendly at the time of this writing, re-using none of the langstrings defined for MUI, and not respecting RTL in the abort confirmation dialog.
 - When Canceling, the Details View gets an empty line added - the source of which this author has not yet identified.
 
 ---

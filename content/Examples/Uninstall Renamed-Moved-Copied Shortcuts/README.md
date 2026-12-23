@@ -5,7 +5,7 @@ _Author: Red Wine_
 ## Description
 
 The research on the subject uninstall shortcuts that have been possibly renamed and/or moved/copied started [on this forum thread](http://forums.winamp.com/showthread.php?s=&threadid=261212).\
-Requires [`RecFind.nsh`](../../Pages/RecFind-%20Recursive%20FindFirst,%20FindNext,%20FindClose/README.md) by Afrow UK and [ShellLink plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ShellLink_plug-in).
+Requires [`RecFind.nsh`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/RecFind:_Recursive_FindFirst,_FindNext,_FindClose) by Afrow UK and [ShellLink plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ShellLink_plug-in).
 
 ## The Code
 

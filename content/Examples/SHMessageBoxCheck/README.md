@@ -6,7 +6,7 @@
 
 For example this can be used to give the user a simple _Yes / No / Always Yes / Always No_ choice, e.g. when asking whether to remove files that weren't part of the original installation or have been modified.
 
-**`SHMessageBoxCheck`** is based on the [Windows API function of the same name](https://msdn.microsoft.com/library/windows/desktop/bb773836.aspx) called via the [NSIS System Plug-in](http://nsis.sourceforge.net/Docs/System/System.html).
+**`SHMessageBoxCheck`** is based on the [Windows API function of the same name](https://msdn.microsoft.com/library/windows/desktop/bb773836.aspx) called via the [NSIS System Plug-in](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/System/System.html).
 
 ## Usage
 

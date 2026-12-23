@@ -15,7 +15,7 @@ const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
 		<title>{title}</title>
 	</head>
 	<body>
-		<nav><a href={base}>NSIS Wiki</a> · <a href={`${base}FAQ`}>FAQ</a> · <a href={`${base}All_pages`}>All pages</a></nav>
+		<nav><a href={base}>NSIS Wiki</a> · <a href={`${base}FAQ`}>FAQ</a></nav>
 		<main><slot /></main>
 	</body>
 </html>

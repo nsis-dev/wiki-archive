@@ -26,7 +26,7 @@ Function .onInit.
 
 ## References
 
-- Manual: 4.9.13.1 (Section Management) at <http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.13>
+- Manual: 4.9.13.1 (Section Management) at <https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.13>
 
 ## Other methods
 

@@ -434,10 +434,10 @@ FunctionEnd
 
 This is not all my code. Some parts come from the NSIS Wiki (the mutually exclusive sections and the replace text functions). They come from:
 
-- [Advanced Replace within text II](../../Pages/Advanced%20Replace%20within%20text%20II/README.md) by rainmanp7
+- [Advanced Replace within text II](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Advanced_Replace_within_text_II) by rainmanp7
 - [Mutually Exclusive Sections](../Mutually%20Exclusive%20Sections/README.md) by KiCHiK
 
-I created the ini files with [HM NIS Edit](../../Pages/HM%20NIS%20Edit/README.md).
+I created the ini files with [HM NIS Edit](https://web.archive.org/web/2026/https://nsis.sourceforge.io/HM_NIS_Edit).
 
 ---
 

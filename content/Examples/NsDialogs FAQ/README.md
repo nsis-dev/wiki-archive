@@ -2,9 +2,9 @@
 
 ## How to Enable/Disable a control
 
-Use the standard NSIS [`EnableWindow`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.4) command.
+Use the standard NSIS [`EnableWindow`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.4) command.
 
-NSDialogs lets you pop the hwnd of a control created via [`${NSD_Create*}`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-create).  `EnableWindow` takes a hwnd as one of its parameters.  With this, you can easily enable/disable a control.
+NSDialogs lets you pop the hwnd of a control created via [`${NSD_Create*}`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-create).  `EnableWindow` takes a hwnd as one of its parameters.  With this, you can easily enable/disable a control.
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -49,9 +49,9 @@ SectionEnd
 
 ## How to Show/Hide a control
 
-Use the standard NSIS [`ShowWindow`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.17) command.
+Use the standard NSIS [`ShowWindow`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.17) command.
 
-NSDialogs lets you pop the hwnd of a control created via [`${NSD_Create*}`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-create).  `ShowWindow` takes a hwnd as one of its parameters.  With this, you can easily show/hide a control.
+NSDialogs lets you pop the hwnd of a control created via [`${NSD_Create*}`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-create).  `ShowWindow` takes a hwnd as one of its parameters.  With this, you can easily show/hide a control.
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -96,7 +96,7 @@ SectionEnd
 
 ## How to create a label with center-aligned text
 
-Center-aligned text - where the text is always centered within the control, no matter its size, is often useful for presentation purposes.  Making a label's text center-aligned is simple, using [`${NSD_AddStyle}`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) add the `${SS_CENTER}` style.
+Center-aligned text - where the text is always centered within the control, no matter its size, is often useful for presentation purposes.  Making a label's text center-aligned is simple, using [`${NSD_AddStyle}`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) add the `${SS_CENTER}` style.
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -190,11 +190,11 @@ SectionEnd
 
 ## How to create a Text Password control
 
-See the [nsDialogs](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html) documentation - a Password control is one of the controls supported by default; `${NSD_CreatePassword}`
+See the [nsDialogs](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html) documentation - a Password control is one of the controls supported by default; `${NSD_CreatePassword}`
 
 ## How to set the character used by a Text Password control
 
-By default a Text Password control will use asterisks (\*\*\*\*\*) with '[`XPStyle`](http://nsis.sourceforge.net/Docs/Chapter4.html?title=XPStyle#4.8.1.46) off', or fat dots with '`XPStyle on`' as the password characters to mask the text.  You can change this character using [`SendMessage`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [`EM_SETPASSWORDCHAR`](http://social.msdn.microsoft.com/Search/en-US/?query=win32+EM_SETPASSWORDCHAR) flag.
+By default a Text Password control will use asterisks (\*\*\*\*\*) with '[`XPStyle`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html?title=XPStyle#4.8.1.46) off', or fat dots with '`XPStyle on`' as the password characters to mask the text.  You can change this character using [`SendMessage`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [`EM_SETPASSWORDCHAR`](http://social.msdn.microsoft.com/Search/en-US/?query=win32+EM_SETPASSWORDCHAR) flag.
 
 The password character is identified by its ASCII or UNICODE index; keep in mind that the font you use for your installer may not support the character you wish to use.
 
@@ -228,11 +228,11 @@ SectionEnd
 
 ## How to hide/show passwords in a Text Password control
 
-By using [`SendMessage`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [`EM_SETPASSWORDCHAR`](http://social.msdn.microsoft.com/Search/en-US/?query=win32+EM_SETPASSWORDCHAR) flag, specifying the character as 0 (zero), you can make a password visible, and invisible again by specifying a non-zero character.
+By using [`SendMessage`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [`EM_SETPASSWORDCHAR`](http://social.msdn.microsoft.com/Search/en-US/?query=win32+EM_SETPASSWORDCHAR) flag, specifying the character as 0 (zero), you can make a password visible, and invisible again by specifying a non-zero character.
 
 See also the [How to set the character used by a Text Password control](#how-to-set-the-character-used-by-a-text-password-control) entry.
 
-**NOTE** The Password control has to be forcibly redrawn after changing the mask character.  This is done by hiding and then showing the control using [`ShowWindow`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.17).
+**NOTE** The Password control has to be forcibly redrawn after changing the mask character.  This is done by hiding and then showing the control using [`ShowWindow`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.17).
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -287,11 +287,11 @@ System::Call "user32::SendMessageW(i $hwnd, i ${EM_SETPASSWORDCHAR}, i 9679, i 0
 
 ## How to create a Numbers-only Text control
 
-See the [nsDialogs](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html) documentation - a Numbers-only control is one of the controls supported by default;  `${NSD_CreateNumber}`
+See the [nsDialogs](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html) documentation - a Numbers-only control is one of the controls supported by default;  `${NSD_CreateNumber}`
 
 ## How to create a Read-only Text control
 
-The read-only state of a Text control can be set using [`SendMessage`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [`EM_SETREADONLY`](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+EM_SETREADONLY) flag.
+The read-only state of a Text control can be set using [`SendMessage`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.9.14.10) with the [`EM_SETREADONLY`](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+EM_SETREADONLY) flag.
 
 Note that a read-only Edit (Text) control is _not_ the same as a disabled Text control.  A disabled Text control will display its text grayed out, a read-only Text control remains black on a light grey background.  In addition, a disabled multi-line Text control cannot be scrolled.  A read-only multi-line Text control, on the other hand, _can_ be scrolled.
 
@@ -411,7 +411,7 @@ FunctionEnd
 
 ### How to create two groups of RadioButtons
 
-Use [`${NSD_AddStyle}`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the [`WS_GROUP`](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+WS_GROUP) style to the first radiobutton of each group.
+Use [`${NSD_AddStyle}`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the [`WS_GROUP`](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+WS_GROUP) style to the first radiobutton of each group.
 In Windows' UI handling, all radiobuttons are considered to be part of the same group if no group starter is defined.
 
 Therefore, to have two radiobutton groups of two radiobuttons each, you must specify a group starter for each, otherwise the third and fourth radiobuttons will be considered part of the first group.
@@ -459,7 +459,7 @@ SectionEnd
 
 ### How to easily handle radiobutton selections
 
-Often you do not want to specify separate [`OnClick`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-onclick) functions for each radiobutton...
+Often you do not want to specify separate [`OnClick`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-onclick) functions for each radiobutton...
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -544,7 +544,7 @@ Section ""
 SectionEnd
 ```
 
-However, you can eliminate both by making use of the [`getUserData`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-getuserdata) and [`setUserData`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-setuserdata) commands of nsDialogs.  Using these \*UserData commands, you can store data in a control and easily retrieve this later.
+However, you can eliminate both by making use of the [`getUserData`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-getuserdata) and [`setUserData`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-setuserdata) commands of nsDialogs.  Using these \*UserData commands, you can store data in a control and easily retrieve this later.
 
 To simplify the use of these commands, we'll be using the header from [NsDialogs UserData](../NsDialogs%20UserData/README.md).
 
@@ -721,7 +721,7 @@ Note also that the UpDown control's sizes are all zero.  This is because Windows
 
 ### How to create a custom-styled UpDown control
 
-Unfortunately, most of the UpDown control's styles can't be set -after- the UpDown control has been created, meaning you can't use [`${NSD_AddStyle}`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the style after the fact, and you'd have to either adjust the defines from the typical UpDown control, or create the control manually through [`nsDialogs::CreateControl`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-createcontrol).
+Unfortunately, most of the UpDown control's styles can't be set -after- the UpDown control has been created, meaning you can't use [`${NSD_AddStyle}`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the style after the fact, and you'd have to either adjust the defines from the typical UpDown control, or create the control manually through [`nsDialogs::CreateControl`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#ref-createcontrol).
 
 For example, you may wish to have left/right arrows rather than up/down arrows - and you may wish those separate from the Number text field as otherwise the left/right arrows appear too small.  To do this, the `${UDS_ALIGNRIGHT}` style needs to be removed, and the `${UDS_HORZ}` style added - and, unlike the previous example, the position and size of the UpDown control should be set directly as it won't be integrated with the Number text field 'buddy' anymore:
 
@@ -745,7 +745,7 @@ FunctionEnd
 
 ### How to detect UpDown control interaction
 
-You can detect an UpDown control interaction using the [`${NSD_OnNotify}`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-onnotify) callback, checking whether the message is `${UDN_DELTAPOS}` and then getting the information out of the data packet using the System plugin:
+You can detect an UpDown control interaction using the [`${NSD_OnNotify}`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-onnotify) callback, checking whether the message is `${UDN_DELTAPOS}` and then getting the information out of the data packet using the System plugin:
 
 ```nsis
 !include "nsDialogs.nsh"
@@ -923,9 +923,9 @@ You'll still have to take care to not use -more- steps than you have specified i
 Sometimes you might not know anything about progress - for example, you're simply executing a task that may take some time but there's no way to tell how far along that task you are.
 In that case you might want to use a so-called Marquee progress bar that simply loops from left to right endlessly.
 
-There is one caveat to this: You can't use a Marquee progress bar unless you use an interface that uses XP styles (see also [`XPStyle`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.46)).
+There is one caveat to this: You can't use a Marquee progress bar unless you use an interface that uses XP styles (see also [`XPStyle`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.46)).
 
-Other than that, it's smooth sailing by using [`${NSD_AddStyle}`](http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the [`PBS_MARQUEE`](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+PBS_MARQUEE) style to the progress bar.
+Other than that, it's smooth sailing by using [`${NSD_AddStyle}`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/nsDialogs/Readme.html#mref-addstyle) to add the [`PBS_MARQUEE`](http://social.msdn.microsoft.com/Search/en-US/?Query=win32+PBS_MARQUEE) style to the progress bar.
 
 Here's an example of doing exactly that:
 
@@ -980,7 +980,7 @@ A Smooth Progress Bar is one that is not cut up into small rectangles - i.e. the
 
 Unfortunately, there are two caveats in this case:
 
-1. The standard Progress Bar is styled by XP styles which override this style.  For the same reason you can't have a Marquee progress bar \_without\_ XP Styles, you can't have a Smooth progress bar \_with\_ XP Styles (see also [`XPStyle`](http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.46)).
+1. The standard Progress Bar is styled by XP styles which override this style.  For the same reason you can't have a Marquee progress bar \_without\_ XP Styles, you can't have a Smooth progress bar \_with\_ XP Styles (see also [`XPStyle`](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.8.1.46)).
 
 2. The Smooth style ([`PBS_SMOOTH`](http://social.msdn.microsoft.com/Search/en-US?query=PBS_SMOOTH)) can't be added -after- the control has been created by nsDialogs.  So you have to create it with that style already set.
 

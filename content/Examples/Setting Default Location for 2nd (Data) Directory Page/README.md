@@ -238,7 +238,7 @@ Function GetRoot
 FunctionEnd
 ```
 
-NOTE: The [`GetRoot`](../../Pages/Get%20the%20Root%20Directory/README.md) Function was written by kichik.
+NOTE: The [`GetRoot`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_the_Root_Directory) Function was written by kichik.
 Hope this is of any help to someone!
 
 ---

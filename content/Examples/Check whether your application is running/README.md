@@ -8,7 +8,7 @@ It is much better to implement a method that involve some kind of cooperation fr
 However many of these methods also work without specific cooperation from the application.
 
 Choose your method below, and place the adequate code in your installer script.
-If you want to check at the very start, use the `.onInit` (installer) or `un.onInit` (uninstaller) [function](http://nsis.sourceforge.net/Docs/Chapter4.html#4.7). Or you may want to do it later, in a [section](http://nsis.sourceforge.net/Docs/Chapter4.html#4.6) or a [page callback function](http://nsis.sourceforge.net/Docs/Chapter4.html#4.5.3).
+If you want to check at the very start, use the `.onInit` (installer) or `un.onInit` (uninstaller) [function](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.7). Or you may want to do it later, in a [section](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.6) or a [page callback function](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter4.html#4.5.3).
 
 ## Using a DDE server
 
@@ -162,8 +162,8 @@ notRunning:
 
 Once you obtained the window handle with `FindWindow`, you can also use `SendMessage` to send [WM_CLOSE to close the application](http://support.microsoft.com/kb/178893). Note that this may not work gracefully with all applications, for example applications with multiple top-level windows.
 
-As `FindWindow` does not allow wildcards you may try this function to search for partial class name of a window - [http://nsis.sourceforge.net/Enhanced_FindWindow_for_variable_window_class_names](../../Pages/Enhanced%20FindWindow%20for%20variable%20window%20class%20names/README.md)
-and this function to match a partial title [http://nsis.sourceforge.net/Enhanced_FindWindow_for_variable_window_title_names](../../Pages/Enhanced%20FindWindow%20for%20variable%20window%20title%20names/README.md)
+As `FindWindow` does not allow wildcards you may try this function to search for partial class name of a window - [http://nsis.sourceforge.net/Enhanced_FindWindow_for_variable_window_class_names](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enhanced_FindWindow_for_variable_window_class_names)
+and this function to match a partial title [http://nsis.sourceforge.net/Enhanced_FindWindow_for_variable_window_title_names](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enhanced_FindWindow_for_variable_window_title_names)
 
 ## Using a registry entry
 
