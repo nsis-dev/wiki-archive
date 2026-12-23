@@ -1,31 +1,14 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
 import { url } from '../url';
 
-const pages = (await getCollection('wiki'))
-	.map((entry) => ({ id: entry.id, title: entry.body?.match(/^# (.+)$/m)?.[1] ?? entry.id }))
-	.sort((a, b) => a.title.localeCompare(b.title));
-const sections = ['Pages', 'Examples'].map((name) => [name, pages.filter((page) => page.id.startsWith(`${name}/`))] as const);
 ---
 
 <Layout title="NSIS Wiki backup">
-	<h1>NSIS Wiki backup</h1>
+	<h1>NSIS Wiki Archive</h1>
 	<p>
 		A selection from the <a href="https://nsis.sourceforge.io">NSIS</a> wiki. See
 		also the <a href={url('FAQ/Readme.md')}>frequently asked questions</a> and the
 		<a href={url('History/Readme.md')}>NSIS 1.x version history</a>.
 	</p>
-	{
-		sections.map(([name, list]) => (
-			<>
-				<h2>{name}</h2>
-				<ul>
-					{list.map((page) => (
-						<li><a href={url(page.id)}>{page.title}</a></li>
-					))}
-				</ul>
-			</>
-		))
-	}
 </Layout>
