@@ -11,6 +11,7 @@ const examples = (await getCollection('wiki', ({ id }) => id.startsWith('Example
 <Layout title="NSIS Wiki">
 	<h1>NSIS Wiki</h1>
 	<p><a href={`${base}FAQ/`}>Frequently asked questions</a></p>
+	<p><a href={`${base}History/`}>NSIS 1.x version history</a></p>
 	<h2>Examples</h2>
 	<ul>
 		{examples.map(({ id }) => <li><a href={`${base}${encodeURI(id)}/`}>{id.slice('Examples/'.length)}</a></li>)}
