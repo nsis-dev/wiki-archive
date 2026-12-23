@@ -4,10 +4,17 @@ import { glob } from 'astro/loaders';
 export const collections = {
 	wiki: defineCollection({
 		loader: glob({
-			base: '.',
-			pattern: ['Examples/*/README.md', 'FAQ/Readme.md', 'History/Readme.md'],
-			// keep folder names as URLs: /FAQ/, /History/, /Examples/<name>/
-			generateId: ({ entry }) => entry.replace(/\/readme\.md$/i, ''),
+			base: './content',
+			pattern: [
+				'Examples/*/README.md',
+				'FAQ/Readme.md',
+				'History/Readme.md',
+				'Pages/**/*.md',
+				'Index/README.md',
+				'Files.md',
+			],
+			// ids are paths in content/; src/wiki.json maps them to wiki paths
+			generateId: ({ entry }) => entry,
 		}),
 	}),
 };

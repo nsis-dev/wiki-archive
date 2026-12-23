@@ -1,19 +1,19 @@
 ---
-import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
-
-const base = import.meta.env.BASE_URL;
-const examples = (await getCollection('wiki', ({ id }) => id.startsWith('Examples/'))).sort((a, b) =>
-	a.id.localeCompare(b.id),
-);
+import { base } from '../url';
 ---
 
-<Layout title="NSIS Wiki">
-	<h1>NSIS Wiki</h1>
-	<p><a href={`${base}FAQ/`}>Frequently asked questions</a></p>
-	<p><a href={`${base}History/`}>NSIS 1.x version history</a></p>
-	<h2>Examples</h2>
+<Layout title="NSIS Wiki backup">
+	<h1>NSIS Wiki backup</h1>
+	<p>
+		This is a backup of the <a href="https://nsis.sourceforge.io">NSIS</a> (Nullsoft Scriptable Install System) wiki. It
+		is mainly meant for deep-linked content: pages and files keep their wiki paths, so links to them can still be
+		followed.
+	</p>
 	<ul>
-		{examples.map(({ id }) => <li><a href={`${base}${encodeURI(id)}/`}>{id.slice('Examples/'.length)}</a></li>)}
+		<li><a href={`${base}All_pages`}>All pages</a></li>
+		<li><a href={`${base}FAQ`}>Frequently asked questions</a></li>
+		<li><a href={`${base}NSIS_1.x_Version_History`}>NSIS 1.x version history</a></li>
+		<li><a href={`${base}Files`}>Uploaded files</a></li>
 	</ul>
 </Layout>

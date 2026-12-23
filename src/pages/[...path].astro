@@ -1,0 +1,57 @@
+---
+import { posix } from 'node:path';
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import { url } from '../url';
+import wiki from '../wiki.json';
+
+export async function getStaticPaths() {
+	const paths = wiki.pages as Record<string, string>;
+	const pages = (await getCollection('wiki')).map((entry) => {
+		if (!paths[entry.id]) throw new Error(`${entry.id} is missing from src/wiki.json`);
+		return { params: { path: paths[entry.id] }, props: { entry, to: '' } };
+	});
+	const redirects = Object.entries(wiki.redirects).map(([path, to]) => ({
+		params: { path },
+		props: { entry: undefined, to },
+	}));
+	return [...pages, ...redirects];
+}
+
+const { entry, to } = Astro.props;
+const target = entry ? '' : to.startsWith('https://') ? to : url(to)!;
+const title = entry?.body?.match(/^# (.+)$/m)?.[1] ?? Astro.params.path!.replaceAll('_', ' ');
+
+// the Markdown links between files (for GitHub); point them at the wiki paths
+const html = (entry?.rendered?.html ?? '').replace(
+	/(<(?:a|img)\b[^>]*?\s(?:href|src)=")(?![a-z]+:|\/|#)([^"]*)"/gi,
+	(match, start, href) => {
+		const decoded = href.replace(/&#x([0-9a-f]+);/gi, (_: string, code: string) => String.fromCodePoint(parseInt(code, 16))).replaceAll('&amp;', '&');
+		const [file, hash] = decoded.split('#');
+		// ids and src/wiki.json paths are relative to content/, links to public/ leave it
+		const path = posix.join('content', posix.dirname(entry!.id), decodeURIComponent(file)).replace(/^content\//, '');
+		const resolved = url(path + (hash ? `#${hash}` : ''));
+		return resolved ? `${start}${resolved}"` : match;
+	},
+);
+---
+
+{
+	entry ? (
+		<Layout title={title}>
+			<Fragment set:html={html} />
+		</Layout>
+	) : (
+		<html lang="en">
+			<head>
+				<meta charset="utf-8" />
+				<meta http-equiv="refresh" content={`0; url=${target}`} />
+				<link rel="canonical" href={new URL(target, Astro.site ?? Astro.url)} />
+				<title>{title}</title>
+			</head>
+			<body>
+				<a href={target}>{title}</a>
+			</body>
+		</html>
+	)
+}
