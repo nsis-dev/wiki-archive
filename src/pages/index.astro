@@ -1,0 +1,17 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+
+const examples = (await getCollection('wiki', ({ id }) => id.startsWith('Examples/'))).sort((a, b) =>
+	a.id.localeCompare(b.id),
+);
+---
+
+<Layout title="NSIS Wiki">
+	<h1>NSIS Wiki</h1>
+	<p><a href="/FAQ/">Frequently asked questions</a></p>
+	<h2>Examples</h2>
+	<ul>
+		{examples.map(({ id }) => <li><a href={`/${encodeURI(id)}/`}>{id.slice('Examples/'.length)}</a></li>)}
+	</ul>
+</Layout>
