@@ -1,6 +1,6 @@
 # ADempiere with Java6, PostgreSQL8.3
 
-![Download ADempiereInstaller1111.zip](../../../public/mediawiki/images/8/87/ADempiereDownloadPage.png)
+![Download ADempiereInstaller1111.zip](../../../public/images/8/87/ADempiereDownloadPage.png)
 
 - This installer runs under MS Windows platform and will install everything you need:
   - Java JDK (version 1.6.0.130)
@@ -13,7 +13,7 @@ You can follow [How to Use Installer](http://www.adempiere.com/index.php/Windows
 
 ## Credits to Kai Schaeffer
 
-![The end product is to get these installed](../../../public/mediawiki/images/2/2f/ADempiereInstalled.png)
+![The end product is to get these installed](../../../public/images/2/2f/ADempiereInstalled.png)
 
 - This amazing _for Windows only_ installer is kindly contributed by [Kai Schaeffer](http://www.schaeffer-ag.de), based on [NSIS](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Main_Page). He has even put the source to create the installer in the SVN! Find it there under this path:
 

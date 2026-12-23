@@ -596,7 +596,7 @@ You can also try other steps but when I tried them I got a lot of linker errors.
 ### How can I download files from the Internet?
 
 - Use the [NSISdl plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSISdl_plug-in). See the 'Docs\NSISdl' folder for more information.
-- Use the [Inetc.zip](../../public/mediawiki/images/c/c9/Inetc.zip) plug-in.
+- Use the [Inetc.zip](../../public/images/c/c9/Inetc.zip) plug-in.
 
 ### How does the System plug-in (calling Win32 API) work?
 
@@ -2114,7 +2114,7 @@ Use it for NSIS syntax highlighting in ya editor's configuration or for better c
 
 There are currently 6 known methods to handle services using NSIS scripting:
 
-- Use Sunjammer's services plug-in: [Services.zip](../../public/mediawiki/images/5/51/Services.zip).
+- Use Sunjammer's services plug-in: [Services.zip](../../public/images/5/51/Services.zip).
 - Use dselkirk's [NSIS Service Lib](../Pages/NSIS%20Service%20Lib/README.md).
 - Use sl's [nsSCM](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Service_Control_Manager_plugin_(install_services_and_drivers_on_NT/2K/XP))
 - Use doberlec's all-in-one Swiss scripting knife - [Nopey](../Pages/Nopey%20-%20system%20setting%20tool/README.md).
@@ -2845,7 +2845,7 @@ Linking to the new upload is done using the \<attach\> tag. For example, the fol
 
 would result in:
 
-[Nopey.zip](../../public/mediawiki/images/0/06/Nopey.zip)
+[Nopey.zip](../../public/images/0/06/Nopey.zip)
 
 ---
 

@@ -6,7 +6,7 @@ _Author: Jan_
 
 A custom page using nsDialogs to move (or copy) data between controls, in this case two listboxes
 
-![ListeBoxes](../../../public/mediawiki/images/2/28/ListeBoxes.jpg)
+![ListeBoxes](../../../public/images/2/28/ListeBoxes.jpg)
 
 ## Function
 

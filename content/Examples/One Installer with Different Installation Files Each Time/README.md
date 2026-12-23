@@ -4,7 +4,7 @@ _Author: Red Wine_
 
 ## Links
 
-- Download the full example here [CreateHeader.zip](../../../public/mediawiki/images/1/13/CreateHeader.zip).
+- Download the full example here [CreateHeader.zip](../../../public/images/1/13/CreateHeader.zip).
 - Entirely discussed thanks to Afrow UK and Instructor on this [thread](http://forums.winamp.com/showthread.php?s=&threadid=241624)
 
 ## Description

@@ -4,8 +4,8 @@ _Author: trumpetinc_
 
 ## Links
 
-Download: [JREDyna.zip](../../../public/mediawiki/images/5/5f/JREDyna.zip) original version, based on Inetload (deprecated) plugin.\
-Download: [JREDyna_Inetc.nsh](../../../public/mediawiki/images/3/31/JREDyna_Inetc.nsh) version based on Inetc\
+Download: [JREDyna.zip](../../../public/images/5/5f/JREDyna.zip) original version, based on Inetload (deprecated) plugin.\
+Download: [JREDyna_Inetc.nsh](../../../public/images/3/31/JREDyna_Inetc.nsh) version based on Inetc\
 Forum: <http://forums.winamp.com/showthread.php?postid=2552459#post2552459>
 
 ## Description
@@ -29,7 +29,7 @@ The download URL for the Java Runtime that is shown in the examples will get the
 ## Dependencies
 
 The original library is dependent on the [InetLoad plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/InetLoad_plug-in) plugin (deprecated).\
-The [JREDyna_Inetc.nsh](../../../public/mediawiki/images/3/31/JREDyna_Inetc.nsh) version depends on the [Inetc plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Inetc_plug-in) plugin.
+The [JREDyna_Inetc.nsh](../../../public/images/3/31/JREDyna_Inetc.nsh) version depends on the [Inetc plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Inetc_plug-in) plugin.
 
 ## Usage
 

@@ -10,7 +10,7 @@ This header file is the result of the forum discussion "RichEdit with nsDialogs?
 
 ## Header
 
-- Main download link: [LoadRTF.zip](../../../public/mediawiki/images/5/5f/LoadRTF.zip).
+- Main download link: [LoadRTF.zip](../../../public/images/5/5f/LoadRTF.zip).
 
 MD5: b5d6f1a67cd08fca0ed214985cc06139 | Filesize: 1,279B
 

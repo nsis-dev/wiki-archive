@@ -22,7 +22,7 @@ There are various calls to `MessageBox` in the script so you can see what each b
 
 ## Links
 
-[LauncherForFieldDebug.zip](../../../public/mediawiki/images/6/65/LauncherForFieldDebug.zip)
+[LauncherForFieldDebug.zip](../../../public/images/6/65/LauncherForFieldDebug.zip)
 
 This zip contains a compiled version of the script, together with a sample Java Swing application to show the principles of operation. See the `readme.txt` file in the zip for details.
 

@@ -4,7 +4,7 @@ _Author: Red Wine_
 
 ## Links
 
-- Download the full project here [md5demo.zip](../../../public/mediawiki/images/c/cb/Md5demo.zip).
+- Download the full project here [md5demo.zip](../../../public/images/c/cb/Md5demo.zip).
 
 ## Description
 

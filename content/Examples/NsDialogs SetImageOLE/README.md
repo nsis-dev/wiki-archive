@@ -10,7 +10,7 @@ This header is the result of the forum discussion "`NSD_CreateBitmap`, `NSD_SetI
 
 ## Header
 
-- Main download link: [NsDialogs_setImageOle.zip](../../../public/mediawiki/images/6/65/NsDialogs_setImageOle.zip).
+- Main download link: [NsDialogs_setImageOle.zip](../../../public/images/6/65/NsDialogs_setImageOle.zip).
 
 MD5: 8bc171309240a9e4aec577b848d3c9be | Filesize: 1,019B
 

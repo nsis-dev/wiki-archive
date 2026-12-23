@@ -4,7 +4,7 @@ _Author: Red Wine_
 
 ## Links
 
-- Download the full project here [nightdl.zip](../../../public/mediawiki/images/a/a1/Nightdl.zip).
+- Download the full project here [nightdl.zip](../../../public/images/a/a1/Nightdl.zip).
 
 ## Description
 

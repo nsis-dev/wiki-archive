@@ -186,11 +186,11 @@ SectionEnd
 
 ## Prerequisites
 
-You'll need to have the `CLR.dll` in your NSIS plugins directory. You can get it from the [Call .NET DLL methods plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Call_.NET_DLL_methods_plug-in) page or here [CLR.zip](../../../public/mediawiki/images/9/9c/CLR.zip) _(As Is)_.
+You'll need to have the `CLR.dll` in your NSIS plugins directory. You can get it from the [Call .NET DLL methods plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Call_.NET_DLL_methods_plug-in) page or here [CLR.zip](../../../public/images/9/9c/CLR.zip) _(As Is)_.
 
 ## Download
 
-Here's the latest version of this little package including the Visual Studio 2005 project, NSIS Test Script and _`ListViewDeclarations.vb`_ file. [TestCLRDLL.zip](../../../public/mediawiki/images/8/85/TestCLRDLL.zip) _(As Is)_
+Here's the latest version of this little package including the Visual Studio 2005 project, NSIS Test Script and _`ListViewDeclarations.vb`_ file. [TestCLRDLL.zip](../../../public/images/8/85/TestCLRDLL.zip) _(As Is)_
 
 ## Acknowledgements
 

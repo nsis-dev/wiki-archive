@@ -4,9 +4,9 @@ _Author: Joel_
 
 ## Screenshots
 
-![classic background](../../../public/mediawiki/images/7/7a/DummyClassicBackground.png)
+![classic background](../../../public/images/7/7a/DummyClassicBackground.png)
 
-![New](../../../public/mediawiki/images/2/2e/DummyNewBackground.png)
+![New](../../../public/images/2/2e/DummyNewBackground.png)
 
 ## The Script
 

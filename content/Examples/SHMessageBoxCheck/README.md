@@ -44,7 +44,7 @@ After you're done call `${SHMessageBoxCheckCleanup}` which will reset the state 
 
 ## Example
 
-![SHMessageBoxCheck](../../../public/mediawiki/images/7/7b/SHMessageBoxCheck.png)
+![SHMessageBoxCheck](../../../public/images/7/7b/SHMessageBoxCheck.png)
 
 ```nsis
 !include macros\SHMessageBoxCheck.nsh

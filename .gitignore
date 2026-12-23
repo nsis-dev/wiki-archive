@@ -24,4 +24,4 @@ pnpm-debug.log*
 .idea/
 
 # wiki uploads: keep them even if a global gitignore excludes archives or binaries
-!public/mediawiki/**
+!public/images/**

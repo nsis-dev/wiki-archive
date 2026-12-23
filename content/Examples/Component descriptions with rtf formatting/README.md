@@ -11,7 +11,7 @@ _Author: Anders_
 - **Minimum NSIS Version:** 2.0?
 - **License:** zlib/libpng
 
-![Cmpntdescrtf](../../../public/mediawiki/images/e/e8/Cmpntdescrtf.png)
+![Cmpntdescrtf](../../../public/images/e/e8/Cmpntdescrtf.png)
 
 ## The Code
 

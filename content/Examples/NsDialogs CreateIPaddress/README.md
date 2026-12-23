@@ -13,7 +13,7 @@ A fix for a font corruption bug stems from the forum discussion [Problem of NSD_
 
 ## Header
 
-- Main download link: [Nsdialogs_createIpaddress.zip](../../../public/mediawiki/images/6/65/Nsdialogs_createIpaddress.zip).
+- Main download link: [Nsdialogs_createIpaddress.zip](../../../public/images/6/65/Nsdialogs_createIpaddress.zip).
 
 MD5: 23e8d124fadf7f9af7ea865fe495675a | Filesize: 1023B
 

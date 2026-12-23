@@ -673,13 +673,13 @@ _`GetSizeOnDisk`_ has been altered slightly and renamed. The original macro is c
 
 This is the same as the example code above.
 
-[SODTool.zip](../../../public/mediawiki/images/d/d3/SODTool.zip)
+[SODTool.zip](../../../public/images/d/d3/SODTool.zip)
 
 ## Download (utility)
 
 This is a Modern UI2 version that displays selection windows and goes to an output page. Script file is included.
 
-[SOD II tool.zip](../../../public/mediawiki/images/9/94/SOD_II_tool.zip)
+[SOD II tool.zip](../../../public/images/9/94/SOD_II_tool.zip)
 
 Both downloads are compiled in unicode, so SOD Tool can read Russian file names.
 

@@ -4,7 +4,7 @@ _Author: KiCHiK_
 
 ## Description
 
-![InstallOptions1Required4Optional](../../../public/mediawiki/images/0/0f/InstallOptions1Required4Optional.png)
+![InstallOptions1Required4Optional](../../../public/images/0/0f/InstallOptions1Required4Optional.png)
 
 I wrote this script in answer to the following question on the forum by user Sailo:
 

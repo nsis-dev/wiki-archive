@@ -10,7 +10,7 @@ This example demonstrates how to add more icons to an installer and then call an
 
 ## Screenshot
 
-![DropDown](../../../public/mediawiki/images/c/c7/DropDown.png)
+![DropDown](../../../public/images/c/c7/DropDown.png)
 
 ## Code
 
