@@ -11,6 +11,9 @@ importers:
       '@astrojs/sitemap':
         specifier: ^3.7.8
         version: 3.7.8
+      '@nsis/astro-dent':
+        specifier: ^0.1.0
+        version: 0.1.0(astro@7.5.3(@types/node@26.6.12)(yaml@2.9.1))
       astro:
         specifier: ^7.5.2
         version: 7.5.3(@types/node@26.6.12)(yaml@2.9.1)
@@ -393,6 +396,16 @@ packages:
     peerDependencies:
       '@emnapi/core': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
       '@emnapi/runtime': ^1.7.1 || 2.0.0-beta.2 || 2.0.0-beta.3 || 2.0.0-beta.4 || 2.0.0-beta.5 || 2.0.0-beta.6
+
+  '@nsis/ardent-wasm@0.1.1':
+    resolution: {integrity: sha512-nB6yfF/kUAo/YBS+1lg3lMdGd45uXe7p5BsN+ZBRLhEQmeofx0iYv1EmPdJr2MGBVLBpW7Kx9lL/AADVyXvXJg==}
+    engines: {node: '>=20.0.0'}
+
+  '@nsis/astro-dent@0.1.0':
+    resolution: {integrity: sha512-6Mrx5MyOewIvyn64IVPYcA7eI+P9SZ6496U7qUxRHwEUKK1aDOcLsffGvCFj+5Fyw2kGE5yPdUBkOEgzTEublQ==}
+    engines: {node: '>=22.12.0'}
+    peerDependencies:
+      astro: ^7.4.0
 
   '@oslojs/encoding@1.1.0':
     resolution: {integrity: sha512-70wQhgYmndg4GCPxPPxPGevRKqTIJ2Nh4OkiMWmDAVYsTQ+Ta7Sq+rPevXyXGdzr30/qZBnyOalCszoMxlyldQ==}
@@ -1616,6 +1629,13 @@ snapshots:
       '@emnapi/runtime': 2.0.0-beta.3
       '@tybys/wasm-util': 0.10.5
     optional: true
+
+  '@nsis/ardent-wasm@0.1.1': {}
+
+  '@nsis/astro-dent@0.1.0(astro@7.5.3(@types/node@26.6.12)(yaml@2.9.1))':
+    dependencies:
+      '@nsis/ardent-wasm': 0.1.1
+      astro: 7.5.3(@types/node@26.6.12)(yaml@2.9.1)
 
   '@oslojs/encoding@1.1.0': {}
 

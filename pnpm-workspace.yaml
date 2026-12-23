@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@nsis/astro-dent@0.1.0'
