@@ -1,8 +1,15 @@
 # NSIS Wiki Backup
 
-A backup of content from the [NSIS](https://nsis.sourceforge.io) (Nullsoft Scriptable Install System) wiki:
+An archive of the old [NSIS](https://nsis.sourceforge.io) (Nullsoft Scriptable Install System) wiki, which is soon to be retired.
 
-- [`content/Pages/`](content/Pages): articles without a category.
+> [!CAUTION]
+> Much of this is out of date or no longer relevant. Pages are kept largely as they were written, so check what you find against the [NSIS Users Manual](https://nsis.sourceforge.io/Docs/) and test code before you ship it.
+
+This is not the new NSIS website, which is still work in progress.
+
+## Contents
+
+- [`content/Pages/`](content/Pages): articles not filed under a category folder.
 - [`content/Plugins/`](content/Plugins/Readme.md): plug-ins.
 - [`content/Examples/`](content/Examples): example scripts covering installers, launchers, custom pages and more. Each folder holds one example, with its code and explanation in a `README.md`.
 - [`content/FAQ/`](content/FAQ/Readme.md): frequently asked questions.
@@ -10,7 +17,7 @@ A backup of content from the [NSIS](https://nsis.sourceforge.io) (Nullsoft Scrip
 - The other folders in [`content/`](content) are wiki categories, each with a `Readme.md` listing its pages.
 - [`public/images/`](public/images): uploaded files and images.
 
-The wiki is soon to be retired.
+Each page ends with links to its source on the wiki and in the Wayback Machine. Command reference pages, user and talk pages, and page histories are not included.
 
 ## Website
 
