@@ -137,4 +137,4 @@ ${unbuttonVisible} "Back" 0
 
 ---
 
-Source: [Buttons Header](https://nsis.sourceforge.io/Buttons_Header) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Buttons_Header))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Buttons_Header) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Buttons_Header)

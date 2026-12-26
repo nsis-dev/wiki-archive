@@ -145,4 +145,4 @@ SectionEnd
 
 ---
 
-Source: [Browse for Folder](https://nsis.sourceforge.io/Browse_for_Folder) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Browse_for_Folder))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Browse_for_Folder) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Browse_for_Folder)

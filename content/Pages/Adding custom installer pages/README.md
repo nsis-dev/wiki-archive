@@ -6,11 +6,11 @@
 
 One of the more common questions that get asked is how to add custom pages/dialogs to one's installer. You may want to get some user input and take action depending on that input.
 
-InstallOptions was the first way to add custom dialogs, with basic controls support such as text boxes, directory request fields and so on. There is also the <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/InstallOptionsEx_plug-in">InstallOptionsEx plug-in</a> for more advanced dialogs with more controls and events.
+InstallOptions was the first way to add custom dialogs, with basic controls support such as text boxes, directory request fields and so on. There is also the <a href="../../Plugins/InstallOptionsEx%20plug-in/README.md">InstallOptionsEx plug-in</a> for more advanced dialogs with more controls and events.
 
-There are other plug-ins out there now to display a range of dialogs, such as the <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/nsWeb_plug-in">nsWeb plug-in</a>, the <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/PassDialog_plug-in">PassDialog plug-in</a>, the <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/EmbeddedLists_plug-in">EmbeddedLists plug-in</a> and now the nsDialogs plug-in with NSIS (to serve as a replacement for InstallOptions).
+There are other plug-ins out there now to display a range of dialogs, such as the <a href="../../Plugins/NsWeb%20plug-in/README.md">nsWeb plug-in</a>, the <a href="../../Plugins/PassDialog%20plug-in/README.md">PassDialog plug-in</a>, the <a href="../../Plugins/EmbeddedLists%20plug-in/README.md">EmbeddedLists plug-in</a> and now the nsDialogs plug-in with NSIS (to serve as a replacement for InstallOptions).
 
-To generate the InstallOptions INI files, <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/List_of_InstallOptions_form_designers" title="see this list of form designers">see this list of form designers</a>.
+To generate the InstallOptions INI files, <a href="../../Related%20Software/List%20of%20InstallOptions%20form%20designers/README.md" title="see this list of form designers">see this list of form designers</a>.
 
 ## InstallOptions Code Snippet \#1
 
@@ -129,4 +129,4 @@ FunctionEnd
 
 ---
 
-Source: [Adding custom installer pages](https://nsis.sourceforge.io/Adding_custom_installer_pages) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_custom_installer_pages))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Adding_custom_installer_pages) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_custom_installer_pages)

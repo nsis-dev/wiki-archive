@@ -52,4 +52,4 @@ SectionEnd
 
 ---
 
-Source: [Copy Registry Key](https://nsis.sourceforge.io/Copy_Registry_Key) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Copy_Registry_Key))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Copy_Registry_Key) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Copy_Registry_Key)

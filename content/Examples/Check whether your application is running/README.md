@@ -12,7 +12,7 @@ If you want to check at the very start, use the `.onInit` (installer) or `un.onI
 
 ## Using a DDE server
 
-If the application implements a DDE server, your (un)installer can use the [nsisDDE plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsisDDE_plug-in) to contact the DDE server to query its state, bring the application to the foreground or ask the application to exit.
+If the application implements a DDE server, your (un)installer can use the [nsisDDE plug-in](../../Plugins/NsisDDE%20plug-in/README.md) to contact the DDE server to query its state, bring the application to the foreground or ask the application to exit.
 
 If your application is written in MFC, it is very easy to add a DDE server in it. (don't forget to use GuidGen tool to generate a unique service identifier specific to your application)
 
@@ -78,7 +78,7 @@ Advanced applications may use other Win32 named synchronization objects like an 
 
 ## Using the name of the process
 
-You can detect if your application is running by using the [FindProcDLL plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/FindProcDLL_plug-in) to check if a process having the name of your application executable is running.
+You can detect if your application is running by using the [FindProcDLL plug-in](../../Plugins/FindProcDLL%20plug-in/README.md) to check if a process having the name of your application executable is running.
 
 Make sure your application executable has an easily identifiable name, or you risk detecting another unrelated application having the same name as yours.
 
@@ -93,17 +93,17 @@ Abort
 notRunning:
 ```
 
-Additionally you may decide (or offer the user the possibility) to kill the running process forcibly, by using the [KillProc plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/KillProc_plug-in). Note: This can be dangerous as the state of the application and edited files might not be saved correctly.
+Additionally you may decide (or offer the user the possibility) to kill the running process forcibly, by using the [KillProc plug-in](../../Plugins/KillProc%20plug-in/README.md). Note: This can be dangerous as the state of the application and edited files might not be saved correctly.
 
-_Note: the [FindProcDLL documentation](https://web.archive.org/web/2026/https://nsis.sourceforge.io/FindProcDLL_plug-in) states that as of NSIS 2.46 this plugin no longer works..._
+_Note: the [FindProcDLL documentation](../../Plugins/FindProcDLL%20plug-in/README.md) states that as of NSIS 2.46 this plugin no longer works..._
 
-_Note: there seems to be an alternative working for NSIS 2.46 at [NsProcess_plugin](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsProcess_plugin)_
+_Note: there seems to be an alternative working for NSIS 2.46 at [NsProcess_plugin](../../Plugins/NsProcess%20plugin/README.md)_
 
 ## Using the name of the process (with Windows' tasklist command)
 
 _Note: tasklist tool is only present in Windows XP professional or more recent Windows. Ergo, this will not work on Windows XP Home Edition._
 
-An alternative to the `FindProc` plugin above is to check the output of Windows' `tasklist` command to see if it contains the process name. (`FindProc` didn't seem to work for the author of this subsection). This _could_ be done with the `ExecWait` command, but that would flash a command prompt window. Instead, the [ExecCmd_plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ExecCmd_plug-in) can be used to run the command in a hidden window.
+An alternative to the `FindProc` plugin above is to check the output of Windows' `tasklist` command to see if it contains the process name. (`FindProc` didn't seem to work for the author of this subsection). This _could_ be done with the `ExecWait` command, but that would flash a command prompt window. Instead, the [ExecCmd_plug-in](../../Plugins/ExecCmd%20plug-in/README.md) can be used to run the command in a hidden window.
 
 Again, make sure your application executable has an easily identifiable name, or you risk detecting another unrelated application having the same name as yours.
 
@@ -125,7 +125,7 @@ Var /GLOBAL processFound
 !insertmacro FindProc $processFound "MyApp.exe"
 ```
 
-Additionally you may decide (or offer the user the possibility) to kill the running process forcibly, by using the [KillProc plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/KillProc_plug-in). Note: This can be dangerous as the state of the application and edited files might not be saved correctly.
+Additionally you may decide (or offer the user the possibility) to kill the running process forcibly, by using the [KillProc plug-in](../../Plugins/KillProc%20plug-in/README.md). Note: This can be dangerous as the state of the application and edited files might not be saved correctly.
 
 _Note: The `%SystemRoot%\System` prefix is not always necessary, but makes the process robust against users with a modified `%PATH%`._\
 _Note: this version might give unexpected results when running the setup from an UNC Path as `cmd.exe` itself doesn't support it. The result might include a complaining message. To ovverrride this limitation, see this link: <http://support.microsoft.com/kb/156276> . DO IT ON YOUR OWN RISK!!!_
@@ -162,8 +162,8 @@ notRunning:
 
 Once you obtained the window handle with `FindWindow`, you can also use `SendMessage` to send [WM_CLOSE to close the application](http://support.microsoft.com/kb/178893). Note that this may not work gracefully with all applications, for example applications with multiple top-level windows.
 
-As `FindWindow` does not allow wildcards you may try this function to search for partial class name of a window - [http://nsis.sourceforge.net/Enhanced_FindWindow_for_variable_window_class_names](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enhanced_FindWindow_for_variable_window_class_names)
-and this function to match a partial title [http://nsis.sourceforge.net/Enhanced_FindWindow_for_variable_window_title_names](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enhanced_FindWindow_for_variable_window_title_names)
+As `FindWindow` does not allow wildcards you may try this function to search for partial class name of a window - [http://nsis.sourceforge.net/Enhanced_FindWindow_for_variable_window_class_names](../../User%20Interface%20Functions/Enhanced%20FindWindow%20for%20variable%20window%20class%20names/README.md)
+and this function to match a partial title [http://nsis.sourceforge.net/Enhanced_FindWindow_for_variable_window_title_names](../../Pages/Enhanced%20FindWindow%20for%20variable%20window%20title%20names/README.md)
 
 ## Using a registry entry
 
@@ -200,4 +200,4 @@ notRunning:
 
 ---
 
-Source: [Check whether your application is running](https://nsis.sourceforge.io/Check_whether_your_application_is_running) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_whether_your_application_is_running))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Check_whether_your_application_is_running) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_whether_your_application_is_running)

@@ -143,4 +143,4 @@ FunctionEnd
 
 ---
 
-Source: [Repair path names with ..](https://nsis.sourceforge.io/Repair_path_names_with_..) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Repair_path_names_with_..))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Repair_path_names_with_..) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Repair_path_names_with_..)

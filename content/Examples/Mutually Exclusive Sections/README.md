@@ -99,4 +99,4 @@ FunctionEnd
 
 ---
 
-Source: [Mutually Exclusive Sections](https://nsis.sourceforge.io/Mutually_Exclusive_Sections) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Mutually_Exclusive_Sections))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Mutually_Exclusive_Sections) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Mutually_Exclusive_Sections)

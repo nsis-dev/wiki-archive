@@ -17,7 +17,7 @@ ${IEToolBarItem_Add} "GUID" "Name" "Exec" "Icon" "HotIcon" "DefVisible(Yes|No)"
 
 **GUID**
 
-Your application GUID. If you don't have one, use the function from [Create a GUID, a Globally Unique Identifier](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Create_a_GUID,_a_Globally_Unique_Identifier) page.
+Your application GUID. If you don't have one, use the function from [Create a GUID, a Globally Unique Identifier](../../INI,%20CSV%20&%20Registry%20Functions/Create%20a%20GUID,%20a%20Globally%20Unique%20Identifier/README.md) page.
 
 **Name**
 
@@ -78,4 +78,4 @@ Modified by deguix.
 
 ---
 
-Source: [Adding an icon for your program or web page to the IE toolbar](https://nsis.sourceforge.io/Adding_an_icon_for_your_program_or_web_page_to_the_IE_toolbar) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_an_icon_for_your_program_or_web_page_to_the_IE_toolbar))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Adding_an_icon_for_your_program_or_web_page_to_the_IE_toolbar) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_an_icon_for_your_program_or_web_page_to_the_IE_toolbar)

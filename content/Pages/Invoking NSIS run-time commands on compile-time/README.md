@@ -86,4 +86,4 @@ Now in the real installer, put these lines first before anything:
 
 ---
 
-Source: [Invoking NSIS run-time commands on compile-time](https://nsis.sourceforge.io/Invoking_NSIS_run-time_commands_on_compile-time) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Invoking_NSIS_run-time_commands_on_compile-time))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Invoking_NSIS_run-time_commands_on_compile-time) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Invoking_NSIS_run-time_commands_on_compile-time)

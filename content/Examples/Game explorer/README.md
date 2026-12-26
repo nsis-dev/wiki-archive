@@ -281,11 +281,11 @@ The error flag is set in case of an error.
 
 ## See Also
 
-[Games plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Games_plug-in) A plug-in for NSIS that will help you register your game with Games Explorer as well as Media Center.
+[Games plug-in](../../Plugins/Games%20plug-in/README.md) A plug-in for NSIS that will help you register your game with Games Explorer as well as Media Center.
 
 [Games Explorer Manager](http://www.extensiblesoft.com/gamex/) ([Screenshot](http://www.extensiblesoft.com/gamex/Screen.png)) For someone who doesn't need to build an installer.  Allows user to add any program or game currently installed into the Games Explorer.
 
-[Games_Explorer_Manager_Install](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Games_Explorer_Manager_Install) for the Games Explorer Manager
+[Games_Explorer_Manager_Install](../../Real%20World%20Installers/Games%20Explorer%20Manager%20Install/README.md) for the Games Explorer Manager
 
 [`ratings.xml`](https://github.com/walbourn/directx-sdk-samples/blob/main/GDFTrace/ratings.xml#https://code.msdn.microsoft.com/GDF-Trace-5389d1b4/sourcecode?fileId=92718&pathId=490147704) (GDF file must be signed)
 
@@ -295,4 +295,4 @@ The error flag is set in case of an error.
 
 ---
 
-Source: [Game explorer](https://nsis.sourceforge.io/Game_explorer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Game_explorer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Game_explorer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Game_explorer)

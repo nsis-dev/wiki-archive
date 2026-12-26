@@ -25,4 +25,4 @@ SectionEnd
 
 ---
 
-Source: [Running a .exe file on Windows Start](https://nsis.sourceforge.io/Running_a_.exe_file_on_Windows_Start) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Running_a_.exe_file_on_Windows_Start))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Running_a_.exe_file_on_Windows_Start) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Running_a_.exe_file_on_Windows_Start)

@@ -355,4 +355,4 @@ File content:
 
 ---
 
-Source: [Get process info](https://nsis.sourceforge.io/Get_process_info) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_process_info))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Get_process_info) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_process_info)

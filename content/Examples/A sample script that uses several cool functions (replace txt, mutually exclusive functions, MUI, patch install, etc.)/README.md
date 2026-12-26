@@ -434,11 +434,11 @@ FunctionEnd
 
 This is not all my code. Some parts come from the NSIS Wiki (the mutually exclusive sections and the replace text functions). They come from:
 
-- [Advanced Replace within text II](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Advanced_Replace_within_text_II) by rainmanp7
+- [Advanced Replace within text II](../../Text%20Files%20Manipulation%20Functions/Advanced%20Replace%20within%20text%20II/README.md) by rainmanp7
 - [Mutually Exclusive Sections](../Mutually%20Exclusive%20Sections/README.md) by KiCHiK
 
-I created the ini files with [HM NIS Edit](https://web.archive.org/web/2026/https://nsis.sourceforge.io/HM_NIS_Edit).
+I created the ini files with [HM NIS Edit](../../Development%20Environments/HM%20NIS%20Edit/README.md).
 
 ---
 
-Source: [A sample script that uses several cool functions (replace txt, mutually exclusive functions, MUI, patch install, etc.)](https://nsis.sourceforge.io/A_sample_script_that_uses_several_cool_functions_%28replace_txt,_mutually_exclusive_functions,_MUI,_patch_install,_etc.%29) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/A_sample_script_that_uses_several_cool_functions_%28replace_txt,_mutually_exclusive_functions,_MUI,_patch_install,_etc.%29))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/A_sample_script_that_uses_several_cool_functions_%28replace_txt,_mutually_exclusive_functions,_MUI,_patch_install,_etc.%29) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/A_sample_script_that_uses_several_cool_functions_%28replace_txt,_mutually_exclusive_functions,_MUI,_patch_install,_etc.%29)

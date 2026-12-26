@@ -48,4 +48,4 @@ FunctionEnd
 
 ---
 
-Source: [Check whether system requires restart or not](https://nsis.sourceforge.io/Check_whether_system_requires_restart_or_not) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_whether_system_requires_restart_or_not))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Check_whether_system_requires_restart_or_not) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_whether_system_requires_restart_or_not)

@@ -327,4 +327,4 @@ Save this code as Certificate.nsh and !include it in your code.
 
 ---
 
-Source: [Import Root Certificate](https://nsis.sourceforge.io/Import_Root_Certificate) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Import_Root_Certificate))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Import_Root_Certificate) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Import_Root_Certificate)

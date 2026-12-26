@@ -4,7 +4,7 @@
 
 ## Description
 
-Similar to <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/MultiCmd:_One_NSIS_command_instead_of_multiple" title="MultiCmd">MultiCmd</a>, this macro allows the programmer to write a multiple line statement in a single line of code. The primary difference in this version is that the process is handled entirely by the compiler and does not rely on an external/pre-compiled executable. Thus allowing for increased portability.
+Similar to <a href="../../Compile-Time%20Macros/MultiCmd%20-%20One%20NSIS%20command%20instead%20of%20multiple/README.md" title="MultiCmd">MultiCmd</a>, this macro allows the programmer to write a multiple line statement in a single line of code. The primary difference in this version is that the process is handled entirely by the compiler and does not rely on an external/pre-compiled executable. Thus allowing for increased portability.
 
 ## Usage
 
@@ -191,4 +191,4 @@ SectionEnd
 
 ---
 
-Source: [!commands - One NSIS command instead of multiple](https://nsis.sourceforge.io/!commands_-_One_NSIS_command_instead_of_multiple) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/!commands_-_One_NSIS_command_instead_of_multiple))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/!commands_-_One_NSIS_command_instead_of_multiple) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/!commands_-_One_NSIS_command_instead_of_multiple)

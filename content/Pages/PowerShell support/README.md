@@ -114,4 +114,4 @@ Initial version
 
 ---
 
-Source: [PowerShell support](https://nsis.sourceforge.io/PowerShell_support) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/PowerShell_support))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/PowerShell_support) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/PowerShell_support)

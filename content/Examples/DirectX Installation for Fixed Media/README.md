@@ -77,7 +77,7 @@ I've also included **`DetailPrint`** lines to display the DirectX status in the 
 
 ### Using DirectSetup
 
-DirectSetup is the direct interface to the DirectX setup application. For this you will still need to have all of the DirectX setup files on a fixed location in relation to the NSIS installer you create. This script will also require the use of the [System plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/System_plug-in), which is included in NSIS.
+DirectSetup is the direct interface to the DirectX setup application. For this you will still need to have all of the DirectX setup files on a fixed location in relation to the NSIS installer you create. This script will also require the use of the [System plug-in](../../Plugins/System%20plug-in/README.md), which is included in NSIS.
 
 First, you'll need the following NSH. The best way is to save the code as "`DirectSetup.nsh`".
 
@@ -314,4 +314,4 @@ There's a way to have the DirectSetup run callbacks which update the current sta
 
 ---
 
-Source: [DirectX Installation for Fixed Media](https://nsis.sourceforge.io/DirectX_Installation_for_Fixed_Media) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/DirectX_Installation_for_Fixed_Media))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/DirectX_Installation_for_Fixed_Media) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/DirectX_Installation_for_Fixed_Media)

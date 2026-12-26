@@ -11,7 +11,7 @@ _Author: Red Wine_
 
 User Chilli24 wrote on [forum thread](http://forums.winamp.com/showthread.php?s=&threadid=243167):\
 _I want to have a generic setup script to install some patches for my application. And because different patches may contain different files, I do not want to be forced to reedit the script when those files change. I want just to edit an `.ini` file and the NSIS compiler should look at that file and get from there the files._\
-There are at least three ways to figure this. Either with [RecFind](https://web.archive.org/web/2026/https://nsis.sourceforge.io/RecFind:_Recursive_FindFirst,_FindNext,_FindClose) (my choice), or with [Locate function](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Locate), or just with File Instruction. Though, the disadvantage of the last choise is that we have not a full detailed files list.\
+There are at least three ways to figure this. Either with [RecFind](../../Disk,%20Path%20&%20File%20Functions/RecFind%20-%20Recursive%20FindFirst,%20FindNext,%20FindClose/README.md) (my choice), or with [Locate function](../../Disk,%20Path%20&%20File%20Functions/Locate/README.md), or just with File Instruction. Though, the disadvantage of the last choise is that we have not a full detailed files list.\
 For the example below, we call our installer skeleton, and we build in the same dir where our installation script resides, the file named CreateHeader. The purpose of CreateHeader is to prepare the files list for our installer.\
 Therefore, we only need to edit the patch type define each time we want to add new files to our installation. [edit]Code added by JasonFriday13[/edit].\
 Optional, we can have recursively included subdirs by changing our code. See the examples below.
@@ -131,4 +131,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [One Installer with Different Installation Files Each Time](https://nsis.sourceforge.io/One_Installer_with_Different_Installation_Files_Each_Time) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/One_Installer_with_Different_Installation_Files_Each_Time))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/One_Installer_with_Different_Installation_Files_Each_Time) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/One_Installer_with_Different_Installation_Files_Each_Time)

@@ -1,0 +1,32 @@
+# Development Environments
+
+- [Ace](Ace/README.md)
+- [Adobe Brackets](Adobe%20Brackets/README.md)
+- [Atom](Atom/README.md)
+- [CodeMirror](CodeMirror/README.md)
+- [Conda](Conda/README.md)
+- [Drunken NSIS](Drunken%20NSIS/README.md)
+- [EclipseNSIS - NSIS plugin for Eclipse](EclipseNSIS%20-%20NSIS%20plugin%20for%20Eclipse/README.md)
+- [EditPlus](EditPlus/README.md)
+- [Emacs](Emacs/README.md)
+- [Excelsior Installer](Excelsior%20Installer/README.md)
+- [Gedit](Gedit/README.md)
+- [HM NIS Edit](HM%20NIS%20Edit/README.md)
+- [Install Designer](Install%20Designer/README.md)
+- [Notepad++](Notepad++/README.md)
+- [NSIS Script Editor](NSIS%20Script%20Editor/README.md)
+- [NSIS4NetBeans - NSIS plugin for NetBeans](NSIS4NetBeans%20-%20NSIS%20plugin%20for%20NetBeans/README.md)
+- [PreNIS](PreNIS/README.md)
+- [PSPad](PSPad/README.md)
+- [RAD & Installer](RAD%20&%20Installer/README.md)
+- [Sublime Text](Sublime%20Text/README.md)
+- [SublimeLinter](SublimeLinter/README.md)
+- [Venis IX](Venis%20IX/README.md)
+- [Vim](Vim/README.md)
+- [Visual & Installer](Visual%20&%20Installer/README.md)
+- [Visual Studio Code](Visual%20Studio%20Code/README.md)
+- [Yeoman](Yeoman/README.md)
+
+---
+
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Category:Development_Environments) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:Development_Environments)

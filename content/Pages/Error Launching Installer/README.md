@@ -21,4 +21,4 @@ If you are seeing this error message, it is possible that there is a permission 
 
 ---
 
-Source: [Error Launching Installer](https://nsis.sourceforge.io/Error_Launching_Installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Error_Launching_Installer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Error_Launching_Installer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Error_Launching_Installer)

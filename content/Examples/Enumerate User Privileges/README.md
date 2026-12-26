@@ -72,4 +72,4 @@ CancerFace 03:31, 3 February 2007 (PST)
 
 ---
 
-Source: [Enumerate User Privileges](https://nsis.sourceforge.io/Enumerate_User_Privileges) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enumerate_User_Privileges))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Enumerate_User_Privileges) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enumerate_User_Privileges)

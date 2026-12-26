@@ -6,7 +6,7 @@ I mixed follwing scripts. You need the UAC plug-in to compile this.
 
 - [A slightly better Java Launcher](../A%20slightly%20better%20Java%20Launcher/README.md)
 - [Simple Java Runtime Download Script](../Simple%20Java%20Runtime%20Download%20Script/README.md)
-- [UAC plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/UAC_plug-in)
+- [UAC plug-in](../../Plugins/UAC%20plug-in/README.md)
 
 ## The script
 
@@ -184,4 +184,4 @@ FunctionEnd
 
 ---
 
-Source: [Java Launcher with automatic JRE installation](https://nsis.sourceforge.io/Java_Launcher_with_automatic_JRE_installation) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Launcher_with_automatic_JRE_installation))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Java_Launcher_with_automatic_JRE_installation) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Launcher_with_automatic_JRE_installation)

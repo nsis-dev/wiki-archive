@@ -306,4 +306,4 @@ If you need some help, feel free to PM me (Afrow UK) via the [NSIS forums](http:
 
 ---
 
-Source: [Two installations in one installer](https://nsis.sourceforge.io/Two_installations_in_one_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Two_installations_in_one_installer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Two_installations_in_one_installer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Two_installations_in_one_installer)

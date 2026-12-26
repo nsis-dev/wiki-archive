@@ -799,4 +799,4 @@ Permission is granted to anyone to use this header file for any purpose, includi
 
 ---
 
-Source: [StrFunc](https://nsis.sourceforge.io/StrFunc) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/StrFunc))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/StrFunc) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/StrFunc)

@@ -357,4 +357,4 @@ FunctionEnd
 
 ---
 
-Source: [ReadCustomerData](https://nsis.sourceforge.io/ReadCustomerData) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ReadCustomerData))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/ReadCustomerData) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ReadCustomerData)

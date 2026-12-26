@@ -66,4 +66,4 @@ This is not all my code. Most of comes from Red Wine.
 
 ---
 
-Source: [Simple script:section with option](https://nsis.sourceforge.io/Simple_script:section_with_option) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Simple_script:section_with_option))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Simple_script:section_with_option) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Simple_script:section_with_option)

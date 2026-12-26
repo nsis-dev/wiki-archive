@@ -4,8 +4,8 @@ _Author: Red Wine_
 
 ## Description
 
-The following examples about setting environment variables are based on [Setting Environment Variables](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables) by KiCHiK and provided for the subject [on this forum thread](http://forums.winamp.com/showthread.php?s=&postid=2084244).\
-Requires KiCHiK's [`WriteEnvStr.nsh`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables).
+The following examples about setting environment variables are based on [Setting Environment Variables](../../Disk,%20Path%20&%20File%20Functions/Setting%20Environment%20Variables/README.md) by KiCHiK and provided for the subject [on this forum thread](http://forums.winamp.com/showthread.php?s=&postid=2084244).\
+Requires KiCHiK's [`WriteEnvStr.nsh`](../../Disk,%20Path%20&%20File%20Functions/Setting%20Environment%20Variables/README.md).
 
 ## The Code
 
@@ -85,4 +85,4 @@ it freely.
 
 ---
 
-Source: [Setting Environment Variables Examples](https://nsis.sourceforge.io/Setting_Environment_Variables_Examples) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables_Examples))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Setting_Environment_Variables_Examples) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables_Examples)

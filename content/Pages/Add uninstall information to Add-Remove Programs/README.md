@@ -209,4 +209,4 @@ Key points (see also [this forum thread](http://forums.winamp.com/showthread.php
 
 ---
 
-Source: [Add uninstall information to Add/Remove Programs](https://nsis.sourceforge.io/Add_uninstall_information_to_Add/Remove_Programs) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_uninstall_information_to_Add/Remove_Programs))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Add_uninstall_information_to_Add/Remove_Programs) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_uninstall_information_to_Add/Remove_Programs)

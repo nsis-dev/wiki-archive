@@ -17,4 +17,4 @@ Be sure to map the drive before creating the shortcut. Or use 8.3 filenames.
 
 ---
 
-Source: [CreateShortCut truncates destination filename on non-existing network drive](https://nsis.sourceforge.io/CreateShortCut_truncates_destination_filename_on_non-existing_network_drive) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/CreateShortCut_truncates_destination_filename_on_non-existing_network_drive))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/CreateShortCut_truncates_destination_filename_on_non-existing_network_drive) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/CreateShortCut_truncates_destination_filename_on_non-existing_network_drive)

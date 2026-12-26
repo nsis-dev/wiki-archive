@@ -11,4 +11,4 @@ I documented the Code well to be of great use for people needing similar code or
 
 ---
 
-Source: [Add Toast Properties to Shortcut](https://nsis.sourceforge.io/Add_Toast_Properties_to_Shortcut) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_Toast_Properties_to_Shortcut))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Add_Toast_Properties_to_Shortcut) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_Toast_Properties_to_Shortcut)

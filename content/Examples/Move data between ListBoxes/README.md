@@ -148,4 +148,4 @@ SectionEnd
 
 ---
 
-Source: [Move data between ListBoxes](https://nsis.sourceforge.io/Move_data_between_ListBoxes) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Move_data_between_ListBoxes))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Move_data_between_ListBoxes) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Move_data_between_ListBoxes)

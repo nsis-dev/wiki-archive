@@ -66,4 +66,4 @@ ${!IfExist} "Config\Special.ini"
 
 ---
 
-Source: [!ifexist Macro](https://nsis.sourceforge.io/!ifexist_Macro) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/!ifexist_Macro))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/!ifexist_Macro) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/!ifexist_Macro)

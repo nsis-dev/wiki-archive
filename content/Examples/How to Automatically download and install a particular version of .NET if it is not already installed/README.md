@@ -385,10 +385,10 @@ FunctionEnd
 
 This solution was arrived at from a mashup of these 3 articles:
 
-- [How to ensure a required version of .NET Framework is installed](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_ensure_a_required_version_of_.NET_Framework_is_installed)
-- [How to Detect .NET Framework](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_Detect_.NET_Framework)
+- [How to ensure a required version of .NET Framework is installed](../../Other%20Products%20Version%20Detection%20Functions/How%20to%20ensure%20a%20required%20version%20of%20.NET%20Framework%20is%20installed/README.md)
+- [How to Detect .NET Framework](../../Other%20Products%20Version%20Detection%20Functions/How%20to%20Detect%20.NET%20Framework/README.md)
 - [Installing the Microsoft .NET Framework](../Installing%20the%20Microsoft%20.NET%20Framework/README.md)
 
 ---
 
-Source: [How to Automatically download and install a particular version of .NET if it is not already installed](https://nsis.sourceforge.io/How_to_Automatically_download_and_install_a_particular_version_of_.NET_if_it_is_not_already_installed) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_Automatically_download_and_install_a_particular_version_of_.NET_if_it_is_not_already_installed))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/How_to_Automatically_download_and_install_a_particular_version_of_.NET_if_it_is_not_already_installed) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_Automatically_download_and_install_a_particular_version_of_.NET_if_it_is_not_already_installed)

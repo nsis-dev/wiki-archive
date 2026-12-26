@@ -2,11 +2,9 @@
 
 *Author: camillo*
 
-<div style="border: 1px solid #808040; background-color:#f8f880; color:#000; padding:0.3em;">
-
-<b>Warning: </b>RMDir without the /r switch will only delete empty directories, no extra code is required.
-
-</div>
+:::caution
+RMDir without the /r switch will only delete empty directories, no extra code is required.
+:::
 
 ## Description
 
@@ -49,4 +47,4 @@ Comments to 'camillo@rockit.it'
 
 ---
 
-Source: [Delete dir only if empty](https://nsis.sourceforge.io/Delete_dir_only_if_empty) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Delete_dir_only_if_empty))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Delete_dir_only_if_empty) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Delete_dir_only_if_empty)

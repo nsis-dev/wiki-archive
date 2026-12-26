@@ -172,4 +172,4 @@ SectionEnd
 
 ---
 
-Source: [Full transparency](https://nsis.sourceforge.io/Full_transparency) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Full_transparency))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Full_transparency) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Full_transparency)

@@ -111,4 +111,4 @@ FunctionEnd
 
 ---
 
-Source: [Section Dependency](https://nsis.sourceforge.io/Section_Dependency) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Section_Dependency))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Section_Dependency) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Section_Dependency)

@@ -151,4 +151,4 @@ SectionEnd
 
 ---
 
-Source: [Query BIOS serial number](https://nsis.sourceforge.io/Query_BIOS_serial_number) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Query_BIOS_serial_number))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Query_BIOS_serial_number) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Query_BIOS_serial_number)

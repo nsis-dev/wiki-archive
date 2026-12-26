@@ -164,4 +164,4 @@ Note that due to the nature of the control, you can only apply limited styling. 
 
 ---
 
-Source: [NsDialogs CreateIPaddress](https://nsis.sourceforge.io/NsDialogs_CreateIPaddress) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_CreateIPaddress))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/NsDialogs_CreateIPaddress) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_CreateIPaddress)

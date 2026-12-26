@@ -2,11 +2,9 @@
 
 *Author: Jeff Doozan*
 
-<div style="border:1px solid #000; background-color:#ffffe1; padding:0.5em">
-
+:::note
 NSIS3 added the [!finalize](https://web.archive.org/web/2026/http://nsis.sourceforge.net/Docs/Chapter5.html#finalize) command that should be used as a replacement for this script.
-
-</div>
+:::
 
 ## Description
 
@@ -198,4 +196,4 @@ ${PostExec2} sign.bat ${OUTFILE}
 
 ---
 
-Source: [Run Command After Compilation](https://nsis.sourceforge.io/Run_Command_After_Compilation) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Run_Command_After_Compilation))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Run_Command_After_Compilation) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Run_Command_After_Compilation)

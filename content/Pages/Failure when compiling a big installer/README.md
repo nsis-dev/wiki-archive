@@ -27,4 +27,4 @@ If you want everything to be in one executable file, try the following:
 
 ---
 
-Source: [Failure when compiling a big installer](https://nsis.sourceforge.io/Failure_when_compiling_a_big_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Failure_when_compiling_a_big_installer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Failure_when_compiling_a_big_installer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Failure_when_compiling_a_big_installer)

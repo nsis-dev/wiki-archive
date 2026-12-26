@@ -74,4 +74,4 @@ DetailPrint HR=$0
 
 ---
 
-Source: [IShellLink Set RunAs flag](https://nsis.sourceforge.io/IShellLink_Set_RunAs_flag) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/IShellLink_Set_RunAs_flag))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/IShellLink_Set_RunAs_flag) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/IShellLink_Set_RunAs_flag)

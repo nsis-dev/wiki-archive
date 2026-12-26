@@ -2,11 +2,9 @@
 
 *Author: turnec2*
 
-<div style="background-color:#ff9999; color:#f00; border:2px solid #f00; padding:1em;">
-
-<font size="+1"><b>WARNING:</b> Strings longer than \${NSIS_MAX_STRLEN} will get truncated/corrupted. Do NOT use this function to update %PATH%, use the <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/EnVar_plug-in">EnVar_plug-in</a> instead.</font>
-
-</div>
+:::danger
+Strings longer than ${NSIS_MAX_STRLEN} will get truncated/corrupted. Do NOT use this function to update %PATH%, use the [EnVar_plug-in](../../Plugins/EnVar%20plug-in/README.md) instead.
+:::
 
 ## Description
 
@@ -40,7 +38,7 @@ If you are using StrFunc.nsh header file then include it with all required defin
 
 **Warning this code will replace paths rather than append if the existing path exceeds the maximum string length in the NSIS build you are using. Some setup crash can also occurs.**
 
-Default maximum string length is 1024, see <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/Special_Builds">Special_Builds</a> for a 8192 max length.
+Default maximum string length is 1024, see <a href="../Special%20Builds/README.md">Special_Builds</a> for a 8192 max length.
 
 The following patch is suggested to foolproof this problem. It has a remaining problem in that if the path is initially empty it will not allow adding to it. This could be fixed by adding a test to only use this patch when \$1 is PATH, but then long non-path environments could be trashed. 129.130.40.208 23:37, 29 June 2011 (UTC)
 
@@ -519,4 +517,4 @@ Download:\
 
 ---
 
-Source: [Environmental Variables: append, prepend, and remove entries](https://nsis.sourceforge.io/Environmental_Variables:_append,_prepend,_and_remove_entries) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Environmental_Variables:_append,_prepend,_and_remove_entries))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Environmental_Variables:_append,_prepend,_and_remove_entries) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Environmental_Variables:_append,_prepend,_and_remove_entries)

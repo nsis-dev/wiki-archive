@@ -1,0 +1,426 @@
+# Users
+
+There are thousands of installers made with NSIS. This page contains a list of some of them.
+
+## Famous Users
+
+- [Adobe](http://www.adobe.com/products/flashplayer/) Flash Player
+- [Alcohol](http://www.alcohol-soft.com/) DVD/CD Emulator
+- [Amazon MP3 Downloader](http://www.amazon.com/gp/dmusic/help/amd.html/ref=sv_dm_hp_nav_lk_3/102-7780244-7756912) A MP3 Downloader
+- [AMD ATI](http://ati.amd.com) Video Card Drivers
+- [Android SDK](http://developer.android.com/sdk/) (standalone version)
+- [AVG](http://free.avg.com) Free Anti-Spyware Software
+- [Bioware](http://www.bioware.com/) Many Famous Games
+- [City of Heroes](http://www.cityofheroes.com/) MMORPG
+- [Daemon Tools](http://www.daemon-tools.cc/) DVD/CD Emulator
+- [DivX](http://www.divx.com/) Divx Video Codec
+- [Dropbox](http://www.dropbox.com/) File Hosting Service
+- [EVE Online](http://www.eveonline.com) MMORPG
+- [FrostWire](http://www.frostwire.com) P2P Client
+- [Google](http://www.google.com) Gmail, Picasa 3, Google Talk, Google Video Services
+- [Intel C Compiler](http://software.intel.com/en-us/articles/intel-compilers/) Free Evaluation Version
+- [JetBrains](https://jetbrains.com) IDEs for Python, PHP, Ruby, C, etc.
+- [LEGO](http://ldd.lego.com) Digital Designer
+- [Line 6](http://www.line6.com/) Manufacturer of Digital Modelling Guitar Hardware And Software
+- [McAfee](http://www.mcafee.com/) Anti-Virus Software
+- [mIRC](http://www.mirc.com/) IRC client
+- [MySpace](http://www.myspace.com/myspaceim) IM
+- [REAPER](http://www.reaper.fm/) Audio/MIDI Production DAW, a.k.a. Winamp's Step Brother
+- [SHOUTcast server, plug-ins](http://www.shoutcast.com/) Music Streaming System
+- [Siemens Enterprise Networks](http://www.siemensenterprise.com/) Enterprise Telecommunication Provider
+- [Sony Ericsson](http://www.sonyericsson.com/cws/support/softwaredownloads/detailed/updateservice/p1i?cc=gb&lc=en) Phone Firmware Update Service
+- [Sun Java Web Start](http://java.sun.com/products/javawebstart/) Java Web Start Software
+- [Tailscale](https://tailscale.com/) mesh virtual private network
+- [TeamViewer](https://www.teamviewer.com/) remote access
+- [Telltale Games](http://www.telltalegames.com/) Various Famous Games
+- [Ubisoft](http://www.ubisoft.com/) Various Famous Games
+- [VirusTotal](https://www.virustotal.com/en-gb/documentation/desktop-applications/)
+- [Winamp](http://www.winamp.com/) Popular Audio Player
+- [Yahoo!](http://www.yahoo.com) IE toolbar, Widgets
+
+## Famous Open Source Users
+
+- [AbiWord](http://www.abiSource.com/) Text Processor
+- [Apache OpenOffice](https://www.openoffice.org/) Free Cross-Platform Office Application Suite
+- [Apache Tomcat](http://jakarta.apache.org/tomcat/index.html) Servlet Container
+- [Assault Cube](http://assault.cubers.net) Open Source First Person Shooter
+- [Azureus](http://azureus.Sourceforge.net/) BitTorrent Client
+- [Bacula](http://www.bacula.org/) Network Based Backup Utility
+- [BitTorrent](http://www.bittorrent.com/) P2P Client
+- [Blender](http://www.blender.org/) 3D Modeling Program
+- [Bloodshed Dev-C++](http://www.bloodshed.net/) C/C++ IDE
+- [Cacti](http://www.cacti.net/) PHP RRDTool Front End
+- [CDEx](http://www.Sourceforge.net/projects/cdexos/) CD Audio Extractor / Compressor
+- [coLinux](http://www.colinux.org/) Software Which Allows Windows And The Linux Kernel To Run Simultaneously
+- [DavMail](http://davmail.sourceforge.net/) POP/IMAP/SMTP/Caldav/Carddav/LDAP to Exchange/Office 365 Gateway
+- [Debian](http://www.debian.org/) Linux Distribution
+- [DOSBox](http://dosbox.Sourceforge.net/) DOS Emulator
+- [eMule](http://www.emule-project.net/) P2P client
+- [FileZilla](http://Sourceforge.net/projects/filezilla/) Open Source FTP/SFTP Client
+- [Mozilla](http://www.mozilla.com/firefox/) Firefox Web Browser,Thunderbird 2 Email Client
+- [FreeRADIUS](http://www.freeradius.net/) Windows Version Of Open Source RADIUS Server
+- [GeoServer](http://geoserver.org/) Geospatial Data/map Server
+- [Gpg4win](http://gpg4win.org/) Windows Version of [GNU Privacy Guard](http://www.gnupg.org)
+- [gvim](http://vim.Sourceforge.net/) GUI Version Of Vim For Windows
+- [K-Meleon](http://kmeleon.Sourceforge.net/) Web Browser
+- [KDiff3](http://kdiff3.sourceforge.net/) Three-Way Diff and Merge Tool
+- [Metasploit](http://www.metasploit.com/) Exploit Research Framework
+- [MinGW](http://www.mingw.org/) GNU GCC Compilers on Windows
+- [Miranda IM](http://www.miranda-im.org/) IM Software
+- [NASA World Wind](http://worldwind.arc.nasa.gov/) Earth viewer
+- [Open Broadcaster Software (OBS)](https://obsproject.com/)
+- [OpenVPN](http://www.openvpn.net/) Open-Source VPN Solution Employing SSL/TLS For Security
+- [Password Safe](http://passwordsafe.Sourceforge.net) Password Management Utility
+- [Pidgin](http://www.pidgin.im) Windows Version of Pidgin IM, Formerly Gaim
+- [POPFile](http://popfile.Sourceforge.net/) E-Mail Filtering Proxy
+- [PowerFolder](http://www.powerfolder.com/) Widely Spread File Synchronisation And Backup Software
+- [Qt by Nokia](http://qt.nokia.com/) Cross Platform Framework for C++, Python, .NET, PHP
+- [RabbitMQ](http://www.rabbitmq.com/) Open Source Messaging
+- [smartmontools](https://www.smartmontools.org/) Control and Monitor Storage Systems Using SMART
+- [Songbird](http://sourceforge.net/projects/songbird.mirror/) Open Source Music Player (discontinued)
+- [TightVNC](http://www.tightvnc.com/) Cross-Platform Remote Desktop Control Software
+- [Ubuntu Wubi](http://www.wubi-installer.org/) Linux Distribution
+- [UltraDefrag](http://ultradefrag.Sourceforge.net/) Disk Defragmenter
+- [VirtualBox](https://www.virtualbox.org/)
+- [VLC](http://www.videolan.org/) Free Cross-Platform Media Player
+- [WinPcap](http://www.winpcap.org/) Network Packets Capture Library
+- [Wireshark](http://www.wireshark.org/) Formerly Ethereal, Free Network Protocol Analyzer
+- [Xen](http://xen.org) Xen Cloud Platform
+- [Zim](http://zim-wiki.org/) Desktop Wiki
+
+## More Users
+
+- [42Tags](http://www.42Tags.com/) Document Scanning And Tagging Software
+- [1 Click Software](https://recruitment-software.com/highlights) Recruiting Database Application
+- [Abeem Live Technologies](http://www.abeem.eu/) Musical Stage Performance Solutions
+- [Abyss Web Server](http://www.aprelium.com/) A Web Server Application
+- [Active Voice, LLC](http://www.activevoice.com/) Voice Applications
+- [Advanced Checksum Verifier](http://www.irnis.net/) Checksum CRC Program
+- [Agender](http://agender.sourceforge.net) Task Scheduling Tool
+- [Agritec Software](http://www.agritecsoft.com/en/) Various Software Programs
+- [Aicas](http://www.aicas.com/) Real-Time Java For Embedded Systems
+- [AkelPad](http://akelpad.sourceforge.net/) Text Editor
+- [Alambik](http://www.alambik.com/) Audio Applications and Programming
+- [Album Shaper](http://albumshaper.sourceforge.net/) Photo Albums
+- [Amaya](http://www.w3.org/Amaya/) W3C's Editor And Browser
+- [Anonymizer Toolbar](http://www.anonymizer.com/) Anonymous Toolbar
+- [Apache Lenya](http://lenya.apache.org/) Content Management System
+- [Aqsis](http://www.aqsis.org) RenderMan-Compliant, 3D Rendering Solutions and Programs
+- [ARS AccuRateS](http://www.arslegal.com/) Workers' Compensation Rating Software
+- [ASCEND](http://ascend.cheme.cmu.edu/) Equation-Based Modelling System and Solvers
+- [AstroGrav Astronomy Software](http://www.astrograv.co.uk/) Astronomy Software
+- [ASuite](http://sourceforge.net/projects/asuite/) Various Opensource Applications
+- [AutoHotkey](http://autohotkey.com/) Automated Key Software
+- [AutoIt v3](http://www.autoitscript.com/autoit3/) Auto Key Software
+- [Backup Expert](http://www.backup-expert.com/) Secure Backup For Documents And Settings)
+- [BackupCat](http://ccgi.cjseymour.plus.com/software.htm) Automatic, continuous, backup
+- [Bandwidth Daemon](http://www.grofsoft.com/bwd.php) Bandwidth Daemon - Traffic Monitor
+- [Batch Renamer](http://batchrenamer.sourceforge.net/) Rename Files in Batches
+- [Bayden Systems](http://www.bayden.com/) Various Programs
+- [BerBible](http://berbible.sourceforge.net/) Bible Study Software
+- [Bid Advantage](http://bid-advantage.com/) Various Kid Games
+- [Big Fish Games, Inc.](http://www.bigfishgames.com/) Many Game Platforms
+- [BitStorm's Game of Life](http://www.bitstorm.org/gameoflife/) A Fun Game of Life
+- [BleachBit](http://bleachbit.sourceforge.net) Disk Space And Privacy Cleaner
+- [BlueLogonGINA](http://www.dilella.org/) A Bluetooth MS GINA Replacement
+- [BlueOrbb](http://www.blueorbb.com/) Information Centrepiece
+- [Brainwave Enterprises FZ-LLC](http://www.pzizz.com/) A Personal Life Coaching System
+- [BRL-CAD](http://www.brlcad.org/) Solid Geometry Modelling System
+- [BucketSoft](http://www.bucketsoft.com/) Database Comparison Tool
+- [BuildForge Inc.](http://www.buildforge.com/) Multi-Task Application
+- [C to Verilog](http://www.c-to-verilog.com/) Software Compiler
+- [Caps Lock Indicator](http://www.caps-lock-indicator.com/) Displays CAPS On Screen
+- [Chord Alchemy](http://www.tonalalchemy.com/) Chord And Scale Software
+- [Circuit Scribe](http://ccgi.cjseymour.plus.com/software.htm) Schematic drawing and netlisting
+- [Clipstream Encoder](http://www.clipstream.com/) A Digital Encoder
+- [ClipX](http://bluemars.org/clipx/) Clipboard History Manager
+- [CloneSpy](http://www.clonespy.com/) Finds Duplicate Files
+- [Cockos Inc.](http://www.cockos.com/products.php) Various Useful Applications
+- [CodeLobster](http://www.codelobster.com) A PHP editor
+- [Colourificator](http://colourificator.sitekit.net/) Colour Management Suite
+- [ComputerTime](http://www.softwaretime.com/) Set Time Limits On System Clock
+- [Condor](http://www.condorsoaring.com/) Soaring Simulator
+- [Contelligent](http://www.contelligent.com/) Web Content Management
+- [CostEng](http://www.costeng.com/) Engineering Estimating Software
+- [COWPump](http://www.ratajik.com/COWPump/) Distributed Computing Visualizer
+- [CPatrol](http://www.cpatrol.com/) Security Software
+- [Crack Attack](http://aluminumangel.org/attack) A Crack Attack Game
+- [Cream Text Editor](http://cream.sourceforge.net/) Text Editor
+- [Crimson Editor](http://www.crimsoneditor.com/) Another Editor
+- [Crossfire](http://crossfire.real-time.com/) Multiplayer Graphical RPG
+- [CRS Technologies](http://www.crs.co.za/) HR & Payroll Solutions
+- [CrystalMaker Software Ltd](http://www.crystalmaker.com/) Crystal And Molecular Visualisation software)
+- [CubeDesktop](http://www.cubedesktop.com/) A 3D Virtual Desktop manager
+- [CueCard](http://www.wadeb.com/cuecard) CueCard Training Program
+- [CustomBar](http://www.custombar.net/) A Custom Toolbar Application
+- [Cybera](http://cybera.sf.net/) A Cyber-Cafe Administrator
+- [Cycles 3D](http://www.cycles3d.com/) 3D Game
+- [Cygwin-Lite](http://cygwin-lite.sourceforge.net/) Command Line Environment
+- [Daisy](http://www.daisycms.org/) Content Management System
+- [Darwin Recruitment Software](http://www.darwin.com/) Recruitment CRM System
+- [Data recovery software](http://www.hetmanrecovery.com/) Recover Deleted Files
+- [Datastream Pro](http://dspro.sourceforge.net) JDBC SQL client
+- [Deluge](http://www.deluge-torrent.org) A Torrent Application
+- [Devchekio](http://www.blahertech.org/projects/devchekio) Open-Source Dreamweaver Alternative
+- [DevIL](http://openil.sourceforge.net/) Open Graphics Library
+- [Dexpot](http://dexpot.de/) Virtual Desktop Manager
+- [dia win32 installer](http://dia-installer.sourceforge.net/) Drawing Program
+- [Digital Reality](http://www.digitalreality.hu/) Various Games
+- [DIMES](http://www.netdimes.org/) Distributed Internet Measurements Program
+- [dIRC](http://www.dircchat.com/) IRC client
+- [Don't Panic!](http://sourceforge.net/projects/dont-panic/) Application Manager
+- [DotEmu](http://www.dotemu.com/) Play Yesterday's Games On Tomorrow's Devices
+- [Dreamingsoft](http://www.dreamingsoft.com/) Easy Flash Software
+- [Easy Post](http://www.ydecode.com/) Posts Binary Files On The Usenet Newsgroups In yEnc Format
+- [Emptosoft](http://www.g400.co.uk/) Various Past Projects
+- [Encore Software](http://www.encore.com/) Fun Game
+- [Enigma](http://enigma.nongnu.org/) A Open Source Game
+- [Enigma CS](http://sourceforge.net/projects/enigmacs/) Encoding Software
+- [Enterprise Dynamics](http://www.enterprisedynamics.com/) Simulation Software
+- [Entropia Universe](http://www.entropiauniverse.com/) Mass Online RPG
+- [EQ2MAP Updater](http://maps.eq2interface.com/) (EverQuest2 Map Files Updater
+- [EQWatcher Advanced](http://www.eqwatcher.com/) EverQuest Log Parser
+- [EtterCap](http://ettercap.sf.net/) Network Sniffer Tools
+- [EvilLyrics](http://www.evillabs.sk/evillyrics/) Lyrics Search Tool
+- [Fallout 2 mapper](http://www.nma-fallout.com/forum/dload.php?action=file&file_id=89) Official Fallout 2 Mapper
+- [Fencing Time v2.0](http://www.FencingTime.com/) Fencing Tournament Management Software
+- [Fiddler](http://www.fiddlertool.com/fiddler/) HTTP Debugging Proxy
+- [FineRecovery](http://www.finerecovery.com/) Data Recovery Tool
+- [FirmTools](http://www.firmtools.com/) Various Digital Photo Software Tools
+- [Flarp Software](http://www.flarp.net/) A Few Useful Utilities
+- [FlyFF](http://flyff.gpotato.com) Free-To-Play Online RPG
+- [foobar2000](http://www.foobar2000.org/) Audio Player
+- [Foreign Trade Zone](http://www.ezftz.com/) Foreign Trade Software
+- [FormulaOne Compiler](http://www.f1compiler.com/) Declarative Programming Language
+- [Fraps](http://www.fraps.com) Record Games for YouTube
+- [FreeOTFE](http://www.FreeOTFE.org/) Disk Encryption System
+- [Fuji Color Processing, Inc](http://www.fujifilm.com) Fuji GetPix Kiosk
+- [FusionInventory](http://www.FusionInventory.org/) FusionInventory Agent
+- [FXHome](http://fxhome.com/) Software To Create Visual Effects In Movies
+- [GanttProject](http://ganttproject.sourceforge.net/) A Open Source Project
+- [Gattaca Server](http://www.gattaca-server.com/) Gattaca Server Software
+- [Giac/Xcas](http://www-fourier.ujf-grenoble.fr/~parisse/) Computer Algebra System
+- [GDocBackup](http://gs.fhtino.it/gdocbackup) Google Documents backup utility
+- [Geany](http://geany.uvena.de/) A Small And Fast IDE Application
+- [glGo](http://ggo.sourceforge.net/) Client For Online Go Playing On IGS
+- [GM-Software](http://www.gm-software.de/) Mail Software
+- [Gmail Notifier](http://www.gmailnotifier.com/) Mail Notification Software
+- [GNU Octave](http://www.octave.org/) Numerical Computation Language
+- [Gourmet Recipe Manager](http://grecipe-manager.sourceforge.net/) Recipe Cooking Manager
+- [gpxpatch](http://www.xs4all.nl/~rsdi/gpxpatch.html) GP3 and GP4 Trainer
+- [GraphicUSB](http://www.mqp.com/) USB Bus Analysis Application
+- [Grasshopper](http://dev.mainsoft.com/) Visual MainWin for J2EE
+- [GridinSoft](http://www.gridinsoft.com/) Various Applications
+- [GSmartControl](http://gsmartcontrol.sourceforge.net/) GUI for Smartmon Tools
+- [GTK+ Runtime Environment](http://gtk-win.sourceforge.net/) A GIMP Toolkit
+- [GuidScreener](http://ccgi.cjseymour.plus.com/software.htm) Customised GUIDs (Win/Linux/macOS)
+- [GymMaster](http://www.treshna.com/software/gym/) Gym Membership Software
+- [Hard Drive Inspector](http://www.altrixsoft.com/en/hddinsp/) Check HarD Discs For Errors
+- [HemoSpat](http://hemospat.com/) Bloodstain Pattern Analysis Software
+- [Hot Pepper Technology](http://www.hotpepperinc.com/) Email Forensic Software
+- [IceBreaker](http://www.mattdm.org/icebreaker/) A Icebreaking Game
+- [Image-Line](http://www.image-line.com/) Audio software
+- [Imaginary Web Server](http://www.whizkidtech.redprince.net/imaweb/) A Web Server
+- [ImgBurn](http://www.imgburn.com/) Lightweight Disk Burning Application
+- [Inkscape](http://www.inkscape.org/) Vector Graphics Editor
+- [InstallMonetizer.com](http://www.installmonetizer.com) Co-bundle Monetization Program
+- [Iometer](http://www.iometer.org/) Disk and Network Testing Tools
+
+<!-- -->
+
+- [Jahia](http://www.jahia.org/) Integrated JAVA CMS and Portal Server
+- [Jana Server](http://www.janaserver.de/) Proxy, Html and Mail Server
+- [jigl](http://www.xome.net/projects/jigl/) Pearl Image Gallery Generator
+- [JIProlog](http://www.ugosweb.com/jiprolog) Java Internet Prolog
+- [JJ MP3 Renamer](http://software.jensjj.dk/) ID3 tag editor and MP3 Renamer
+- [K!TV](http://www.kastortv.org/) TV Software
+- [LameXP](http://lamexp.sourceforge.net/) Audio Encoder Front-End
+- [LaTeX2RTF](http://latex2rtf.sourceforge.net/) LaTeX to RTF converter
+- [LavaPE](http://lavape.sourceforge.net/) The Lava Programming Environment
+- [Lazarus Registration Component](http://www.lazarusid.com/registration.shtml) (NSIS Software Registration Plugin)
+- [LcdBible](http://lcdbible.sourceforge.net/) LCB Bible Software
+- [Lekho](http://lekho.sf.net/) Bangla Unicode Editor
+- [LenMus](http://www.lenmus.org/) GNU Music Theory Learning Program
+- [LightFactory Lighting Control](http://www.lifact.com) Lightening Software
+- [LYNX Technik AG](http://www.lynx-technik.com/) Professional Video and Audio Control Suite
+- [MailBridge](http://www.ohardt.com/mailbridge/) POP and SMTP Proxy
+- [MaintainZip](http://utilsware.com/?fr=xab) Backup Software
+- [Mana Games](http://www.managames.com) Various Games for Multiple Platforms
+- [Mark's Mod](http://www.markmods.com/) A Mod for SWAT4 Game
+- [Meinberg](http://www.meinberg.de/english/sw/ntp.htm) NTP Time Synchronization Software
+- [Mep RAM](http://www.mephost.com/software/mais_freewares.htm) Monitor System ram
+- [Matamorphose](http://file-folder-ren.sourceforge.net/) File and Folder Renamer
+- [micro systems](http://www.msys.ch/) Field Recording Software For Biologists
+- [Mihov Freeware](http://freeware.mihov.com/) Freeware Applications
+- [MinGW Developer Studio](http://koti.mbnet.fi/vaultec/mingwstudio.php) C/C++ cross-platform IDE with MinGW
+- [MiniReminder](http://www.minireminder.com/) Simple But Useful Freeware Reminder
+- [Miranda Fusion](http://www.miranda-fusion.de/) Full Configured Miranda Package
+- [Mixxx](http://mixxx.sourceforge.net/) Digital DJ Software
+- [Modbus Poll](http://www.modbustools.com/) Modbus Master simulator
+- [Mount and Blade](http://www.taleworlds.com/) A Cool Game
+- [Mp3tag](http://www.mp3tag.de/) Mp3 Tagger
+- [Myth II Demo](http://www.getmyth.com/) Online Game
+- [Nabocorp](http://www.nabocorp.com/) Various Applications
+- [Nektra](http://www.nektra.com) Various Applications
+- [NetPaste](http://netpaste.sourceforge.net/) Network Copy And Paste
+- [NewJ](http://www.pure-native.com/newj.html) System Build Applicator
+- [NewsBin Pro](http://www.newsbin.com/) A Widely Used Usenet Downloading Tool
+- [NIP](http://vips.sourceforge.net) Free Image Processing System
+- [NoteKeeper](http://www.tolon.co.uk/notekeeper) Note Keep Your Thoughts
+- [Notepad++](http://notepad-plus.sourceforge.net/) A Lightweight Notepad With Perks
+- [NTLMAPS](http://ntlmaps.sourceforge.net/) Opensource Application
+- [Num Lock Indicator](http://num-lock-indicator.com/) Nums Lock On Screen Display
+- [OE Classic](http://www.oeclassic.com/) E-mail and Newsgroups Software
+- [OmNet++](http://www.hit.bme.hu/phd/vargaa/omnetpp) Discrete Event Simulation System
+- [Only Screen Savers](http://www.onlyscreensavers.com/screensavers.html) Screen Savers
+- [Opera Portable](http://www.kejut.com/operaportable/) Portable Version Of The Opera Web Browser
+- [Organizers Database](http://organizersdb.org/) Database Organizer
+- [Outlook Oxtender](http://www.open-xchange.org) Open-Xchange Outlook Connector
+- [Paint.NET](http://www.getpaint.net/index.html) Digital Photo Editing
+- [PalmROOT](http://www.palmroot.com/) Palm Root Kit
+- [Papertech Inc](http://www.papertech.ca) Software For The Paper Industry
+- [PBS: Portable Bookmarks and Shortcuts](http://www.pbstool.sourceforge.net/) Cross-Platform GUI
+- [PDF reDirect](http://www.exp-systems.com/) PDF file Creator
+- [PDF4Free](http://www.gicomsrl.it/pdf4free-en.html) Convert Documents Into PDF Format
+- [PechaMaker](http://www.pechamaker.com/) Tibetan Pecha Making Software
+- [Perception Software](http://www.perceptionsoftware.co.uk/) CRM Software
+- [Phare](https://www.ens-lyon.fr/PSI/phare/) Biologic Research
+- [Phex](http://www.phex.org) Gnutella P2P Program
+- [Photo Slideshow Screensaver](http://www.photo-slideshow-screensaver.com/) Slideshow Screen Saver
+- [phptriad](http://www.sourceforge.net/projects/phptriad) Win32 Installer With Apache, PHP, MySQL
+- [PictureShuffler](http://pictureshuffler.de/) Photo Transfer And Organization
+- [PimpBot](http://nsis.whyeye.org/) NSIS GUI For AVS Packs
+- [Piravi Software](http://www.piravi.com/) Yahoo Archive Decoder
+- [Piriform Software](http://www.piriform.com/) CCleaner, Defraggler, Recuva and Speccy
+- [Pixelformer](http://www.qualibyte.com/pixelformer/) Advanced Icon And Bitmap Editor
+- [Pixelux Entertainment](http://www.pixeluxentertainment.com/) DMM Plugin for Maya
+- [Pixort](http://www.jotto.no/pixort/) Photo Reviewing Tool
+- [Plainamp](http://sourceforge.net/projects/plainamp/) Open Source Winamp Core
+- [PocketPigskin](http://www.pocketpigskin.com/) Football Multiple Platforms
+- [Polymer Portal](https://www.polymerportal.org/) Modeling & Simulation Software
+- [Portable Mozilla Firefox/Thunderbird](http://johnhaller.com/jh/mozilla/) Portable Web Browser
+- [Privoxy](http://sourceforge.net/projects/ijbswa) HTTP Proxy
+- [Profile RPM Recruitment software](http://www.microdec-profile.com/) Recruitment Software
+- [protec'tor](https://github.com/jamct/protector) Configure Windows security registry settings (German, GPLv3)
+- [Protocom Technology](http://www.protocomtech.com.au) Messaging Technology
+- [Pseudoglobe Screensaver](http://www.hartwork.org/?section=pseudoglobe) Screensaver
+- [PSI](http://psi-im.org/) Jabber Instant Messenger
+- [PStill](http://www.pstill.com/) PS to PDF converter
+- [Psytools](http://www.delosis.com/) Computer-Based Cognitive Research
+- [QuantLib](http://quantlib.org) Library for Quantitative Finance
+- [QuArK](http://quark.sourceforge.net/) Map Editor For Games
+- [RAD Video Tools](http://www.radgametools.com/bnkdown.htm) Bink and Smacker Video Codec
+- [Radiator](http://flesko.cz/radiator.htm) Radio Tuner Control
+- [Razorback Railway](http://razorbackrailway.com) Railway Simulations
+- [Recode Media](http://recodemedia.fre3.com/) X Codec Pack
+- [Research Assistant](http://r-a.sourceforge.net/) Research Assistant
+- [RFProp](http://ccgi.cjseymour.plus.com/software.htm) RF propagation calculator
+- [RFtp PRO](http://www.rftp.com/) FTP Software
+- [Roof Builder](http://www.roof-builder.ru) Calculated Programs
+- [Rotoscope](http://www.toonyphotos.com/) Rotoscoping Software
+- [RTouch](http://rtouch.sourceforge.net/) Touch Command Integration For Windows)
+- [RTouch](http://rtouch.sourceforge.net/) (Touch command integration for windows)
+- [SCAPS](http://www.scaps.com) Scanner Application Software for Laser Systems
+- [ScreenJot](http://www.liquidthought.com) Screen Capture Program
+- [Scrolling Game Devkit](http://gamedev.sf.net/) A Game Toolkit
+- [ScXML](http://www.kription.com/scxml/recent.html) A Opensource Project
+- [SDCC](http://sf.net/projects/sdcc/) Small Device C Compiler
+- [SECnology](http://www.secnology.com) Universal Log Manager
+- [SecPoint](https://www.secpoint.com) Security Software
+- [Second Life](http://www.secondlife.com/) Online Virtual World
+- [Seismovision](http://www.planetquake3.net/seismovision) Multi-Game Demo Player
+- [SGUFT Software](http://www.sguft.com/) Security Related Tools
+- [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/default.asp) Opensource C IDE Project
+- [Shellfish](http://sourceforge.net/projects/shellfish) Shell Cryptography Extension
+- [Silverjuke](http://www.silverjuke.net/) OpenSource Jukebox Software
+- [Simulation Software](http://www.polymerportal.org/) Polymer Portal
+- [SMAGE](http://www.smage.de/) Smart Imaging Software
+- [Smart Spidey](http://www.smartspidey.com/) Search Engine Maker
+- [SmartCVS](http://www.smartcvs.com/) CVS Frontend
+- [SmartFTP](http://www.smartftp.com/) FTP Client
+- [SMPlayer](http://smplayer.sourceforge.net/) SMPlayer and GUI Front-End
+- [SMSPammer](http://smspammer.sourceforge.net/)SMS Opensource Project
+- [Snort](http://www.snort.org/) Intrusion Detection System
+- [Softperfect Research](http://www.softperfect.com/) Research Software
+- [Sokoban++](http://www.joriswit.nl/sokoban/) A Fun Little Game
+- [Spamihilator](http://www.spamihilator.com/) Spam Filter
+- [SPECweb99_SSL](http://www.spec.org/osg/web99ssl/) Web Server Benchmark
+- [SpeedFan](http://www.almico.com/speedfan.php) Control Fan Speeds, Temperatures And Voltages
+- [Spring](http://www.springrts.com/) Open Source Real Time Strategy Game
+- [SQLyog](http://www.webyog.com/) MySQL Log Monitor
+- [Star Sonata](http://www.starsonata.com/) Space MMO
+- [StardateSysTray](http://sourceforge.net/projects/stardatesystray) Opensource Stardate System
+- [StationRipper](http://www.ratajik.com/stationripper) Ripper Software
+- [StepMania](http://www.stepmania.com) Free Opensource Dancing Game Emulation
+- [Strip Club](http://stripclub.sourceforge.net/) Online Comic Reader and Archiver
+- [StrokeIt](http://www.tcbmi.com/strokeit/) Mouse-Gesture Recognition Program
+- [StruSoft](http://www.strusoft.com/) Programmer
+- [Sudoku Arena](http://www.sudokuarena.com/) Colorful Sudoku Game In DirectX
+- [Sumatra PDF](http://blog.kowalczyk.info/software/sumatrapdf/) Light, Free and open-source PDF Viewer
+- [Sunhug](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Why:sunhug) Holiday Booking Client
+- [SWI-Prolog/XPCE](http://www.swi-prolog.org/) Prolog Compiler With Graphics
+- [Talking Clipboard](http://www.talkingclipboard.com/) Text To Speech Software
+- [TaskTracker](http://tasktracker.wordwisesolutions.com/) A Simple Task Tracker
+- [TaterEdit](http://www.textstarter.com/) Multi-Platform Text Editor
+- [Tftpd32](http://tftpd32.jounin.net/) FTP Client
+- [The Mana World](http://themanaworld.org/) MMORPG
+- [TheFlyDS](http://asvzzz.narod.ru/) Tv Tuner Software
+- [theHunter](http://www.thehunter.com/) Online PC Hunting Game
+- [Tibed](http://www.tibed.net/) Red Alert 2 And Tiberian Sun Editor
+- [TOE - the Tiny and Open Editor](http://sourceforge.net/projects/toe/) Editor With Plug-in Customizable Interface
+- [TorchSoft](http://www.torchsoft.com/) Torch Software
+- [Torcs](http://sf.net/projects/torcs/) The Open Racing Car Simulator
+- [Torque Game Engine](http://garagegames.com/products/torque/tge/) A 3D Game Engine
+- [TrackPro](http://www.trackpro.org/) Calibration and Maintenance Management
+- [TshwaneDJe HLT](http://www.TshwaneDJe.com/) Various Software Applications
+- [Tux Typing](http://tuxtype.sf.net/) Tux Editing and Typing
+- [TV-Browser](http://www.tvbrowser.org/), A Digital Program Guide
+- [TVersity Media Server](http://www.tversity.com/) A Widely Used TV Streamer
+- [txt2pdf](http://www.sanface.com/txt2pdf.html) Convert Text To PDF
+- [Ultra Defrag](http://ultradefrag.sourceforge.net/) Open Source Windows De-fragmentation Tool
+- [Ultra Tag Editor](http://www.atelio.com/ultra-tag-editor/) MP3 ID3 Tag Editor
+- [USB-I2C/SPI/GPIO Interface Adapter](http://www.xdimax.com/u2c/u2c11.html) Communicating with BUS
+- [USBlyzer - USB Analyzer](http://www.usblyzer.com/) Professional Software USB Protocol Analyzer
+- [UsbPicProg](http://www.usbpicprog.org/) Open Source USB PIC Programmer
+- [valodas](http://www.valodas.com/) Free Cross-Platform Language Learning Software
+- [VertrigoServ](http://vertrigo.sourceforge.net/) Freeware Web Environment
+- [Vetmanage](http://vetmanage.com/) Veterinary Patient Record Management Software)
+- [Vim](http://vim.sourceforge.net/) Open-Source Text Editor
+- [Visikid](http://www.visikid.com/) Parental Control
+- [VirtualCamera](http://www.soundmorning.com/) Simulate a Webcam by Software
+- [Vista Start Menu](http://www.vistastartmenu.com/) Start Menu Alternative
+- [Visual Colour Selector](http://ccgi.cjseymour.plus.com/software.htm) Optimise for WCAG 2.0 contrast, colour deficiencies
+- [Visual Rx](http://www.nntonline.net/) NNT Calculator
+- [Warzone 2100](http://wz2100.net/) Real-Time Strategy Game
+- [WASTE](http://waste.sourceforge.net/) Waste Open Source Project
+- [WAVToCode](http://ccgi.cjseymour.plus.com/software.htm) WAV File to C Code Converter
+- [wifight](http://wifight.com/) Wifight Is A Windows Client For A Turn-By-Turn Palm Game Site
+- [Win2VNC](http://www.hubbe.net/~hubbe/win2vnc.html) Connect to Remote Computers
+- [Win32Pad](http://www.gena01.com/) ext Editor
+- [WinAnt (Installer for Apache Ant and ant-contrib)](http://code.google.com/p/winant/) Apache Installer
+- [Winfingerprint and Wininterrogate](http://winfingerprint.sourceforge.net/) Windows Security Tools
+- [WinFonie Mobile](http://www.winfonie.de/) Cell Phone Synchronization Software
+- [Wingpath Software Development](http://wingpath.co.uk/products.php) Modbus software
+- [Wings 3D](http://www.wings3d.com/) Open-Source 3D-Modeller
+- [WinHKI Zip Program](http://www.winhki.com/) Archiver For File Compression
+- [winlame](http://winlame.sourceforge.net/) Mpeg Audio Encoder
+- [WinMX](http://www.winmxgroup.com/) P2P Program
+- [WorldTimeSysTray](http://sourceforge.net/projects/wrldtimesystray) Free Opensource WorldTime
+- [wxLeakyBin](http://ccgi.cjseymour.plus.com/software.htm) Zooming Memory Usage Viewer/Leak Detector
+- [XAMPP for Windows](http://www.apachefriends.org/en/xampp-windows.html) XAMPP Installer
+- [XChat](http://www.xchat.org/) Modern IRC client
+- [Xeric Design, Ltd.](http://www.xericdesign.com/) Dynamic Real-Time Earth Desktop
+- [Xfire](http://www.xfire.com/) Games Related Online Communication Application
+- [XNeat Windows Manager](http://www.xneat.com/) Windows Manager Utility
+- [xNormal](http://www.xnormal.net/) Normal Mapper/Texture Baker Program
+- [XPilot](http://www.xpilot.org/) Online Networked Game
+- [xplorer2](http://zabkat.com/) File Manager
+- [Yammy](http://yammy.sourceforge.net) Yahoo Messenger Archives Decoder
+- [YAZ](http://www.indexdata.dk/yaz/) Z39 Toolkit
+- [yDecode](http://www.ydecode.com) yEnc and multipart decoder for Outlook Express and other applications
+- [Zigzag Cleaner](http://www.uniphiz.com/zcleaner.htm) Desktop Cleaner Tool
+- [ZTreeWin](http://www.ztree.com/html/ztreewin.htm) File Manager
+
+---
+
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Users) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Users)

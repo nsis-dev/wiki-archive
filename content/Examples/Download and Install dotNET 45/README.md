@@ -120,4 +120,4 @@ Written by RaggieSoft.
 
 ---
 
-Source: [Download and Install dotNET 45](https://nsis.sourceforge.io/Download_and_Install_dotNET_45) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Download_and_Install_dotNET_45))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Download_and_Install_dotNET_45) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Download_and_Install_dotNET_45)

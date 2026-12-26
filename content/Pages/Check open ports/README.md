@@ -167,4 +167,4 @@ FunctionEnd
 
 ---
 
-Source: [Check open ports](https://nsis.sourceforge.io/Check_open_ports) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_open_ports))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Check_open_ports) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_open_ports)

@@ -18,7 +18,7 @@ ${IEExplorerBar_Add} "GUID" "Title" "Orientation" "Url" "DefaultBarSize"
 
 **GUID**
 
-Your application GUID. If you don't have one, use the function from [Create a GUID, a Globally Unique Identifier](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Create_a_GUID,_a_Globally_Unique_Identifier) page.
+Your application GUID. If you don't have one, use the function from [Create a GUID, a Globally Unique Identifier](../../INI,%20CSV%20&%20Registry%20Functions/Create%20a%20GUID,%20a%20Globally%20Unique%20Identifier/README.md) page.
 
 **Title**
 
@@ -78,4 +78,4 @@ Written by beradrian.
 
 ---
 
-Source: [Adding an explorer bar to IE](https://nsis.sourceforge.io/Adding_an_explorer_bar_to_IE) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_an_explorer_bar_to_IE))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Adding_an_explorer_bar_to_IE) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_an_explorer_bar_to_IE)

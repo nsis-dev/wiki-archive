@@ -314,4 +314,4 @@ Latest Stable Release: XXRAW0XX
 
 ---
 
-Source: [Enumerate INI](https://nsis.sourceforge.io/Enumerate_INI) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enumerate_INI))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Enumerate_INI) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Enumerate_INI)

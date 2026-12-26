@@ -24,4 +24,4 @@ When modifying this snippet, please keep in mind how the relative jumps work. Th
 
 ---
 
-Source: [How to delete a registry key only if it has no values](https://nsis.sourceforge.io/How_to_delete_a_registry_key_only_if_it_has_no_values) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_delete_a_registry_key_only_if_it_has_no_values))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/How_to_delete_a_registry_key_only_if_it_has_no_values) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_delete_a_registry_key_only_if_it_has_no_values)

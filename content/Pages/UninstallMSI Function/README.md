@@ -8,7 +8,7 @@ I needed to have a robust function that would uninstall an arbitrary MSI install
 
 ## Includes Required
 
-- [Registry](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Registry_plug-in)
+- [Registry](../../Plugins/Registry%20plug-in/README.md)
 - [LogicLib](../LogicLib/README.md)
 - x64
 - StrFunc (Be sure to initialize StrRep earlier in your installer)
@@ -88,4 +88,4 @@ Call UninstallMSI
 
 ---
 
-Source: [UninstallMSI Function](https://nsis.sourceforge.io/UninstallMSI_Function) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/UninstallMSI_Function))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/UninstallMSI_Function) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/UninstallMSI_Function)

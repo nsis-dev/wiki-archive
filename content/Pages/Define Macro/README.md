@@ -102,4 +102,4 @@ DetailPrint 'MSI_FileName = "${MSI_FileName}"'
 
 ---
 
-Source: [Define Macro](https://nsis.sourceforge.io/Define_Macro) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Define_Macro))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Define_Macro) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Define_Macro)

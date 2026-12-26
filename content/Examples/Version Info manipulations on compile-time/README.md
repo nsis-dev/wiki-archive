@@ -66,7 +66,7 @@ And the second case where I need ResHacker again is just duplicating the Version
 This was inspired by these articles (listed in order of occurrence on my display :))
 
 - [Version Info Tabsheets for NSIS](../Version%20Info%20Tabsheets%20for%20NSIS/README.md)
-- [GetBetween: Get text in between two markers in a file](https://web.archive.org/web/2026/https://nsis.sourceforge.io/GetBetween:_Get_text_in_between_two_markers_in_a_file)
+- [GetBetween: Get text in between two markers in a file](../../Text%20Files%20Manipulation%20Functions/GetBetween%20-%20Get%20text%20in%20between%20two%20markers%20in%20a%20file/README.md)
 - [Invoking NSIS run-time commands on compile-time](../../Pages/Invoking%20NSIS%20run-time%20commands%20on%20compile-time/README.md)
 
 ## About the Author
@@ -79,4 +79,4 @@ Lion
 
 ---
 
-Source: [Version Info manipulations on compile-time](https://nsis.sourceforge.io/Version_Info_manipulations_on_compile-time) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Version_Info_manipulations_on_compile-time))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Version_Info_manipulations_on_compile-time) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Version_Info_manipulations_on_compile-time)

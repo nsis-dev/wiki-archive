@@ -10,7 +10,7 @@ _Author: Red Wine_
 
 Continuing the project to demonstrate how NSIS coding could be useful beyond the traditional creation of an installation, we've created a nice, stand alone, multi language enabled  downloader which checks the server for available new release of NSIS nightly builds and requests permission to download it when found.\
 If it has not found a new release, it asks users if they want to re download the current release.\
-In this project we're using some functions from the included headers [StrFunc](../../Pages/StrFunc/README.md) and TextFunc and of course the famous [Inetc plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Inetc_plug-in).
+In this project we're using some functions from the included headers [StrFunc](../../Pages/StrFunc/README.md) and TextFunc and of course the famous [Inetc plug-in](../../Plugins/Inetc%20plug-in/README.md).
 
 - Applies to NSIS 2.24
 
@@ -415,4 +415,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [NSIS Beyond a Traditional Installation II](https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation_II) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation_II))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation_II) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation_II)

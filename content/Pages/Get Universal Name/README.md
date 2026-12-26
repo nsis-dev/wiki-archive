@@ -162,4 +162,4 @@ API Functions used:
 
 ---
 
-Source: [Get Universal Name](https://nsis.sourceforge.io/Get_Universal_Name) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_Universal_Name))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Get_Universal_Name) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_Universal_Name)

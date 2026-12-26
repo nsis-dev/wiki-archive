@@ -22,7 +22,7 @@ If you want to submit new translations or correct existing files:
 - Firstly try to contact to the translator (there is usually an e-mail address in the language file).
 - Prepare patch or submit full language file to [official NSIS bug tracker](http://sourceforge.net/tracker/?group_id=22049).
 - Or submit full language file to [official NSIS translations forum](http://forums.winamp.com/forumdisplay.php?s=&forumid=159).
-- If you have no respond for a week - [contact](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Contact) with NSIS deleopers.
+- If you have no respond for a week - [contact](../Pages/Contact/README.md) with NSIS deleopers.
 
 Please use these resources while work on translation:
 
@@ -54,7 +54,7 @@ NSIS v2 only supports ANSI plug-ins and they are stored in "NSIS\Plugins". NSIS 
 
 ##### Dialogs plugin installation example
 
-["Dialogs" plugin](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Dialogs_plug-in) is distributed in a form of ZIP-archive named "Dialogs.zip". The archive contains 4 mandatory files: "dialogs.dll", "defines.nsh", "ZipDLL.dll" and "zipdll.nsh". The last two forms [ZipDLL plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ZipDLL_plug-in) which is used by the "Dialogs" plugin. All ".dll" files must be extracted into the "C:\Program Files\NSIS\Plugins" folder (NSIS v2) and ".nsh" files must be extracted into "C:\Program Files\NSIS\Include" folder, supposing that the NSIS installation path is the default ("C:\Program Files\NSIS").
+["Dialogs" plugin](../Plugins/Dialogs%20plug-in/README.md) is distributed in a form of ZIP-archive named "Dialogs.zip". The archive contains 4 mandatory files: "dialogs.dll", "defines.nsh", "ZipDLL.dll" and "zipdll.nsh". The last two forms [ZipDLL plug-in](../Plugins/ZipDLL%20plug-in/README.md) which is used by the "Dialogs" plugin. All ".dll" files must be extracted into the "C:\Program Files\NSIS\Plugins" folder (NSIS v2) and ".nsh" files must be extracted into "C:\Program Files\NSIS\Include" folder, supposing that the NSIS installation path is the default ("C:\Program Files\NSIS").
 
 #### Multiple NSIS installations
 
@@ -134,7 +134,7 @@ Apache Subversion which is often abbreviated as SVN, is a software versioning an
 
 #### How to get the source files
 
-*see [Development Files](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Development_Files)*
+*see [Development Files](../Pages/Development%20Files/README.md)*
 
 #### How to setup the build environment
 
@@ -159,7 +159,7 @@ For running the SCons build system you need SCons (0.96.95 and above) installed,
 
 ### I have found a bug!
 
-For information about bug reporting, see the [Bug Reports wiki page](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Bug_Reports).
+For information about bug reporting, see the [Bug Reports wiki page](../Pages/Bug%20Reports/README.md).
 
 ### I think NSIS is missing a command...
 
@@ -171,7 +171,7 @@ If you think the command that is missing should be in NSIS, and it can't possibl
 
 ### Where can I find out what's cooking for the next version?
 
-Have a look at the [change log](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Change_Log).
+Have a look at the [change log](../Pages/Change%20Log/README.md).
 
 You can download the latest development version from here or from SVN as explained [here](http://sourceforge.net/svn/?group_id=22049).
 
@@ -202,7 +202,7 @@ Well since \[Feb 2014\] InstExpl suffers from problems naming file names and dir
 #### Decompilers
 
 - [7-zip](http://www.7-zip.org) Since version 9.34 \[Jun 2014\] [till 15.06. \[Jun 2015](https://sourceforge.net/p/sevenzip/discussion/45797/thread/5d10a376/#6e1d/3fa3/6840/fe9c)\] it'll extract \*beside the files of the setup\* the compiled script code to a file named **\[NSIS\].nsi**
-- **[NullsoftDecompiler](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NullsoftDecompiler)** or NSIDis\
+- **[NullsoftDecompiler](../Pages/NullsoftDecompiler/README.md)** or NSIDis\
   NSIDis is a open source Python script that'll help you to nearly fully recover your NSIS-installation scripts. Its state is currently alpha - and so not very user friendly and stable.
 - [NSIS Reversing Suite](https://github.com/isra17/nrs) NRS is a set of Python librairies used to unpack and analysis NSIS installer's data. It also has an IDA plugin used to disassembly the NSIS Script of an installer.
 - [NsisDecompiler](https://github.com/Noice2k/NsisDecompiler)
@@ -211,7 +211,7 @@ Well since \[Feb 2014\] InstExpl suffers from problems naming file names and dir
 
 #### Protection against Decompilers
 
-As a general note to software developers, you should use a plugin like [DCryptDll](https://web.archive.org/web/2026/https://nsis.sourceforge.io/DcryptDll_:_Adding_Encryption_to_NSIS) if you need to protect certain files in your installer.
+As a general note to software developers, you should use a plugin like [DCryptDll](../Plugins/DcryptDll%20plug-in/README.md) if you need to protect certain files in your installer.
 
 .. or if ya in the mood for compiling the NSIS have a look into *nsis-3.xx-src\Source\exehead\fileform.h*. Mixing up the order of the enum with all the EW\_\* a little bit as recommend in the Comment. It will mess up decompilers output that expect these tokes to be in the standard order.
 
@@ -382,21 +382,21 @@ There are numerous ways in which you can help NSIS develop.
 
 First and foremost, the best way to help NSIS is by developing it. You can [submit patches](http://sourceforge.net/tracker/?atid=373087&group_id=22049&func=browse), create plug-ins, write functions and/or write third party applications that use or help using NSIS. You can use this Wiki to publicize your work.
 
-Another great help would be writing documentation and/or improving the [existing documentation](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Support). The more quality documentation there is, the easier it would be for new users to start using NSIS and for current users to get the best out of NSIS.
+Another great help would be writing documentation and/or improving the [existing documentation](../Pages/Support/README.md). The more quality documentation there is, the easier it would be for new users to start using NSIS and for current users to get the best out of NSIS.
 
-Using NSIS is also helpful, we wouldn't exist without our users. Being an insightful user that [reports bugs](http://sourceforge.net/tracker/?atid=373085&group_id=22049&func=browse), takes part of [the community](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Community) and spreads the word helps NSIS even more.
+Using NSIS is also helpful, we wouldn't exist without our users. Being an insightful user that [reports bugs](http://sourceforge.net/tracker/?atid=373085&group_id=22049&func=browse), takes part of [the community](../Pages/Community/README.md) and spreads the word helps NSIS even more.
 
-Last but not least, donations, in any form (beer/food/money), are always thankfully accepted. Please [contact us](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Contact) for delivery information or use [PayPal](http://sourceforge.net/donate/index.php?group_id=22049) directly.
+Last but not least, donations, in any form (beer/food/money), are always thankfully accepted. Please [contact us](../Pages/Contact/README.md) for delivery information or use [PayPal](http://sourceforge.net/donate/index.php?group_id=22049) directly.
 
 ### Is there any program that would help me to script?
 
-[HM NIS Edit](https://web.archive.org/web/2026/https://nsis.sourceforge.io/HM_NIS_Edit) is an editor with a script creation wizard and dialog designer.
+[HM NIS Edit](../Development%20Environments/HM%20NIS%20Edit/README.md) is an editor with a script creation wizard and dialog designer.
 
-For more editors, have a look at the [NSIS related software category](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:Related_Software).
+For more editors, have a look at the [NSIS related software category](../Related%20Software/Readme.md).
 
 ### What is the latest version of NSIS?
 
-The latest version of NSIS is 3.11. You can download it in the [download page](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Download).
+The latest version of NSIS is 3.11. You can download it in the [download page](../Pages/Download/README.md).
 
 The latest NSIS 1 version is 1.98. NSIS 1 development has been discontinued.
 
@@ -410,11 +410,11 @@ The graphics and scripts code of a standard Modern UI installer/uninstaller will
 
 ### Where can I download NSIS?
 
-See the [download page](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Download) in the website.
+See the [download page](../Pages/Download/README.md) in the website.
 
 ### Where can I find some example scripts?
 
-The [Simple tutorials](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Simple_tutorials) has basic examples. More examples can be found in the <i>NSIS program folder</i> under the <i>Examples</i> folder, this wiki [Examples](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:Code_Examples) and the \[//nsis.sourceforge.io/Docs/ Documentation\].
+The [Simple tutorials](../Tutorials/Simple%20tutorials/README.md) has basic examples. More examples can be found in the <i>NSIS program folder</i> under the <i>Examples</i> folder, this wiki [Examples](../Examples/Readme.md) and the \[//nsis.sourceforge.io/Docs/ Documentation\].
 
 ### Which command line parameters can be used to configure installers?
 
@@ -595,16 +595,16 @@ You can also try other steps but when I tried them I got a lot of linker errors.
 
 ### How can I download files from the Internet?
 
-- Use the [NSISdl plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSISdl_plug-in). See the 'Docs\NSISdl' folder for more information.
+- Use the [NSISdl plug-in](../Plugins/Builtin%20NSISdl%20plug-in/README.md). See the 'Docs\NSISdl' folder for more information.
 - Use the [Inetc.zip](../../public/images/c/c9/Inetc.zip) plug-in.
 
 ### How does the System plug-in (calling Win32 API) work?
 
-A System plug-in tutorial is available at [this Wiki page](../Pages/Calling%20an%20external%20DLL%20using%20the%20System.dll%20plugin/README.md). There is also a [category in this Wiki](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:System_Plugin_Examples) with examples.
+A System plug-in tutorial is available at [this Wiki page](../Pages/Calling%20an%20external%20DLL%20using%20the%20System.dll%20plugin/README.md). There is also a [category in this Wiki](../System%20Plugin%20Examples/Readme.md) with examples.
 
 ### InstallOptions: Is there a GUI available to create dialogs
 
-Yes, there are a few. See the [list in this Wiki](https://web.archive.org/web/2026/https://nsis.sourceforge.io/List_of_InstallOptions_form_designers).
+Yes, there are a few. See the [list in this Wiki](../Related%20Software/List%20of%20InstallOptions%20form%20designers/README.md).
 
 ### InstallOptions: Show a custom page when a section has been selected
 
@@ -1668,7 +1668,7 @@ Using these methods, you can easily create an installer that can be navigated en
 
 Sometimes you may have to display a dropdown list with sorted information - for example, a list of folders or files (retrieved through one of the many filesearch scripts) that may not have come in sorted.
 
-One solution would be to pre-sort the results using a sorting script or the [Array](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Arrays_in_NSIS) plugin.
+One solution would be to pre-sort the results using a sorting script or the [Array](../Plugins/Arrays%20in%20NSIS/README.md) plugin.
 
 Another solution is to use a dropdown list which has a 'sorted' style, [CBS_SORT](http://msdn.microsoft.com/en-us/library/7h63bxbe%28VS.80%29.aspx), set on it so that its listings are automatically sorted.
 
@@ -1729,7 +1729,7 @@ When calling Abort from any function, no further instructions in that function a
 
 ### Can I prevent the user from running multiple instances of the installer?
 
-The best way is to use a kernel mutex. You can call the Win32 API using the [System plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/System_plug-in). Put this code in the .onInit function:
+The best way is to use a kernel mutex. You can call the Win32 API using the [System plug-in](../Plugins/System%20plug-in/README.md). Put this code in the .onInit function:
 
 ```nsis
 System::Call 'kernel32::CreateMutex(i 0, i 0, t "myMutex") i .r1 ?e'
@@ -1967,11 +1967,11 @@ Vytautas
 
 This Wiki contains all the information you need to know about this:
 
-[Setting Environment Variables](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables), [Setting Environment Variables to Active Installer Process](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Environment_Variables_to_Active_Installer_Process).
+[Setting Environment Variables](../Disk,%20Path%20&%20File%20Functions/Setting%20Environment%20Variables/README.md), [Setting Environment Variables to Active Installer Process](../System%20Related%20Functions/Setting%20Environment%20Variables%20to%20Active%20Installer%20Process/README.md).
 
 It also contains information about changing the PATH environment variable:
 
-[Path Manipulation](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Path_Manipulation), [Path manipulation with all users/current user selection in run-time](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Path_manipulation_with_all_users/current_user_selection_in_run-time).
+[Path Manipulation](../Disk,%20Path%20&%20File%20Functions/Path%20Manipulation/README.md), [Path manipulation with all users/current user selection in run-time](../Disk,%20Path%20&%20File%20Functions/Path%20manipulation%20with%20all%20users%20-%20current%20user%20selection%20in%20run-time/README.md).
 
 ### How can I get input from the user?
 
@@ -1989,11 +1989,11 @@ System::Call "kernel32::GetModuleFileNameA(i 0, t .R0, i 1024) i r1"
 ; $R0 will contain the installer filename
 ```
 
-More information can be found at [Get installer filename](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_installer_filename)
+More information can be found at [Get installer filename](../Disk,%20Path%20&%20File%20Functions/Get%20installer%20filename/README.md)
 
 ### How can I install the Visual Basic 6.0 runtimes?
 
-See appendix B of the NSIS 2.01 Users Manual or [this Wiki page](https://web.archive.org/web/2026/https://nsis.sourceforge.io/How_to_install_the_VB6_runtimes).
+See appendix B of the NSIS 2.01 Users Manual or [this Wiki page](../Pages/How%20to%20install%20the%20VB6%20runtimes/README.md).
 
 ### How can I let my application appear in Add/Remove Programs?
 
@@ -2115,10 +2115,10 @@ Use it for NSIS syntax highlighting in ya editor's configuration or for better c
 There are currently 6 known methods to handle services using NSIS scripting:
 
 - Use Sunjammer's services plug-in: [Services.zip](../../public/images/5/51/Services.zip).
-- Use dselkirk's [NSIS Service Lib](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Service_Lib).
-- Use sl's [nsSCM](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Service_Control_Manager_plugin_(install_services_and_drivers_on_NT/2K/XP))
-- Use doberlec's all-in-one Swiss scripting knife - [Nopey](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Nopey_-_system_setting_tool).
-- Use Speed78's [NSIS Simple Service Plugin](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Simple_Service_Plugin)
+- Use dselkirk's [NSIS Service Lib](../System%20Plugin%20Examples/NSIS%20Service%20Lib/README.md).
+- Use sl's [nsSCM](../Plugins/NsSCM%20plug-in/README.md)
+- Use doberlec's all-in-one Swiss scripting knife - [Nopey](../Related%20Software/Nopey%20-%20system%20setting%20tool/README.md).
+- Use Speed78's [NSIS Simple Service Plugin](../Plugins/NSIS%20Simple%20Service%20Plugin/README.md)
 - Execute the NET command (use Exec, ExecWait or nsExec).
 - Execute your service EXE with special command line switches telling it what to do (use Exec, ExecWait or nsExec).
 - Execute sc.exe that comes with WinXP (C:\windows\system32\sc.exe). Also allows to define specific user account to run the service.
@@ -2604,7 +2604,7 @@ Section Test
 SectionEnd
 ```
 
-You can read more about this in: [Tutorial: Using labels in macro's](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Tutorial:_Using_labels_in_macro's)
+You can read more about this in: [Tutorial: Using labels in macro's](../Tutorials/Tutorial%20-%20Using%20labels%20in%20macro's/README.md)
 
 Although this is a reasonably minor Con, given the easy workaround, it should be clear that Functions do not suffer from any issues with labels at all.
 
@@ -2849,4 +2849,4 @@ would result in:
 
 ---
 
-Source: [FAQ](https://nsis.sourceforge.io/Category:FAQ) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:FAQ))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Category:FAQ) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:FAQ)

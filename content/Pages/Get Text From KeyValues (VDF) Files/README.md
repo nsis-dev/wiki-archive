@@ -598,4 +598,4 @@ FunctionEnd
 
 ---
 
-Source: [Get Text From KeyValues (VDF) Files](https://nsis.sourceforge.io/Get_Text_From_KeyValues_%28VDF%29_Files) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_Text_From_KeyValues_%28VDF%29_Files))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Get_Text_From_KeyValues_%28VDF%29_Files) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_Text_From_KeyValues_%28VDF%29_Files)

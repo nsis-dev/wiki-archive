@@ -65,4 +65,4 @@ SectionEnd
 
 ---
 
-Source: [ExecWait and waiting for child processes with Job Objects](https://nsis.sourceforge.io/ExecWait_and_waiting_for_child_processes_with_Job_Objects) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ExecWait_and_waiting_for_child_processes_with_Job_Objects))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/ExecWait_and_waiting_for_child_processes_with_Job_Objects) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ExecWait_and_waiting_for_child_processes_with_Job_Objects)

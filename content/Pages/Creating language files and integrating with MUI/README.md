@@ -176,4 +176,4 @@ This new .nsi is now ready to compile, and should enable multilanguage support. 
 
 ---
 
-Source: [Creating language files and integrating with MUI](https://nsis.sourceforge.io/Creating_language_files_and_integrating_with_MUI) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Creating_language_files_and_integrating_with_MUI))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Creating_language_files_and_integrating_with_MUI) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Creating_language_files_and_integrating_with_MUI)

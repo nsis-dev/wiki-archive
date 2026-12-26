@@ -17,4 +17,4 @@ If you are using the Visual C++ 6, install the latest Platform SDK. Using Visual
 
 ---
 
-Source: [Using CopyFiles crashes the installer](https://nsis.sourceforge.io/Using_CopyFiles_crashes_the_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Using_CopyFiles_crashes_the_installer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Using_CopyFiles_crashes_the_installer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Using_CopyFiles_crashes_the_installer)

@@ -40,4 +40,4 @@ ${EndIf}
 
 ---
 
-Source: [Microsoft Installer MSI HasRelatedProduct Macro](https://nsis.sourceforge.io/Microsoft_Installer_MSI_HasRelatedProduct_Macro) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Microsoft_Installer_MSI_HasRelatedProduct_Macro))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Microsoft_Installer_MSI_HasRelatedProduct_Macro) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Microsoft_Installer_MSI_HasRelatedProduct_Macro)

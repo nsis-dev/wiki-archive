@@ -19,4 +19,4 @@ A Unicode-compatible version of NSIS is currently under development and its code
 
 ---
 
-Source: [It's all rubbish when I use a non-ASCII language](https://nsis.sourceforge.io/It's_all_rubbish_when_I_use_a_non-ASCII_language) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/It's_all_rubbish_when_I_use_a_non-ASCII_language))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/It's_all_rubbish_when_I_use_a_non-ASCII_language) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/It's_all_rubbish_when_I_use_a_non-ASCII_language)

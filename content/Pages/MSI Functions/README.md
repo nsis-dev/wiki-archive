@@ -323,4 +323,4 @@ SectionEnd
 
 ---
 
-Source: [MSI Functions](https://nsis.sourceforge.io/MSI_Functions) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/MSI_Functions))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/MSI_Functions) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/MSI_Functions)

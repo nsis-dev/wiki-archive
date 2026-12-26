@@ -64,4 +64,4 @@ Note Added by Satish Kumar Barla:
 
 ---
 
-Source: [Backup files on install, restore on uninstall](https://nsis.sourceforge.io/Backup_files_on_install,_restore_on_uninstall) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Backup_files_on_install,_restore_on_uninstall))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Backup_files_on_install,_restore_on_uninstall) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Backup_files_on_install,_restore_on_uninstall)

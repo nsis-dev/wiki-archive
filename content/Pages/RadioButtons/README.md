@@ -275,4 +275,4 @@ FunctionEnd
 
 ---
 
-Source: [RadioButtons](https://nsis.sourceforge.io/RadioButtons) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/RadioButtons))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/RadioButtons) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/RadioButtons)

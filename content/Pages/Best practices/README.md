@@ -75,4 +75,4 @@ Installers and the applications they install should aspire to meet the [certific
 
 ---
 
-Source: [Best practices](https://nsis.sourceforge.io/Best_practices) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Best_practices))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Best_practices) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Best_practices)

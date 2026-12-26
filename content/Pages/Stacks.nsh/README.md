@@ -765,4 +765,4 @@ FunctionEnd
 
 ---
 
-Source: [Stacks.nsh](https://nsis.sourceforge.io/Stacks.nsh) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Stacks.nsh))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Stacks.nsh) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Stacks.nsh)

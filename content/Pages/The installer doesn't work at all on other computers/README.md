@@ -17,4 +17,4 @@ Just re-transfer the installer to the other PC. If the problem still exists, che
 
 ---
 
-Source: [The installer doesn't work at all on other computers](https://nsis.sourceforge.io/The_installer_doesn't_work_at_all_on_other_computers) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/The_installer_doesn't_work_at_all_on_other_computers))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/The_installer_doesn't_work_at_all_on_other_computers) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/The_installer_doesn't_work_at_all_on_other_computers)

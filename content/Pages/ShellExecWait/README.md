@@ -2,11 +2,9 @@
 
 *Author: Anders*
 
-<div style="background-color:#FFFFDD;border:1px solid #aaaa22;color:#333311;padding:0.4em">
-
-<b>Note:</b> NSIS v3.02 added basic support for <span style="font-family: monospace, monospace;">ExecShellWait</span>.
-
-</div>
+:::note
+NSIS v3.02 added basic support for ExecShellWait.
+:::
 
 Basic code for waiting on a "ExecShell" (Note that you can only wait on programs, not documents or URL's)
 
@@ -57,4 +55,4 @@ MessageBox MB_OK "exitcode or error=$1"
 
 ---
 
-Source: [ShellExecWait](https://nsis.sourceforge.io/ShellExecWait) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ShellExecWait))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/ShellExecWait) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ShellExecWait)

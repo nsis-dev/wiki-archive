@@ -310,4 +310,4 @@ Written by Rohit.
 
 ---
 
-Source: [Add "Verify your serial number" dialog to your Installer by ROHIT](https://nsis.sourceforge.io/Add_%22Verify_your_serial_number%22_dialog_to_your_Installer_by_ROHIT) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_%22Verify_your_serial_number%22_dialog_to_your_Installer_by_ROHIT))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Add_%22Verify_your_serial_number%22_dialog_to_your_Installer_by_ROHIT) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_%22Verify_your_serial_number%22_dialog_to_your_Installer_by_ROHIT)

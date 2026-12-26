@@ -267,4 +267,4 @@ FunctionEnd
 
 ---
 
-Source: [NT Profile Paths](https://nsis.sourceforge.io/NT_Profile_Paths) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NT_Profile_Paths))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/NT_Profile_Paths) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NT_Profile_Paths)

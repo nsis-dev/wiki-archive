@@ -83,4 +83,4 @@ SectionEnd
 
 ---
 
-Source: [GetWindowInfo](https://nsis.sourceforge.io/GetWindowInfo) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/GetWindowInfo))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/GetWindowInfo) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/GetWindowInfo)

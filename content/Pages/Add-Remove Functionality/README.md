@@ -197,4 +197,4 @@ SectionEnd
 
 ---
 
-Source: [Add/Remove Functionality](https://nsis.sourceforge.io/Add/Remove_Functionality) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add/Remove_Functionality))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Add/Remove_Functionality) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add/Remove_Functionality)

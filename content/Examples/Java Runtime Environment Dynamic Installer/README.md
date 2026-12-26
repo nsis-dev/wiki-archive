@@ -28,8 +28,8 @@ The download URL for the Java Runtime that is shown in the examples will get the
 
 ## Dependencies
 
-The original library is dependent on the [InetLoad plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/InetLoad_plug-in) plugin (deprecated).\
-The [JREDyna_Inetc.nsh](../../../public/images/3/31/JREDyna_Inetc.nsh) version depends on the [Inetc plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Inetc_plug-in) plugin.
+The original library is dependent on the [InetLoad plug-in](../../Plugins/InetLoad%20plug-in/README.md) plugin (deprecated).\
+The [JREDyna_Inetc.nsh](../../../public/images/3/31/JREDyna_Inetc.nsh) version depends on the [Inetc plug-in](../../Plugins/Inetc%20plug-in/README.md) plugin.
 
 ## Usage
 
@@ -78,4 +78,4 @@ Call DownloadAndInstallJREIfNecessary
 
 ---
 
-Source: [Java Runtime Environment Dynamic Installer](https://nsis.sourceforge.io/Java_Runtime_Environment_Dynamic_Installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Runtime_Environment_Dynamic_Installer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Java_Runtime_Environment_Dynamic_Installer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Runtime_Environment_Dynamic_Installer)

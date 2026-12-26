@@ -39,4 +39,4 @@
 
 ---
 
-Source: [Using !packhdr](https://nsis.sourceforge.io/Using_!packhdr) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Using_!packhdr))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Using_!packhdr) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Using_!packhdr)

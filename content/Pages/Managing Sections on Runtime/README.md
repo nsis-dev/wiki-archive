@@ -203,4 +203,4 @@ Permission is granted to anyone to use this script for any purpose, including co
 
 ---
 
-Source: [Managing Sections on Runtime](https://nsis.sourceforge.io/Managing_Sections_on_Runtime) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Managing_Sections_on_Runtime))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Managing_Sections_on_Runtime) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Managing_Sections_on_Runtime)

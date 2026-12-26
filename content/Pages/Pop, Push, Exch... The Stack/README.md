@@ -91,4 +91,4 @@ The following examples show the use of the Pop, Push and Exch instructions. On t
 
 ---
 
-Source: [Pop, Push, Exch... The Stack](https://nsis.sourceforge.io/Pop,_Push,_Exch..._The_Stack) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Pop,_Push,_Exch..._The_Stack))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Pop,_Push,_Exch..._The_Stack) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Pop,_Push,_Exch..._The_Stack)

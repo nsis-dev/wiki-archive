@@ -148,4 +148,4 @@ FunctionEnd
 
 ---
 
-Source: [ShellExecEx](https://nsis.sourceforge.io/ShellExecEx) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ShellExecEx))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/ShellExecEx) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ShellExecEx)

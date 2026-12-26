@@ -610,4 +610,4 @@ ${!Pop} TestStack Value0 # Stack(TestStack): EMPTY
 
 ---
 
-Source: [!Stack](https://nsis.sourceforge.io/!Stack) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/!Stack))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/!Stack) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/!Stack)

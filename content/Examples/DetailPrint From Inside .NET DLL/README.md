@@ -4,7 +4,7 @@ _Author: rbchasetfb_
 
 ## Description
 
-If you're using the [Call .NET DLL methods plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Call_.NET_DLL_methods_plug-in) to call .NET DLL functions to perform work during an install, one of the things that will be useful is to be able to update the Details list in the installer, from the DLL, while a .NET DLL function call is executing. Below is some VB.NET code, easily converted to C# at [DEVELOPERfusion](http://labs.developerfusion.co.uk/convert/vb-to-csharp.aspx), that provides a method **`DetailPrint`** that adds an _entry_ to the end of the Details list.
+If you're using the [Call .NET DLL methods plug-in](../../Plugins/Call%20.NET%20DLL%20methods%20plug-in/README.md) to call .NET DLL functions to perform work during an install, one of the things that will be useful is to be able to update the Details list in the installer, from the DLL, while a .NET DLL function call is executing. Below is some VB.NET code, easily converted to C# at [DEVELOPERfusion](http://labs.developerfusion.co.uk/convert/vb-to-csharp.aspx), that provides a method **`DetailPrint`** that adds an _entry_ to the end of the Details list.
 
 The VB.NET source code is for a complete namespace and class and includes an example function **`ChopString`** to test with. You'll also find an NSIS test script. Lastly, a zip file is attached with the complete Visual Studio 2005 project for the test .NET DLL and the NSIS test script. Also included in the zip is _`ListViewDeclarations.vb`_ that has all the declarations necessary for working with List-view controls from VB.NET. This file also has the **`DetailPrint`** method...all this is contained in a VB.NET #Region you can drop in your .NET DLL.
 
@@ -186,7 +186,7 @@ SectionEnd
 
 ## Prerequisites
 
-You'll need to have the `CLR.dll` in your NSIS plugins directory. You can get it from the [Call .NET DLL methods plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Call_.NET_DLL_methods_plug-in) page or here [CLR.zip](../../../public/images/9/9c/CLR.zip) _(As Is)_.
+You'll need to have the `CLR.dll` in your NSIS plugins directory. You can get it from the [Call .NET DLL methods plug-in](../../Plugins/Call%20.NET%20DLL%20methods%20plug-in/README.md) page or here [CLR.zip](../../../public/images/9/9c/CLR.zip) _(As Is)_.
 
 ## Download
 
@@ -194,7 +194,7 @@ Here's the latest version of this little package including the Visual Studio 200
 
 ## Acknowledgements
 
-Many thanks to claesabrandt (the creator of [Call .NET DLL methods plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Call_.NET_DLL_methods_plug-in)) for the back-and-forth on getting the `CLR.dll` working smoothly without the need for anything other than .NET 2.0 Framework. That was some great team-work! This tool is awesome and is helping make a potentially ugly install a lot smoother.
+Many thanks to claesabrandt (the creator of [Call .NET DLL methods plug-in](../../Plugins/Call%20.NET%20DLL%20methods%20plug-in/README.md)) for the back-and-forth on getting the `CLR.dll` working smoothly without the need for anything other than .NET 2.0 Framework. That was some great team-work! This tool is awesome and is helping make a potentially ugly install a lot smoother.
 
 ## Version History
 
@@ -204,4 +204,4 @@ Many thanks to claesabrandt (the creator of [Call .NET DLL methods plug-in](http
 
 ---
 
-Source: [DetailPrint From Inside .NET DLL](https://nsis.sourceforge.io/DetailPrint_From_Inside_.NET_DLL) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/DetailPrint_From_Inside_.NET_DLL))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/DetailPrint_From_Inside_.NET_DLL) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/DetailPrint_From_Inside_.NET_DLL)

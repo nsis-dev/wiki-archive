@@ -6,7 +6,7 @@
 
 Generates a random number within a range using the RtlGenRandom api.
 
-It can be used as is, or as a random seed generator for other functions, like [http://nsis.sourceforge.net/Random](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Random). The Microsoft C Runtime Library makes use of this function (RtlGenRandom) in its implementation of "rand_s".
+It can be used as is, or as a random seed generator for other functions, like [http://nsis.sourceforge.net/Random](../../Math%20Functions/Random/README.md). The Microsoft C Runtime Library makes use of this function (RtlGenRandom) in its implementation of "rand_s".
 
 ## Example
 
@@ -77,4 +77,4 @@ FunctionEnd
 
 ---
 
-Source: [Rnd](https://nsis.sourceforge.io/Rnd) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Rnd))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Rnd) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Rnd)

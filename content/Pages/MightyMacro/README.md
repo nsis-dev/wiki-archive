@@ -162,4 +162,4 @@ Completed
 
 ---
 
-Source: [MightyMacro](https://nsis.sourceforge.io/MightyMacro) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/MightyMacro))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/MightyMacro) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/MightyMacro)

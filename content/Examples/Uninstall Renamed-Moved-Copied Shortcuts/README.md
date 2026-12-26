@@ -5,7 +5,7 @@ _Author: Red Wine_
 ## Description
 
 The research on the subject uninstall shortcuts that have been possibly renamed and/or moved/copied started [on this forum thread](http://forums.winamp.com/showthread.php?s=&threadid=261212).\
-Requires [`RecFind.nsh`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/RecFind:_Recursive_FindFirst,_FindNext,_FindClose) by Afrow UK and [ShellLink plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/ShellLink_plug-in).
+Requires [`RecFind.nsh`](../../Disk,%20Path%20&%20File%20Functions/RecFind%20-%20Recursive%20FindFirst,%20FindNext,%20FindClose/README.md) by Afrow UK and [ShellLink plug-in](../../Plugins/ShellLink%20plug-in/README.md).
 
 ## The Code
 
@@ -147,4 +147,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [Uninstall Renamed-Moved-Copied Shortcuts](https://nsis.sourceforge.io/Uninstall_Renamed-Moved-Copied_Shortcuts) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Uninstall_Renamed-Moved-Copied_Shortcuts))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Uninstall_Renamed-Moved-Copied_Shortcuts) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Uninstall_Renamed-Moved-Copied_Shortcuts)

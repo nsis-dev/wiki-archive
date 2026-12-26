@@ -2,11 +2,9 @@
 
 *Author: CancerFace*
 
-<div style="background-color:#FFFFDD;border:1px solid #aaaa22;color:#333311;padding:0.4em">
-
-<b>Note:</b> NSIS v2.00 added the UserInfo plug-in, it allows you to detect the user type without any of the code on this page.
-
-</div>
+:::note
+NSIS v2.00 added the UserInfo plug-in, it allows you to detect the user type without any of the code on this page.
+:::
 
 NSIS forum [thread](http://forums.winamp.com/showthread.php?s=&threadid=253904)
 
@@ -248,4 +246,4 @@ API Functions used:
 
 ---
 
-Source: [Check if the current user is an Administrator](https://nsis.sourceforge.io/Check_if_the_current_user_is_an_Administrator) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_if_the_current_user_is_an_Administrator))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Check_if_the_current_user_is_an_Administrator) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_if_the_current_user_is_an_Administrator)

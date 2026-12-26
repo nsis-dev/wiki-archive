@@ -288,4 +288,4 @@ FunctionEnd
 
 ---
 
-Source: [Java Launcher for Field Debug](https://nsis.sourceforge.io/Java_Launcher_for_Field_Debug) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Launcher_for_Field_Debug))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Java_Launcher_for_Field_Debug) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Java_Launcher_for_Field_Debug)

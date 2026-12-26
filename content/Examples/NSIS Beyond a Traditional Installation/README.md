@@ -9,7 +9,7 @@ _Author: Red Wine_
 ## Description
 
 The purpose of this project is to demonstrate how NSIS coding could be useful beyond the traditional creation of an installation.\
-We use here some of the useful nsis [Functions & Macros](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:Functions_%26_Macros) and the [md5 plugin](https://web.archive.org/web/2026/https://nsis.sourceforge.io/MD5_plugin) to create a fancy stand alone gui that implements md5dll and generates a md5 value from contents of specified file.
+We use here some of the useful nsis [Functions & Macros](../../Functions%20&%20Macros/Readme.md) and the [md5 plugin](../../Plugins/MD5%20plugin/README.md) to create a fancy stand alone gui that implements md5dll and generates a md5 value from contents of specified file.
 
 - Applies to NSIS 2.15
 
@@ -267,4 +267,4 @@ it freely, subject to the following restrictions:
 
 ---
 
-Source: [NSIS Beyond a Traditional Installation](https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_Beyond_a_Traditional_Installation)

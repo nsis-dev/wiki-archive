@@ -76,4 +76,4 @@ This macro provides a compile-time ability to inject Microsoft Installer Databas
 
 ---
 
-Source: [Inject MSI Property at Compile-Time](https://nsis.sourceforge.io/Inject_MSI_Property_at_Compile-Time) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Inject_MSI_Property_at_Compile-Time))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Inject_MSI_Property_at_Compile-Time) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Inject_MSI_Property_at_Compile-Time)

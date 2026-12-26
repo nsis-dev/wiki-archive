@@ -6,11 +6,11 @@
 
 **Version:** 1.0
 
-This function adds a directory to the %PATH% variable. It is a safe version of AddToPath from <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/Path_Manipulation" title="Path Manipulation">Path Manipulation</a>. It prevents truncation or corruption of %PATH% if string length exceeds \${NSIS_MAX_STRLEN}. It does not change the %PATH% in this case. No plugin is required.
+This function adds a directory to the %PATH% variable. It is a safe version of AddToPath from <a href="../../Disk,%20Path%20&%20File%20Functions/Path%20Manipulation/README.md" title="Path Manipulation">Path Manipulation</a>. It prevents truncation or corruption of %PATH% if string length exceeds \${NSIS_MAX_STRLEN}. It does not change the %PATH% in this case. No plugin is required.
 
 The code was extracted from the [smartmontools installer](https://github.com/smartmontools/smartmontools/blob/7120b0e792af6ca146cfcb1336effa02d994ac59/src/os_win32/installer.nsi#L722). Provided here separately by its author to allow usage without the GPLv2+ restrictions.
 
-For a RemoveFromPath function, see <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/Path_Manipulation" title="Path Manipulation">Path Manipulation</a>.
+For a RemoveFromPath function, see <a href="../../Disk,%20Path%20&%20File%20Functions/Path%20Manipulation/README.md" title="Path Manipulation">Path Manipulation</a>.
 
 ## Usage
 
@@ -32,7 +32,7 @@ Function StrStr
 FunctionEnd
 ```
 
-For possible code of StrStr, see <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/StrStr" title="this page">this page</a>.
+For possible code of StrStr, see <a href="../../String%20Functions/StrStr/README.md" title="this page">this page</a>.
 
 ## Function code
 
@@ -133,4 +133,4 @@ FunctionEnd
 
 ---
 
-Source: [AddToPath safe](https://nsis.sourceforge.io/AddToPath_safe) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/AddToPath_safe))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/AddToPath_safe) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/AddToPath_safe)

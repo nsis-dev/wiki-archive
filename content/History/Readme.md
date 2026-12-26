@@ -738,4 +738,4 @@ Entirely for historical purposes, this is a backup of NSIS 1.x the version histo
 
 ---
 
-Source: [NSIS 1.x Version History](https://nsis.sourceforge.io/NSIS_1.x_Version_History) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_1.x_Version_History))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/NSIS_1.x_Version_History) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NSIS_1.x_Version_History)

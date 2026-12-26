@@ -17,4 +17,4 @@ Creating the multi-line Text control is as simple as creating any other control,
 
 ---
 
-Source: [NsDialogs CreateTextMultiline](https://nsis.sourceforge.io/NsDialogs_CreateTextMultiline) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_CreateTextMultiline))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/NsDialogs_CreateTextMultiline) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_CreateTextMultiline)

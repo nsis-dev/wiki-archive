@@ -4,7 +4,7 @@
 
 As a result of needing to send data in a URL from my NSIS Installer, and because I didn't want to include another dependency, 99999999 wrote the below Base64 Encoder.
 
-**Please note:** this header depends on the <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/CharToASCII" title="CharToASCII">CharToASCII</a> header.
+**Please note:** this header depends on the <a href="../../String%20Functions/CharToASCII/README.md" title="CharToASCII">CharToASCII</a> header.
 
 Forum thread: <http://forums.winamp.com/showthread.php?t=297879> "Base64 Encoder in NSIS"
 
@@ -348,4 +348,4 @@ As with the encoding functions, a URL safe form exists in the form of \${Base64_
 
 ---
 
-Source: [Base64](https://nsis.sourceforge.io/Base64) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Base64))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Base64) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Base64)

@@ -59,4 +59,4 @@ API Functions used:
 
 ---
 
-Source: [Add extra icons to an installer](https://nsis.sourceforge.io/Add_extra_icons_to_an_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_extra_icons_to_an_installer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Add_extra_icons_to_an_installer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Add_extra_icons_to_an_installer)

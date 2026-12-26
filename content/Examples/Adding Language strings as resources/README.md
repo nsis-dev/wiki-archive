@@ -95,4 +95,4 @@ CancerFace 13:05, 4 June 2006 (PDT)
 
 ---
 
-Source: [Adding Language strings as resources](https://nsis.sourceforge.io/Adding_Language_strings_as_resources) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_Language_strings_as_resources))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Adding_Language_strings_as_resources) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Adding_Language_strings_as_resources)

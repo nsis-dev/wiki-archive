@@ -4,7 +4,7 @@
 
 ## Description
 
-This script provides a macro for conditional compilation based on whether or not a file exists. <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/NfUtils_header_file" title="NfUtils&#39; ${nfu.!IncludeTextIfExist}">NfUtils' ${nfu.!IncludeTextIfExist}</a> can also be used (in a roundabout manner), though this is simpler. It works like !ifmacrodef but on the condition of a file's, rather than a macro's, existence.
+This script provides a macro for conditional compilation based on whether or not a file exists. <a href="../../Headers/NfUtils%20header%20file/README.md" title="NfUtils&#39; ${nfu.!IncludeTextIfExist}">NfUtils' ${nfu.!IncludeTextIfExist}</a> can also be used (in a roundabout manner), though this is simpler. It works like !ifmacrodef but on the condition of a file's, rather than a macro's, existence.
 
 ## The Script
 
@@ -75,4 +75,4 @@ ${!defineifexist} SHARE_EXAMPLES_DIR_EXISTS share\examples
 
 ---
 
-Source: [Check if a file exists at compile time](https://nsis.sourceforge.io/Check_if_a_file_exists_at_compile_time) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_if_a_file_exists_at_compile_time))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Check_if_a_file_exists_at_compile_time) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Check_if_a_file_exists_at_compile_time)

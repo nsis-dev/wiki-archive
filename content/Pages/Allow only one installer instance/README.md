@@ -109,9 +109,9 @@ FunctionEnd
 
 ## See also
 
-- <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/CreateMutex_plug-in">CreateMutex plug-in</a>
+- <a href="../../Plugins/CreateMutex%20plug-in/README.md">CreateMutex plug-in</a>
 - <a href="../../Examples/Check%20whether%20your%20application%20is%20running/README.md" title="Check whether your application is running">Check whether your application is running</a>
 
 ---
 
-Source: [Allow only one installer instance](https://nsis.sourceforge.io/Allow_only_one_installer_instance) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Allow_only_one_installer_instance))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Allow_only_one_installer_instance) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Allow_only_one_installer_instance)

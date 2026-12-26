@@ -205,4 +205,4 @@ Then you can use `${If} ${FileExists}` and `${If} ${DirExists}`.
 
 ---
 
-Source: [LogicLib](https://nsis.sourceforge.io/LogicLib) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/LogicLib))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/LogicLib) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/LogicLib)

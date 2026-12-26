@@ -174,4 +174,4 @@ The code is a bit of a mess, and I'm still a n00b ;o)
 
 ---
 
-Source: [AddRemove Programs IsInstalled Test](https://nsis.sourceforge.io/AddRemove_Programs_IsInstalled_Test) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/AddRemove_Programs_IsInstalled_Test))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/AddRemove_Programs_IsInstalled_Test) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/AddRemove_Programs_IsInstalled_Test)

@@ -1,0 +1,33 @@
+# System Plugin Examples
+
+- [CheckSpaceFree](CheckSpaceFree/README.md)
+- [Closing ALL Browsers Windows](Closing%20ALL%20Browsers%20Windows/README.md)
+- [Closing ALL Internet Explorer Windows](Closing%20ALL%20Internet%20Explorer%20Windows/README.md)
+- [Detect TabletPC](Detect%20TabletPC/README.md)
+- [Detect User Locale Information (Language, Country, LangID, etc.)](Detect%20User%20Locale%20Information%20%28Language,%20Country,%20LangID,%20etc.%29/README.md)
+- [Detect User User Color Depth bits](Detect%20User%20User%20Color%20Depth%20bits/README.md)
+- [Determining free memory using the System plugin](Determining%20free%20memory%20using%20the%20System%20plugin/README.md)
+- [FreeDiskSpace](FreeDiskSpace/README.md)
+- [Get a list of running processes](Get%20a%20list%20of%20running%20processes/README.md)
+- [Get File Size using the system plugin](Get%20File%20Size%20using%20the%20system%20plugin/README.md)
+- [Get the Special Folders Directories (System plugin)](Get%20the%20Special%20Folders%20Directories%20%28System%20plugin%29/README.md)
+- [Get the system decimal delimiter](Get%20the%20system%20decimal%20delimiter/README.md)
+- [Get User's screen resolution](Get%20User's%20screen%20resolution/README.md)
+- [Moving install window to a corner of the screen](Moving%20install%20window%20to%20a%20corner%20of%20the%20screen/README.md)
+- [NSIS Service Lib](NSIS%20Service%20Lib/README.md)
+- [Open - Close CD-ROM](Open%20-%20Close%20CD-ROM/README.md)
+- [Play Sound](Play%20Sound/README.md)
+- [Refresh Desktop](Refresh%20Desktop/README.md)
+- [REG MULTI SZ Reader](REG%20MULTI%20SZ%20Reader/README.md)
+- [Replace File On Reboot](Replace%20File%20On%20Reboot/README.md)
+- [Replace text in a file with the contents of other file](Replace%20text%20in%20a%20file%20with%20the%20contents%20of%20other%20file/README.md)
+- [TextBox Styles (numeric, uppercase and lowercase)](TextBox%20Styles%20%28numeric,%20uppercase%20and%20lowercase%29/README.md)
+- [WinAPI](WinAPI/README.md)
+- [WinAPI -kernel32 -Beep](WinAPI%20-kernel32%20-Beep/README.md)
+- [WinAPI -kernel32 -CopyFile](WinAPI%20-kernel32%20-CopyFile/README.md)
+- [WinAPI -winmm -PlaySound](WinAPI%20-winmm%20-PlaySound/README.md)
+- [Windows Vista Folder Selection](Windows%20Vista%20Folder%20Selection/README.md)
+
+---
+
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Category:System_Plugin_Examples) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Category:System_Plugin_Examples)

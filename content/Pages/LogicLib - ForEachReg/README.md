@@ -90,4 +90,4 @@ Library to extend the LogicLib library to enumerate the registry keys and values
 
 ---
 
-Source: [LogicLib - ForEachReg](https://nsis.sourceforge.io/LogicLib_-_ForEachReg) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/LogicLib_-_ForEachReg))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/LogicLib_-_ForEachReg) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/LogicLib_-_ForEachReg)

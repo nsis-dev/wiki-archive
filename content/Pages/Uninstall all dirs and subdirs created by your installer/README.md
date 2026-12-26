@@ -60,4 +60,4 @@ Created for tderouin after [this](http://forums.winamp.com/showthread.php?s=&pos
 
 ---
 
-Source: [Uninstall all dirs and subdirs created by your installer](https://nsis.sourceforge.io/Uninstall_all_dirs_and_subdirs_created_by_your_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Uninstall_all_dirs_and_subdirs_created_by_your_installer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Uninstall_all_dirs_and_subdirs_created_by_your_installer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Uninstall_all_dirs_and_subdirs_created_by_your_installer)

@@ -4,7 +4,7 @@
 
 Provides control over the progress indicator available through [`ITaskBarList3`](http://social.msdn.microsoft.com/Search/en-us?query=ITaskBarList3), available from Windows 7.
 
-This header is not intended as a replacement for the [TaskbarProgress plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/TaskbarProgress_plug-in).
+This header is not intended as a replacement for the [TaskbarProgress plug-in](../../Plugins/TaskbarProgress%20plug-in/README.md).
 
 The TaskbarProgress plug-in can automatically handle progress display on dialogs with a progressbar, most typically the `InstFiles` page.
 
@@ -178,9 +178,9 @@ It may be tempting to show overall installer progress as x/N pages.  Don't.
 
 When using the TBProgress or `TBProgress_Progress` commands, consider [changing the caption of the installer](../Change%20caption%20of%20installer%20at%20runtime/README.md) to indicate the progress value as a percentage.
 
-When using the `TBProgress_Indeterminate` state, consider also using the [SetCursor plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/SetCursor_plug-in) to set a WAIT cursor ONLY IF appropriate! (e.g. if you use a command which may significantly affect the system's responsiveness)
+When using the `TBProgress_Indeterminate` state, consider also using the [SetCursor plug-in](../../Plugins/SetCursor%20plug-in/README.md) to set a WAIT cursor ONLY IF appropriate! (e.g. if you use a command which may significantly affect the system's responsiveness)
 
-When using the `TBProgress_Error` state, consider using the [NotifyIcon plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NotifyIcon_plug-in) to alert the user to the error via the notification area of the taskbar.
+When using the `TBProgress_Error` state, consider using the [NotifyIcon plug-in](../../Plugins/NotifyIcon%20plug-in/README.md) to alert the user to the error via the notification area of the taskbar.
 
 You _may_ use `TBProgress_Error` to indicate that the user cannot continue installation, even if you are not indicating any progress.  For example: if your installer cannot continue due to any missing prerequisites, you may set a red taskbar button using:
 
@@ -189,8 +189,8 @@ ${TBProgress_State} Error ; Set error state (red progressbar)
 ${TBProgress} 100 ; Set progress to 100% to cover progressbar button
 ```
 
-If all you need is to show `InstFiles` progress, please do use the [TaskbarProgress plug-in](https://web.archive.org/web/2026/https://nsis.sourceforge.io/TaskbarProgress_plug-in)
+If all you need is to show `InstFiles` progress, please do use the [TaskbarProgress plug-in](../../Plugins/TaskbarProgress%20plug-in/README.md)
 
 ---
 
-Source: [Set Taskbar button progress](https://nsis.sourceforge.io/Set_Taskbar_button_progress) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Set_Taskbar_button_progress))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Set_Taskbar_button_progress) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Set_Taskbar_button_progress)

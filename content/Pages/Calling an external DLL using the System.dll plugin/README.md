@@ -141,4 +141,4 @@ Lots of thanks go to kichik and Sunjammer for spending a lot of time assisting i
 
 ---
 
-Source: [Calling an external DLL using the System.dll plugin](https://nsis.sourceforge.io/Calling_an_external_DLL_using_the_System.dll_plugin) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Calling_an_external_DLL_using_the_System.dll_plugin))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Calling_an_external_DLL_using_the_System.dll_plugin) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Calling_an_external_DLL_using_the_System.dll_plugin)

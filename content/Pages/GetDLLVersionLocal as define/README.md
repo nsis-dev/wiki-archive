@@ -40,4 +40,4 @@ OutFile "$%temp%\hello ${myver_1}.${myver_2}.${myver_3}.${myver_4}.exe"
 
 ---
 
-Source: [GetDLLVersionLocal as define](https://nsis.sourceforge.io/GetDLLVersionLocal_as_define) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/GetDLLVersionLocal_as_define))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/GetDLLVersionLocal_as_define) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/GetDLLVersionLocal_as_define)

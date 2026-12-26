@@ -89,4 +89,4 @@ FunctionEnd
 
 ---
 
-Source: [Dump log to file](https://nsis.sourceforge.io/Dump_log_to_file) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Dump_log_to_file))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Dump_log_to_file) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Dump_log_to_file)

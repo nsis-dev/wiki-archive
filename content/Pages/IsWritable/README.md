@@ -116,7 +116,7 @@ FunctionEnd
 
 ### GetFileAttributes function
 
-It is the <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/GetFileAttributes" title="GetFileAttributes">GetFileAttributes</a> function coded by Instructor. This function is already included with the 2.07 header and later (see the [latest version of headers](http://forums.winamp.com/showthread.php?postid=1859760#post1859760)).
+It is the <a href="../../Disk,%20Path%20&%20File%20Functions/GetFileAttributes/README.md" title="GetFileAttributes">GetFileAttributes</a> function coded by Instructor. This function is already included with the 2.07 header and later (see the [latest version of headers](http://forums.winamp.com/showthread.php?postid=1859760#post1859760)).
 
 ### IsWritable function
 
@@ -208,4 +208,4 @@ FunctionEnd
 
 ---
 
-Source: [IsWritable](https://nsis.sourceforge.io/IsWritable) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/IsWritable))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/IsWritable) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/IsWritable)

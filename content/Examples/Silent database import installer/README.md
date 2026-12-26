@@ -36,4 +36,4 @@ SectionEnd
 
 ---
 
-Source: [Silent database import installer](https://nsis.sourceforge.io/Silent_database_import_installer) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Silent_database_import_installer))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Silent_database_import_installer) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Silent_database_import_installer)

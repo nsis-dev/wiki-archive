@@ -44,4 +44,4 @@ I made it for kike_velez in [this topic](http://forums.winamp.com/showthread.php
 
 ---
 
-Source: [SetReqStrLen: Allow compile w/ 8192 special build only](https://nsis.sourceforge.io/SetReqStrLen:_Allow_compile_w/_8192_special_build_only) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/SetReqStrLen:_Allow_compile_w/_8192_special_build_only))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/SetReqStrLen:_Allow_compile_w/_8192_special_build_only) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/SetReqStrLen:_Allow_compile_w/_8192_special_build_only)

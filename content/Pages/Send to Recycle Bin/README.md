@@ -6,11 +6,9 @@
 
 Silently send file(s) or a directory to the Windows Recycle bin instead of permanently deleting it. Standard MS-DOS wildcard characters (`*?`) are permitted *only* in the file-name position. The function return value is pushed on the stack. A non-zero value indicates an error.
 
-<div style="background-color:#FFFFCC;color:black;border:0.1em solid #ccccaa;padding:0.3em;">
-
-Note: This code relies on the undocumented fact that the system plugin zero fills &X struct types
-
-</div>
+:::note
+This code relies on the undocumented fact that the system plugin zero fills &X struct types
+:::
 
 ## Usage
 
@@ -71,4 +69,4 @@ FunctionEnd
 
 ---
 
-Source: [Send to Recycle Bin](https://nsis.sourceforge.io/Send_to_Recycle_Bin) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Send_to_Recycle_Bin))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Send_to_Recycle_Bin) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Send_to_Recycle_Bin)

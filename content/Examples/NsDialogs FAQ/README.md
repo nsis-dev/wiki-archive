@@ -1061,7 +1061,7 @@ Using these methods, you can easily create an installer that can be navigated en
 
 Sometimes you may have to display a dropdown list with sorted information - for example, a list of folders or files (retrieved through one of the many filesearch scripts) that may not have come in sorted.
 
-One solution would be to pre-sort the results using a sorting script or the [Array](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Arrays_in_NSIS) plugin.
+One solution would be to pre-sort the results using a sorting script or the [Array](../../Plugins/Arrays%20in%20NSIS/README.md) plugin.
 
 Another solution is to use a dropdown list which has a 'sorted' style, [`CBS_SORT`](http://msdn.microsoft.com/en-us/library/7h63bxbe%28VS.80%29.aspx), set on it so that its listings are automatically sorted.
 
@@ -1099,4 +1099,4 @@ Usage:
 
 ---
 
-Source: [NsDialogs FAQ](https://nsis.sourceforge.io/NsDialogs_FAQ) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_FAQ))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/NsDialogs_FAQ) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/NsDialogs_FAQ)

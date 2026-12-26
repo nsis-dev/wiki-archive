@@ -2,7 +2,7 @@
 
 *Author: kichik*
 
-**Requires:** <a href="https://web.archive.org/web/2026/https://nsis.sourceforge.io/LogicLib_header_file" title="LogicLib header file">LogicLib header file</a>.
+**Requires:** <a href="../../LogicLib/LogicLib%20header%20file/README.md" title="LogicLib header file">LogicLib header file</a>.
 
 This script will enumerate all local users and load their registry hives (HKCU) one by one. You can use it to delete settings of logged off users.
 
@@ -197,4 +197,4 @@ FunctionEnd
 
 ---
 
-Source: [EnumUsersReg](https://nsis.sourceforge.io/EnumUsersReg) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/EnumUsersReg))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/EnumUsersReg) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/EnumUsersReg)

@@ -238,9 +238,9 @@ Function GetRoot
 FunctionEnd
 ```
 
-NOTE: The [`GetRoot`](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Get_the_Root_Directory) Function was written by kichik.
+NOTE: The [`GetRoot`](../../Disk,%20Path%20&%20File%20Functions/Get%20the%20Root%20Directory/README.md) Function was written by kichik.
 Hope this is of any help to someone!
 
 ---
 
-Source: [Setting Default Location for 2nd (Data) Directory Page](https://nsis.sourceforge.io/Setting_Default_Location_for_2nd_%28Data%29_Directory_Page) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Default_Location_for_2nd_%28Data%29_Directory_Page))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Setting_Default_Location_for_2nd_%28Data%29_Directory_Page) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Setting_Default_Location_for_2nd_%28Data%29_Directory_Page)

@@ -29,4 +29,4 @@ Here's the [list of variables](http://msdn.microsoft.com/library/default.asp?url
 
 ---
 
-Source: [Convert GetFileTime results to day/month/year](https://nsis.sourceforge.io/Convert_GetFileTime_results_to_day/month/year) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Convert_GetFileTime_results_to_day/month/year))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Convert_GetFileTime_results_to_day/month/year) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Convert_GetFileTime_results_to_day/month/year)

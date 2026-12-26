@@ -170,4 +170,4 @@ Using URL redirection in a .htm\[l\] file has no advantage on Windows (the file 
 
 ---
 
-Source: [Creating internet shortcuts](https://nsis.sourceforge.io/Creating_internet_shortcuts) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Creating_internet_shortcuts))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Creating_internet_shortcuts) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Creating_internet_shortcuts)

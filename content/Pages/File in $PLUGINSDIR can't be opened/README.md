@@ -17,4 +17,4 @@ You should place the file(s) in a permanent directory, like the \$TEMP directory
 
 ---
 
-Source: [File in $PLUGINSDIR can't be opened](https://nsis.sourceforge.io/File_in_%24PLUGINSDIR_can't_be_opened) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/File_in_%24PLUGINSDIR_can't_be_opened))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/File_in_%24PLUGINSDIR_can't_be_opened) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/File_in_%24PLUGINSDIR_can't_be_opened)

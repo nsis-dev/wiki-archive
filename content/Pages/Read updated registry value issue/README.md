@@ -17,4 +17,4 @@ Use the System plugin to invoke the [RegFlushKey API function](http://msdn.micro
 
 ---
 
-Source: [Read updated registry value issue](https://nsis.sourceforge.io/Read_updated_registry_value_issue) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Read_updated_registry_value_issue))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Read_updated_registry_value_issue) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Read_updated_registry_value_issue)

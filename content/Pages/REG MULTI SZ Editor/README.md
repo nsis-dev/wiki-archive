@@ -96,4 +96,4 @@ SectionEnd
 
 ---
 
-Source: [REG MULTI SZ Editor](https://nsis.sourceforge.io/REG_MULTI_SZ_Editor) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/REG_MULTI_SZ_Editor))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/REG_MULTI_SZ_Editor) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/REG_MULTI_SZ_Editor)

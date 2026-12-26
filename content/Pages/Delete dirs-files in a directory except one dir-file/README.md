@@ -107,4 +107,4 @@ FunctionEnd
 
 ---
 
-Source: [Delete dirs / files in a directory except one dir / file](https://nsis.sourceforge.io/Delete_dirs_/_files_in_a_directory_except_one_dir_/_file) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Delete_dirs_/_files_in_a_directory_except_one_dir_/_file))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Delete_dirs_/_files_in_a_directory_except_one_dir_/_file) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Delete_dirs_/_files_in_a_directory_except_one_dir_/_file)

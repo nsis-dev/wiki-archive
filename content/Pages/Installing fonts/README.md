@@ -125,4 +125,4 @@ SectionEnd
 
 ---
 
-Source: [Installing fonts](https://nsis.sourceforge.io/Installing_fonts) on the NSIS Wiki ([Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Installing_fonts))
+Source: [NSIS Wiki](https://nsis.sourceforge.io/Installing_fonts) | [Wayback Machine](https://web.archive.org/web/2026/https://nsis.sourceforge.io/Installing_fonts)
